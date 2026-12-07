@@ -1,1 +1,1 @@
-# my2026viz.github.io
+# my2026.github.io

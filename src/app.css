@@ -1,0 +1,118 @@
+/*
+    GLOBAL STYLES
+    ------------------------------------------------------------
+    Colors and fonts are defined once here as CSS variables
+    and used everywhere with var(--name). Change them to make the
+    page your own.
+*/
+
+@font-face {
+  font-family: 'Sono';
+  src: url('/fonts/Sono-Mono.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BERGAN';
+  src: url('/fonts/BERGAN-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+    --bg: #1A0033;
+    --bg-light: #250147;
+    --surface: #38016b;
+    --ink: #e3fff9;
+    --muted: #afd1ca;
+    --line: #31493C;
+    --grid: #31493C;
+    --accent: #86A389; /* the data */
+    --accent-strong: #B3EFB2;
+    --highlight: #D0CD94; /* what the reader picked, notes, guesses */
+    --tint: #7A725C;
+
+    --font: 'Sono', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    --font-special: 'BERGAN', Georgia, serif;
+
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    text-wrap: balance;
+    font-family:  var(--font-special);
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+button.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+input,
+select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: var(--tint);
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+/* Text inside SVG charts */
+svg text {
+    font-family: var(--font);
+}
+
