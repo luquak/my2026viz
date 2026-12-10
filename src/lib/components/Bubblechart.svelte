@@ -13,7 +13,7 @@
   } from '../dataProcessors/genreProcessor';
 
   const width = 1000;
-  const height = 900;
+  const height = 640;
   const minZoom = 1;
   const maxZoom = 8;
   const bubbleFillRatio = 0.35;
@@ -449,6 +449,24 @@
     </g>
   {/if}
   </svg>
+  <div class="frame-controls" role="group" aria-label="Bubble chart detail level">
+    <button
+      type="button"
+      class="detail-prev"
+      aria-label="Less Details"
+      disabled={activeStateIndex === 0}
+      class:active={activeFrame === 'total'} onclick={() => (activeStateIndex = Math.max(0, activeStateIndex - 1))}>
+      ←
+    </button>
+    <button
+      type="button"
+      class="detail-next"
+      aria-label="More Details"
+      disabled={activeStateIndex === screens.length - 1}
+      onclick={() => (activeStateIndex = Math.min(screens.length - 1, activeStateIndex + 1))}>
+      →
+    </button>
+  </div>
   <div class="zoom-controls" role="group" aria-label="Bubble chart zoom controls">
     <button type="button" aria-label="Zoom in" disabled={atMaxZoom} onclick={() => zoomBy(1.5)}>+</button>
     <button type="button" aria-label="Zoom out" disabled={atMinZoom} onclick={() => zoomBy(1 / 1.5)}>−</button>
@@ -458,18 +476,6 @@
 
 <div>
   <div class="controls">
-    <div class="frame-controls">
-      <button 
-        disabled={activeStateIndex === 0}
-        class:active={activeFrame === 'total'} onclick={() => (activeStateIndex = Math.max(0, activeStateIndex - 1))}>
-        Less Details
-      </button>
-      <button
-        disabled={activeStateIndex === screens.length - 1}
-        onclick={() => (activeStateIndex = Math.min(screens.length - 1, activeStateIndex + 1))}>
-        More Details
-      </button>
-    </div>
     <span class="zoom-hint">Scroll to zoom · drag to pan</span>
   </div>
 </div>
@@ -500,13 +506,27 @@
   .frame-controls {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 8px;
   }
 
   .controls {
-    justify-content: space-between;
+    justify-content: flex-end;
     margin-top: 8px;
+  }
+
+  .frame-controls {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    z-index: 2;
+    justify-content: center;
+    transform: translateX(-50%);
+  }
+
+  .frame-controls button {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0 8px;
   }
 
   .zoom-controls {
@@ -524,13 +544,13 @@
   }
 
   .zoom-controls button {
-    min-width: 42px;
-    min-height: 42px;
-    padding: 0 8px;
+    min-width: 30px;
+    min-height: 30px;
+    padding: 0 6px;
     border: 0;
     border-radius: 0;
     background: transparent;
-    font-size: 1.2rem;
+    font-size: 1.1rem;
   }
 
   .zoom-controls button + button {
@@ -542,7 +562,7 @@
   }
 
   .zoom-controls .reset-zoom {
-    font-size: 0.7rem;
+    font-size: 0.65rem;
   }
 
   .zoom-hint {
