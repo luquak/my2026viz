@@ -46,6 +46,8 @@
 </svelte:head>
 
 <main>
+    <p class="mobile-notice">This page is only available on desktop.</p>
+
     <header>
         <p class="kicker">Life journal 2026</p>
         <h1>How my digital Life Shaped Reality</h1>
@@ -114,18 +116,18 @@
                     <DialogueBox mode="discord" />
                 </div>
             </div>
+            <p>
+                So what did I do while I was in a voice call:
+            </p>
 
-            <!-- <div class="chart-with-margin">
-                <HeatmapSteam {events}/>
+            <div class="chart-with-margin">
+                <VoiceDonut />
 
                 <div class="margin-dialogue">
                     <DialogueBox mode="discordSteam" />
                 </div>
-            </div> -->
-            <p>
-                So what did I do while I was in a voice call:
-            </p>
-            <VoiceDonut />
+            </div>
+            
         </section>
         <section>
             <h2>The places I went</h2>
@@ -249,5 +251,28 @@
         bottom: 0;
         transform: translateY(-10%);
         width: 22rem;
+    }
+
+    .mobile-notice {
+        display: none;
+    }
+
+    @media (max-width: 700px) {
+        main {
+            min-height: 100vh;
+            min-height: 100svh;
+            align-content: center;
+        }
+
+        main > :not(.mobile-notice) {
+            display: none;
+        }
+
+        .mobile-notice {
+            display: block;
+            justify-self: center;
+            max-width: 30rem;
+            text-align: center;
+        }
     }
 </style>
