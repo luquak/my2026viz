@@ -257,6 +257,13 @@
         display: none;
     }
 
+    @media (min-width: 701px) {
+        main {
+            margin-left: max(20px, calc((100vw - 68.5rem) / 2));
+            margin-right: 0;
+        }
+    }
+
     @media (max-width: 700px) {
         main {
             min-height: 100vh;

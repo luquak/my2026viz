@@ -16,6 +16,8 @@
   const height = 900;
   const minZoom = 1;
   const maxZoom = 8;
+  const bubbleFillRatio = 0.35;
+  const clusterFillRatio = 0.55;
   const screens = ['total', 'main', 'sub', 'names'];
 
   let categoryContainers = $state({
@@ -34,6 +36,8 @@
   let svgElement;
   let zoomLayer;
   let zoomBehavior;
+  let currentZoom = zoomIdentity;
+  let hoverZoom = $state({ x: 0, y: 0, k: 1 });
   let atMinZoom = $state(true);
   let atMaxZoom = $state(false);
 
@@ -91,7 +95,11 @@
     };
 
     // 3. Danach Cluster-Zentren berechnen
-    clusterCenters = computeClusterCenters(builtFrames.names);
+    clusterCenters = computeClusterCenters([
+      builtFrames.main,
+      builtFrames.sub,
+      builtFrames.names
+    ]);
 
     // 4. Ganz zum Schluss alle 4 Frames einmalig vorberechnen
     simulatedFrames = {
@@ -102,15 +110,9 @@
     };
   }
 
-  function computePositions(data) {
-    if (!data || data.length === 0) return [];
-
+  function getBubbleSizing(data) {
     const isDense = data.length > 150;
-    const ticks = isDense ? 220 : 250;
-    const collideIters = isDense ? 4 : 5;
-    const fillRatio = 0.35;
-
-    const maxMs = Math.max(...data.map((d) => d.ms_played));
+    const maxMs = data.reduce((max, d) => Math.max(max, d.ms_played), 0);
 
     let globalScale = Infinity;
 
@@ -120,7 +122,7 @@
 
       const rawRadii = catNodes.map((d) => Math.sqrt(d.ms_played / maxMs));
       const rawAreaSum = rawRadii.reduce((sum, r) => sum + Math.PI * r * r, 0);
-      const maxAllowedArea = Math.PI * box.r * box.r * fillRatio;
+      const maxAllowedArea = Math.PI * box.r * box.r * bubbleFillRatio;
 
       const scaleForCat = Math.sqrt(maxAllowedArea / rawAreaSum);
       globalScale = Math.min(globalScale, scaleForCat);
@@ -136,10 +138,22 @@
     }
 
     const minR = isDense ? 1.2 : 3.5;
+    return { isDense, maxMs, globalScale, minR };
+  }
+
+  function computePositions(data) {
+    if (!data || data.length === 0) return [];
+
+    const { isDense, maxMs, globalScale, minR } = getBubbleSizing(data);
+    const ticks = isDense ? 220 : 250;
+    const collideIters = isDense ? 4 : 5;
     const collidePad = isDense ? 1.0 : 2.5;
 
     const simNodes = data.map((d) => {
-      const target = clusterCenters.get(d.group || d.category) || { x: width / 2, y: height / 2 };
+      const target =
+        clusterCenters.get(d.group || d.category) ||
+        categoryContainers[d.category] ||
+        { x: width / 2, y: height / 2 };
       const r = Math.max(minR, Math.sqrt(d.ms_played / maxMs) * globalScale);
 
       return {
@@ -153,19 +167,31 @@
     const simulation = forceSimulation(simNodes)
       .force(
         'x',
-        forceX((d) => clusterCenters.get(d.group || d.category)?.x ?? width / 2).strength(0.18)
+        forceX(
+          (d) =>
+            clusterCenters.get(d.group || d.category)?.x ??
+            categoryContainers[d.category]?.x ??
+            width / 2
+        ).strength(0.18)
       )
       .force(
         'y',
-        forceY((d) => clusterCenters.get(d.group || d.category)?.y ?? height / 2).strength(0.18)
+        forceY(
+          (d) =>
+            clusterCenters.get(d.group || d.category)?.y ??
+            categoryContainers[d.category]?.y ??
+            height / 2
+        ).strength(0.18)
       )
-      .force('contain', () => {
-        const innerPadding = 16;
+      .force('collide', forceCollide((d) => d.r + collidePad).iterations(collideIters))
+      .force('containGroup', () => {
+        const innerPadding = 4;
         for (const d of simNodes) {
-          const box = categoryContainers[d.category];
+          const box =
+            clusterCenters.get(d.group || d.category) || categoryContainers[d.category];
           if (!box) continue;
 
-          const maxDist = Math.max(0, box.r - d.r - innerPadding);
+          const maxDist = Math.max(0, (box.r ?? 0) - d.r - innerPadding);
           const dx = d.x - box.x;
           const dy = d.y - box.y;
           const dist = Math.hypot(dx, dy);
@@ -176,7 +202,22 @@
           }
         }
       })
-      .force('collide', forceCollide((d) => d.r + collidePad).iterations(collideIters))
+      .force('containCategory', () => {
+        for (const d of simNodes) {
+          const box = categoryContainers[d.category];
+          if (!box) continue;
+
+          const maxDist = Math.max(0, box.r - d.r - 2);
+          const dx = d.x - box.x;
+          const dy = d.y - box.y;
+          const dist = Math.hypot(dx, dy);
+
+          if (dist > maxDist && dist > 0) {
+            d.x = box.x + (dx / dist) * maxDist;
+            d.y = box.y + (dy / dist) * maxDist;
+          }
+        }
+      })
       .stop();
 
     for (let i = 0; i < ticks; i++) {
@@ -186,25 +227,44 @@
     return simNodes;
   }
 
-  function computeClusterCenters(data) {
+  function computeClusterCenters(frames) {
     const groupStats = new Map();
 
-    for (const d of data) {
-      const key = d.group || d.category;
-      if (!groupStats.has(key)) {
-        groupStats.set(key, { id: key, category: d.category, count: 0 });
-      }
-      groupStats.get(key).count += 1;
-    }
+    for (const data of frames) {
+      if (data.length === 0) continue;
 
-    const totalArea = width * height * 0.45;
-    const avgR = Math.sqrt((totalArea / data.length) / Math.PI);
+      const { maxMs, globalScale, minR } = getBubbleSizing(data);
+      const frameStats = new Map();
+      for (const d of data) {
+        const key = d.group || d.category;
+        const radius = Math.max(minR, Math.sqrt(d.ms_played / maxMs) * globalScale);
+        const group = frameStats.get(key) ?? {
+          id: key,
+          category: d.category,
+          radiusSquaredSum: 0
+        };
+        group.radiusSquaredSum += radius * radius;
+        frameStats.set(key, group);
+      }
+
+      for (const [key, frameGroup] of frameStats) {
+        const group = groupStats.get(key);
+        if (!group) {
+          groupStats.set(key, frameGroup);
+        } else {
+          group.radiusSquaredSum = Math.max(
+            group.radiusSquaredSum,
+            frameGroup.radiusSquaredSum
+          );
+        }
+      }
+    }
 
     const clusterNodes = Array.from(groupStats.values()).map((g, i) => {
       const box = categoryContainers[g.category];
       return {
         ...g,
-        clusterR: Math.sqrt(g.count) * avgR * 1.15 + 15,
+        clusterR: Math.sqrt(g.radiusSquaredSum / clusterFillRatio) + 8,
         x: box.x + ((i % 3) - 1) * 30,
         y: box.y + ((i % 4) - 1.5) * 30
       };
@@ -213,11 +273,11 @@
     const clusterSim = forceSimulation(clusterNodes)
       .force('x', forceX((d) => categoryContainers[d.category].x).strength(0.15))
       .force('y', forceY((d) => categoryContainers[d.category].y).strength(0.15))
-      .force('collide', forceCollide((d) => d.clusterR).iterations(4))
+      .force('collide', forceCollide((d) => d.clusterR + 6).iterations(6))
       .force('containCluster', () => {
         for (const c of clusterNodes) {
           const box = categoryContainers[c.category];
-          const maxDist = Math.max(10, box.r - c.clusterR - 15);
+          const maxDist = Math.max(0, box.r - c.clusterR - 12);
           const dx = c.x - box.x;
           const dy = c.y - box.y;
           const dist = Math.hypot(dx, dy);
@@ -229,16 +289,17 @@
       })
       .stop();
 
-    for (let i = 0; i < 150; i++) {
+    for (let i = 0; i < 250; i++) {
       clusterSim.tick();
     }
 
     const centers = new Map();
-    centers.set('Music', { x: categoryContainers.Music.x, y: categoryContainers.Music.y });
-    centers.set('Gaming', { x: categoryContainers.Gaming.x, y: categoryContainers.Gaming.y });
+    for (const [category, box] of Object.entries(categoryContainers)) {
+      centers.set(category, box);
+    }
 
     for (const c of clusterNodes) {
-      centers.set(c.id, { x: c.x, y: c.y });
+      centers.set(c.id, { x: c.x, y: c.y, r: c.clusterR });
     }
 
     return centers;
@@ -256,6 +317,11 @@
     }
   }
 
+  function showHover(node) {
+    hoveredNode = node;
+    hoverZoom = { x: currentZoom.x, y: currentZoom.y, k: currentZoom.k };
+  }
+
   onMount(() => {
     renderBubblesMain();
 
@@ -264,8 +330,12 @@
       .extent([[0, 0], [width, height]])
       .translateExtent([[0, 0], [width, height]])
       .on('zoom', ({ transform }) => {
+        currentZoom = transform;
         atMinZoom = transform.k <= minZoom + 1e-3;
         atMaxZoom = transform.k >= maxZoom - 1e-3;
+        if (hoveredNode) {
+          hoverZoom = { x: transform.x, y: transform.y, k: transform.k };
+        }
         select(zoomLayer).attr('transform', transform.toString());
       });
 
@@ -310,7 +380,7 @@
 
     <g 
       transform="translate({node.x},{node.y})"
-      onmouseenter={() => (hoveredNode = node)}
+      onmouseenter={() => showHover(node)}
       onmouseleave={() => (hoveredNode = null)}
       role="group"
     >
@@ -329,8 +399,9 @@
       {/if}
     </g>
   {/each}
+    </g>
 
-  <!-- Hover Tag -->
+  <!-- Hover Tag remains outside the zoomed layer so its text stays readable. -->
   {#if hoveredNode}
     {@const labelText =
       (activeFrame === 'sub' || activeFrame === 'names') && hoveredNode.group
@@ -343,15 +414,18 @@
       labelText.length > maxLabelLength
         ? `${labelText.slice(0, maxLabelLength - 1)}…`
         : labelText}
+    {@const nodeX = hoverZoom.x + hoveredNode.x * hoverZoom.k}
+    {@const nodeY = hoverZoom.y + hoveredNode.y * hoverZoom.k}
+    {@const nodeRadius = hoveredNode.r * hoverZoom.k}
     {@const tagX = Math.max(
       tagWidth / 2 + 16,
-      Math.min(hoveredNode.x, width - tagWidth / 2 - 16)
+      Math.min(nodeX, width - tagWidth / 2 - 16)
     )}
-    {@const tagBelowY = hoveredNode.y + hoveredNode.r + 6}
+    {@const tagBelowY = nodeY + nodeRadius + 6}
     {@const tagY =
       tagBelowY + tagHeight <= height - 8
         ? tagBelowY
-        : Math.max(8, hoveredNode.y - hoveredNode.r - tagHeight - 6)}
+        : Math.max(8, nodeY - nodeRadius - tagHeight - 6)}
 
     <g 
       transform="translate({tagX}, {tagY})"
@@ -374,7 +448,6 @@
       >{visibleLabel}</text>
     </g>
   {/if}
-    </g>
   </svg>
   <div class="zoom-controls" role="group" aria-label="Bubble chart zoom controls">
     <button type="button" aria-label="Zoom in" disabled={atMaxZoom} onclick={() => zoomBy(1.5)}>+</button>
