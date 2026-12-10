@@ -1,9 +1,9 @@
 Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_played,track_name,artist_name,album_name,reason_start,reason_end,shuffle,skipped,genres
-2026-01-01 13:49:56,Steam,Played,Bongo Cat,,29000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-01 13:49:56,Steam,Played,Bongo Cat,,29000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-01 19:40:03,Discord,Join VC,Channel: 1024713876769611827 | Server: 991744002527346748,,,,,,,,,,
 2026-01-01 20:05:24,Discord,Leave VC,Channel: 1024713876769611827 | Server: 991744002527346748 | Duration: 1016269,,,,,,,,,,
 2026-01-01 20:07:12,Discord,Join VC,Channel: 1117914259876229253 | Server: 953624258003763280,,,,,,,,,,
-2026-01-01 20:26:53,Steam,Played,Bongo Cat,,6000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-01 20:26:53,Steam,Played,Bongo Cat,,6000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-01 20:54:52,Steam,Played,Borderlands® 4,,196000.0,,,,,,,,"Action, Adventure, RPG, multiplayer"
 2026-01-01 20:58:29,Steam,Played,Borderlands® 4,,83000.0,,,,,,,,"Action, Adventure, RPG, multiplayer"
 2026-01-01 21:07:00,Steam,Played,Borderlands® 4,,7902000.0,,,,,,,,"Action, Adventure, RPG, multiplayer"
@@ -73,7 +73,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-04 14:19:14,Spotify,Listened to,Bring Me The Horizon - sL33pwalking.idl,linux,265329.0,sL33pwalking.idl,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-01-04 14:22:39,Spotify,Listened to,Bring Me The Horizon - drwn.vvv,linux,205212.0,drwn.vvv,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-01-04 14:27:00,Spotify,Listened to,Bring Me The Horizon - avalanche_.drft,linux,260402.0,avalanche_.drft,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
-2026-01-04 14:29:19,Steam,Played,Bongo Cat,,180000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-04 14:29:19,Steam,Played,Bongo Cat,,180000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-04 14:29:36,Spotify,Listened to,Mikel - Kakariko Village,linux,155294.0,Kakariko Village,Mikel,Zelda & Chill,trackdone,trackdone,True,False,spanish
 2026-01-04 14:32:45,Spotify,Listened to,Bring Me The Horizon - in_the_dark.ech,linux,188289.0,in_the_dark.ech,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-01-04 14:35:48,Spotify,Listened to,Bring Me The Horizon - king_sl@yer.fmk,linux,182765.0,king_sl@yer.fmk,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
@@ -1848,9 +1848,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-22 09:34:49,Spotify,Listened to,blink-182 - Going Away To College,ios,990.0,Going Away To College,blink-182,Enema Of The State,fwdbtn,fwdbtn,False,True,rock
 2026-01-22 09:37:57,Spotify,Listened to,Paramore - crushcrushcrush,ios,189373.0,crushcrushcrush,Paramore,Riot!,fwdbtn,trackdone,False,False,"pop rock, rock, pop punk, punk"
 2026-01-22 09:41:08,Spotify,Listened to,Good Charlotte - Lifestyles of the Rich & Famous,ios,190467.0,Lifestyles of the Rich & Famous,Good Charlotte,The Young and The Hopeless,trackdone,trackdone,False,False,alternative
-2026-01-22 12:29:12,Steam,Played,Bongo Cat,,393000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-22 12:29:12,Steam,Played,Bongo Cat,,393000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-22 12:41:23,Steam,Played,Cyberpunk 2077,,2350000.0,,,,,,,,"RPG, singleplayer"
-2026-01-22 13:22:18,Steam,Played,Bongo Cat,,1564000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-22 13:22:18,Steam,Played,Bongo Cat,,1564000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-22 13:51:50,Steam,Played,Cyberpunk 2077,,1156000.0,,,,,,,,"RPG, singleplayer"
 2026-01-22 15:08:08,Spotify,Listened to,Sum 41 - Motivation,ios,91300.0,Motivation,Sum 41,"All Killer, No Filler",trackdone,fwdbtn,False,True,"rock, pop punk, punk rock, alternative rock, punk"
 2026-01-22 15:08:56,Spotify,Listened to,Panic! At The Disco - Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off,ios,48010.0,Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off,Panic! At The Disco,A Fever You Can't Sweat Out,fwdbtn,fwdbtn,False,True,alternative
@@ -2216,15 +2216,15 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-23 18:52:22,Spotify,Listened to,My Chemical Romance - Boy Division,ios,175453.0,Boy Division,My Chemical Romance,Number One,trackdone,trackdone,True,False,"rock, pop punk, alternative rock, emo, punk"
 2026-01-23 21:50:05,Steam,Played,Cyberpunk 2077,,817000.0,,,,,,,,"RPG, singleplayer"
 2026-01-23 22:07:59,Steam,Played,Cyberpunk 2077,,110000.0,,,,,,,,"RPG, singleplayer"
-2026-01-23 22:11:46,Steam,Played,Bongo Cat,,402000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-23 22:11:46,Steam,Played,Bongo Cat,,402000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-23 22:31:35,Steam,Played,Cyberpunk 2077,,193000.0,,,,,,,,"RPG, singleplayer"
 2026-01-23 22:44:52,Steam,Played,Cyberpunk 2077,,710000.0,,,,,,,,"RPG, singleplayer"
-2026-01-23 23:03:37,Steam,Played,Bongo Cat,,1094000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-23 23:03:37,Steam,Played,Bongo Cat,,1094000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-23 23:52:02,Spotify,Listened to,Twenty One Pilots - Ode to Sleep,ios,79902.0,Ode to Sleep,Twenty One Pilots,Vessel,trackdone,unexpected-exit-while-paused,True,False,"alternative, alternative rock, indie pop, alternative rap"
-2026-01-24 00:28:25,Steam,Played,Bongo Cat,,549000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-24 00:28:25,Steam,Played,Bongo Cat,,549000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-24 12:34:19,Steam,Played,Cyberpunk 2077,,761000.0,,,,,,,,"RPG, singleplayer"
 2026-01-24 12:47:55,Steam,Played,Cyberpunk 2077,,554000.0,,,,,,,,"RPG, singleplayer"
-2026-01-24 13:00:19,Steam,Played,Bongo Cat,,48000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-01-24 13:00:19,Steam,Played,Bongo Cat,,48000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-01-24 13:03:05,Steam,Played,Cyberpunk 2077,,3284000.0,,,,,,,,"RPG, singleplayer"
 2026-01-24 14:08:40,Steam,Played,Cyberpunk 2077,,116000.0,,,,,,,,"RPG, singleplayer"
 2026-01-24 14:46:39,Steam,Played,Cyberpunk 2077,,108000.0,,,,,,,,"RPG, singleplayer"
@@ -3263,9 +3263,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-04 20:09:04,Steam,Played,Balatro,,515000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-02-04 20:31:23,Steam,Played,Cyberpunk 2077,,13000.0,,,,,,,,"RPG, singleplayer"
 2026-02-04 20:39:10,Steam,Played,Cyberpunk 2077,,6078000.0,,,,,,,,"RPG, singleplayer"
-2026-02-04 22:22:16,Steam,Played,Bongo Cat,,510000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-02-04 22:22:16,Steam,Played,Bongo Cat,,510000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-02-04 22:29:19,Steam,Played,Cyberpunk 2077,,78000.0,,,,,,,,"RPG, singleplayer"
-2026-02-04 22:32:11,Steam,Played,Bongo Cat,,283000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-02-04 22:32:11,Steam,Played,Bongo Cat,,283000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-02-04 22:33:25,Steam,Played,Cyberpunk 2077,,49000.0,,,,,,,,"RPG, singleplayer"
 2026-02-04 22:35:00,Steam,Played,Cyberpunk 2077,,54000.0,,,,,,,,"RPG, singleplayer"
 2026-02-04 22:41:46,Steam,Played,Cyberpunk 2077,,381000.0,,,,,,,,"RPG, singleplayer"
@@ -4024,7 +4024,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-16 18:44:47,Discord,Join VC,Channel: 1117914259876229253 | Server: 953624258003763280,,,,,,,,,,
 2026-02-16 19:42:44,Steam,Played,Overwatch,,10977000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-02-16 21:42:06,Discord,Leave VC,Channel: 1117914259876229253 | Server: 953624258003763280 | Duration: 10639194,,,,,,,,,,
-2026-02-16 22:47:41,Steam,Played,Bongo Cat,,379000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-02-16 22:47:41,Steam,Played,Bongo Cat,,379000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-02-17 14:03:13,Spotify,Listened to,Muse - Pressure,ios,150558.0,Pressure,Muse,Simulation Theory,fwdbtn,unexpected-exit-while-paused,True,False,alternative
 2026-02-17 14:07:23,Spotify,Listened to,Muse - Pressure,ios,235600.0,Pressure,Muse,Simulation Theory,appload,trackdone,True,False,alternative
 2026-02-17 14:09:18,Spotify,Listened to,Arcane - Paint The Town Blue (from the series Arcane League of Legends),ios,114600.0,Paint The Town Blue (from the series Arcane League of Legends),Arcane,Arcane League of Legends: Season 2 (Soundtrack from the Animated Series),trackdone,trackdone,True,False,"pop rap, trap metal, metal"
@@ -4210,7 +4210,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-19 12:35:34,Spotify,Listened to,Paramore - All I Wanted,ios,225787.0,All I Wanted,Paramore,Brand New Eyes,trackdone,trackdone,True,False,"pop rock, rock, pop punk, punk"
 2026-02-19 12:39:13,Spotify,Listened to,Against The Current - lullaby,ios,218205.0,lullaby,Against The Current,fever,trackdone,trackdone,True,False,alternative
 2026-02-19 12:41:43,Spotify,Listened to,Sum 41 - Over My Head (Better Off Dead),ios,149307.0,Over My Head (Better Off Dead),Sum 41,Does This Look Infected?,trackdone,trackdone,True,False,"rock, pop punk, punk rock, alternative rock, punk"
-2026-02-19 16:08:48,Steam,Played,Bongo Cat,,528000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-02-19 16:08:48,Steam,Played,Bongo Cat,,528000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-02-19 17:43:28,Spotify,Listened to,Beartooth - Riptide,ios,196889.0,Riptide,Beartooth,The Surface,trackdone,unexpected-exit-while-paused,True,False,"metal, Unbekannt"
 2026-02-19 17:44:56,Spotify,Listened to,Panic! At The Disco - We're So Starving,ios,80482.0,We're So Starving,Panic! At The Disco,Pretty. Odd.,clickrow,trackdone,False,False,alternative
 2026-02-19 17:48:08,Spotify,Listened to,Panic! At The Disco - Nine in the Afternoon - Single Mix,ios,190597.0,Nine in the Afternoon - Single Mix,Panic! At The Disco,Pretty. Odd.,trackdone,trackdone,False,False,alternative
@@ -4458,7 +4458,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-22 19:01:16,Maps,Searched for,"Taste of India Munich, Forstenrieder Allee 247, 81476 München",,,,,,,,,,
 2026-02-22 19:01:17,Maps,Viewed,Taste of India Munich,,,,,,,,,,
 2026-02-22 19:54:48,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
-2026-02-22 20:50:15,Steam,Played,Bongo Cat,,165000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-02-22 20:50:15,Steam,Played,Bongo Cat,,165000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-02-22 20:55:53,Steam,Played,Balatro,,1300000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-02-22 21:29:06,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 5656657,,,,,,,,,,
 2026-02-23 11:22:10,Spotify,Listened to,Imagine Dragons - Warriors,ios,2120.0,Warriors,Imagine Dragons,Smoke + Mirrors,playbtn,fwdbtn,True,True,"rock, alternative rock, pop rock, indie pop"
@@ -9093,7 +9093,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-16 14:36:07,Spotify,Listened to,Foo Fighters - The Pretender,ios,269306.0,The Pretender,Foo Fighters,"Echoes, Silence, Patience & Grace",backbtn,trackdone,True,False,"alternative rock, rock, grunge"
 2026-04-16 14:58:53,Steam,Played,Dispatch,,2690000.0,,,,,,,,"Action, Adventure, Casual, Indie, Strategy, singleplayer"
 2026-04-16 19:43:11,Spotify,Listened to,Dead Poet Society - .intoodeep.,ios,180524.0,.intoodeep.,Dead Poet Society,-!-,trackdone,unexpected-exit-while-paused,True,False,rock
-2026-04-16 21:23:14,Steam,Played,Bongo Cat,,44000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-16 21:23:14,Steam,Played,Bongo Cat,,44000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-17 18:51:36,Steam,Played,Dispatch,,3978000.0,,,,,,,,"Action, Adventure, Casual, Indie, Strategy, singleplayer"
 2026-04-17 20:02:01,Steam,Played,Dispatch,,7108000.0,,,,,,,,"Action, Adventure, Casual, Indie, Strategy, singleplayer"
 2026-04-17 22:01:11,Steam,Played,Dispatch,,2335000.0,,,,,,,,"Action, Adventure, Casual, Indie, Strategy, singleplayer"
@@ -9169,13 +9169,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-19 17:05:24,Spotify,Listened to,PUP - DVP,ios,148893.0,DVP,PUP,The Dream Is Over,trackdone,trackdone,False,False,"rock, Unbekannt"
 2026-04-19 17:06:34,Spotify,Listened to,System Of A Down - Lonely Day,ios,69030.0,Lonely Day,System Of A Down,Hypnotize,trackdone,fwdbtn,False,True,"alternative metal, alternative rock, nu metal, metal"
 2026-04-19 17:09:29,Spotify,Listened to,My Chemical Romance - Boy Division,ios,175453.0,Boy Division,My Chemical Romance,Number One,fwdbtn,trackdone,False,False,"rock, pop punk, alternative rock, emo, punk"
-2026-04-19 17:27:43,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-19 17:52:54,Steam,Played,Bongo Cat,,455000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-19 18:50:08,Steam,Played,Bongo Cat,,4210000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-19 21:02:32,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-19 17:27:43,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-19 17:52:54,Steam,Played,Bongo Cat,,455000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-19 18:50:08,Steam,Played,Bongo Cat,,4210000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-19 21:02:32,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-19 21:13:28,Spotify,Listened to,Waterparks - REAL SUPER DARK,ios,998.0,REAL SUPER DARK,Waterparks,INTELLECTUAL PROPERTY,trackdone,unexpected-exit-while-paused,False,False,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-19 21:14:14,Steam,Played,Sticky Business,,6081000.0,,,,,,,,"Casual, Simulation, singleplayer"
-2026-04-19 21:51:36,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-19 21:51:36,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 08:17:42,Spotify,Listened to,Waterparks - PROWLER,ios,165690.0,PROWLER,Waterparks,PROWLER,clickrow,trackdone,False,False,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-20 08:21:35,Spotify,Listened to,My Chemical Romance - Boy Division,ios,24710.0,Boy Division,My Chemical Romance,Number One,trackdone,backbtn,False,True,"rock, pop punk, alternative rock, emo, punk"
 2026-04-20 08:25:36,Spotify,Listened to,Waterparks - PROWLER,ios,242110.0,PROWLER,Waterparks,PROWLER,backbtn,trackdone,False,False,"rock, alternative rock, pop punk, pop rock, punk"
@@ -9236,7 +9236,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-20 12:36:07,Spotify,Listened to,Enter Shikari - Sorry You're Not a Winner,osx,9945.0,Sorry You're Not a Winner,Enter Shikari,Take to the Skies,remote,endplay,False,True,"metal, Unbekannt"
 2026-04-20 12:36:22,Spotify,Listened to,Enter Shikari - LOSE YOUR SELF,osx,14913.0,LOSE YOUR SELF,Enter Shikari,Lose Your Self,clickrow,endplay,False,True,"metal, Unbekannt"
 2026-04-20 12:40:00,Spotify,Listened to,Enter Shikari - Find Out The Hard Way...,osx,87566.0,Find Out The Hard Way...,Enter Shikari,Lose Your Self,clickrow,endplay,False,True,"metal, Unbekannt"
-2026-04-20 12:47:02,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-20 12:47:02,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 13:27:50,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",unknown,7344.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,unknown,unknown,False,False,"hard rock, rock"
 2026-04-20 13:28:00,Spotify,Listened to,A Day To Remember - The Downfall Of Us All,unknown,3949.0,The Downfall Of Us All,A Day To Remember,Homesick,unknown,unknown,False,False,"hard rock, rock"
 2026-04-20 13:28:00,Spotify,Listened to,A Day To Remember - All I Want,unknown,4710.0,All I Want,A Day To Remember,What Separates Me From You,unknown,unknown,False,False,"hard rock, rock"
@@ -9246,8 +9246,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-20 13:28:20,Spotify,Listened to,Against The Current - blindfolded,unknown,2328.0,blindfolded,Against The Current,blindfolded,unknown,unknown,False,False,alternative
 2026-04-20 13:28:22,Spotify,Listened to,Neck Deep - Losing Teeth,osx,34658.0,Losing Teeth,Neck Deep,Wishful Thinking,clickrow,endplay,False,True,rock
 2026-04-20 13:28:26,Spotify,Listened to,Neck Deep - Losing Teeth,osx,1614.0,Losing Teeth,Neck Deep,Wishful Thinking,remote,logout,False,False,rock
-2026-04-20 13:30:28,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-20 14:00:02,Steam,Played,Bongo Cat,,94000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-20 13:30:28,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-20 14:00:02,Steam,Played,Bongo Cat,,94000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 14:56:20,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",ios,130730.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,playbtn,fwdbtn,False,True,"hard rock, rock"
 2026-04-20 14:56:21,Spotify,Listened to,From Ashes to New - Barely Breathing (feat. Against The Current),ios,1010.0,Barely Breathing (feat. Against The Current),From Ashes to New,Blackout,fwdbtn,fwdbtn,True,True,"rock, hard rock, nu metal, metal"
 2026-04-20 14:56:23,Spotify,Listened to,Nothing But Thieves - Welcome to the DCC,ios,1220.0,Welcome to the DCC,Nothing But Thieves,Dead Club City,fwdbtn,fwdbtn,True,True,"alternative rock, rock, pop rock"
@@ -9264,7 +9264,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-20 15:00:51,Spotify,Listened to,All Time Low - Weightless,ios,890.0,Weightless,All Time Low,Nothing Personal (Deluxe Version),fwdbtn,fwdbtn,True,True,alternative
 2026-04-20 15:00:52,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,960.0,mother tongue,Bring Me The Horizon,amo,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-20 15:00:55,Spotify,Listened to,"Fall Out Boy - This Ain't A Scene, It's An Arms Race",ios,2160.0,"This Ain't A Scene, It's An Arms Race",Fall Out Boy,Infinity On High,fwdbtn,backbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
-2026-04-20 15:01:01,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-20 15:01:01,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 15:02:20,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,85330.0,mother tongue,Bring Me The Horizon,amo,backbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-20 15:02:21,Spotify,Listened to,"Fall Out Boy - This Ain't A Scene, It's An Arms Race",ios,920.0,"This Ain't A Scene, It's An Arms Race",Fall Out Boy,Infinity On High,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
 2026-04-20 15:02:22,Spotify,Listened to,Spiritbox - Circle With Me,ios,910.0,Circle With Me,Spiritbox,Eternal Blue,fwdbtn,fwdbtn,True,True,metal
@@ -9312,35 +9312,35 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-20 15:32:12,Spotify,Listened to,Waterparks - Turbulent,ios,2240.0,Turbulent,Waterparks,FANDOM,fwdbtn,fwdbtn,True,True,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-20 15:32:14,Spotify,Listened to,My Chemical Romance - Dead!,ios,780.0,Dead!,My Chemical Romance,The Black Parade,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, emo, punk"
 2026-04-20 15:32:14,Spotify,Listened to,Gerard Way - Baby You're a Haunted House,ios,1170.0,Baby You're a Haunted House,Gerard Way,Baby You're a Haunted House,fwdbtn,fwdbtn,True,True,"power pop, indie rock, television music, pop"
-2026-04-20 16:35:40,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-20 17:03:13,Steam,Played,Bongo Cat,,82000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-20 16:35:40,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-20 17:03:13,Steam,Played,Bongo Cat,,82000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 17:05:40,Spotify,Listened to,Waterparks - ANY MINUTE NOW,ios,69294.0,ANY MINUTE NOW,Waterparks,ANY MINUTE NOW,fwdbtn,unexpected-exit-while-paused,True,False,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-20 17:13:12,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
 2026-04-20 17:16:09,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 176392,,,,,,,,,,
-2026-04-20 17:44:04,Steam,Played,Bongo Cat,,15000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-20 17:44:04,Steam,Played,Bongo Cat,,15000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-20 19:35:00,Calendar,Event,Essen!!!,,,,,,,,,,Both
-2026-04-21 14:29:19,Steam,Played,Bongo Cat,,1087000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-21 14:29:19,Steam,Played,Bongo Cat,,1087000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-21 14:30:32,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-21 14:30:32,Maps,Directions to,"Work",,,,,,,,,,arbeit
 2026-04-21 14:30:40,Maps,Searched for,Bouldering,,,,,,,,,,bouldering
 2026-04-21 14:30:42,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
 2026-04-21 14:30:43,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
-2026-04-21 15:11:57,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 15:48:47,Steam,Played,Bongo Cat,,394000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 16:54:47,Steam,Played,Bongo Cat,,70000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 17:55:49,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 18:28:52,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 19:15:48,Steam,Played,Bongo Cat,,85000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 19:51:14,Steam,Played,Bongo Cat,,2176000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 21:34:55,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 22:15:55,Steam,Played,Bongo Cat,,95000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 22:49:50,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 23:19:36,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-21 23:54:34,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 01:10:46,Steam,Played,Bongo Cat,,101000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 12:34:11,Steam,Played,Bongo Cat,,1108000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 13:40:20,Steam,Played,Bongo Cat,,5845000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 15:47:32,Steam,Played,Bongo Cat,,6478000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-21 15:11:57,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 15:48:47,Steam,Played,Bongo Cat,,394000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 16:54:47,Steam,Played,Bongo Cat,,70000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 17:55:49,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 18:28:52,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 19:15:48,Steam,Played,Bongo Cat,,85000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 19:51:14,Steam,Played,Bongo Cat,,2176000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 21:34:55,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 22:15:55,Steam,Played,Bongo Cat,,95000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 22:49:50,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 23:19:36,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-21 23:54:34,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 01:10:46,Steam,Played,Bongo Cat,,101000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 12:34:11,Steam,Played,Bongo Cat,,1108000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 13:40:20,Steam,Played,Bongo Cat,,5845000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 15:47:32,Steam,Played,Bongo Cat,,6478000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-22 16:15:34,Spotify,Listened to,CHRIS RAIN - SPINNING,ios,14394.0,SPINNING,CHRIS RAIN,ill (Deluxe),clickrow,unexpected-exit-while-paused,False,False,"britpop, alternative rock, rock"
 2026-04-22 16:16:21,Spotify,Listened to,MOTHICA - SENSITIVE,ios,38650.0,SENSITIVE,MOTHICA,Nocturnal,playbtn,fwdbtn,True,True,"pop, electropop, alternative pop, alternative"
 2026-04-22 16:16:23,Spotify,Listened to,Solence - Good F**King Music,ios,1250.0,Good F**King Music,Solence,Deafening,fwdbtn,fwdbtn,True,True,"rock, alternative metal, trancecore, metal"
@@ -9372,14 +9372,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-22 16:31:30,Spotify,Listened to,PVRIS - My House,ios,1330.0,My House,PVRIS,White Noise,fwdbtn,fwdbtn,True,True,"rock, pop rock, alternative rock, electronic rock"
 2026-04-22 16:34:27,Spotify,Listened to,Electric Callboy - Elevator Operator,ios,177000.0,Elevator Operator,Electric Callboy,Elevator Operator,fwdbtn,fwdbtn,True,True,"metalcore, electronicore, trancecore, metal"
 2026-04-22 16:36:23,Spotify,Listened to,BABYMETAL - RATATATA,ios,115990.0,RATATATA,BABYMETAL,METAL FORTH,fwdbtn,endplay,True,True,metal
-2026-04-22 18:57:17,Steam,Played,Bongo Cat,,1371000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 20:19:41,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 21:20:38,Steam,Played,Bongo Cat,,64000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 22:21:40,Steam,Played,Bongo Cat,,101000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-22 23:22:39,Steam,Played,Bongo Cat,,108000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 00:12:00,Steam,Played,Bongo Cat,,83000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 00:46:27,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 01:30:06,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-22 18:57:17,Steam,Played,Bongo Cat,,1371000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 20:19:41,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 21:20:38,Steam,Played,Bongo Cat,,64000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 22:21:40,Steam,Played,Bongo Cat,,101000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-22 23:22:39,Steam,Played,Bongo Cat,,108000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 00:12:00,Steam,Played,Bongo Cat,,83000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 00:46:27,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 01:30:06,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-23 06:00:23,Spotify,Listened to,Electric Callboy - Everytime We Touch - TEKKNO Version,ios,172650.0,Everytime We Touch - TEKKNO Version,Electric Callboy,Everytime We Touch,clickrow,unexpected-exit-while-paused,True,False,"metalcore, electronicore, trancecore, metal"
 2026-04-23 06:00:35,Spotify,Listened to,Falling In Reverse - Popular Monster,ios,4080.0,Popular Monster,Falling In Reverse,Popular Monster,fwdbtn,endplay,True,True,"hard rock, rock"
 2026-04-23 06:03:38,Spotify,Listened to,Letdown. - Crying In The Shower,ios,184064.0,Crying In The Shower,Letdown.,Be OK,playbtn,trackdone,True,False,Unbekannt
@@ -9425,9 +9425,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-23 08:45:49,Spotify,Listened to,Movements - Daylily,ios,1774.0,Daylily,Movements,Feel Something,trackdone,fwdbtn,True,True,"post-hardcore, emo, alternative rock, rock"
 2026-04-23 08:45:51,Spotify,Listened to,Twenty One Pilots - Shy Away,ios,1600.0,Shy Away,Twenty One Pilots,Scaled And Icy,fwdbtn,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
 2026-04-23 08:48:47,Spotify,Listened to,Friday Pilots Club - Pushing Daisies (Oh My My),ios,177000.0,Pushing Daisies (Oh My My),Friday Pilots Club,Pushing Daisies (Oh My My),fwdbtn,trackdone,True,False,alternative
-2026-04-23 12:33:22,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 13:13:07,Steam,Played,Bongo Cat,,1382000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 14:05:01,Steam,Played,Bongo Cat,,7709000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-23 12:33:22,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 13:13:07,Steam,Played,Bongo Cat,,1382000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 14:05:01,Steam,Played,Bongo Cat,,7709000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-23 14:25:41,Spotify,Listened to,Palaye Royale - Dead To Me,ios,78770.0,Dead To Me,Palaye Royale,Dead To Me,trackdone,unexpected-exit-while-paused,True,False,"alternative rock, rock, glam rock"
 2026-04-23 14:29:53,Spotify,Listened to,Palaye Royale - Dead To Me,ios,229040.0,Dead To Me,Palaye Royale,Dead To Me,appload,trackdone,True,False,"alternative rock, rock, glam rock"
 2026-04-23 14:34:04,Spotify,Listened to,Linkin Park - Numb,ios,187520.0,Numb,Linkin Park,Meteora,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
@@ -9445,17 +9445,17 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-23 14:42:41,Spotify,Listened to,Nothing But Thieves - Soda,ios,1350.0,Soda,Nothing But Thieves,Broken Machine (Deluxe),fwdbtn,fwdbtn,True,True,"alternative rock, rock, pop rock"
 2026-04-23 14:42:43,Spotify,Listened to,Radiohead - Creep,ios,2090.0,Creep,Radiohead,Pablo Honey,fwdbtn,fwdbtn,True,True,"alternative rock, art rock, rock"
 2026-04-23 14:42:44,Spotify,Listened to,blink-182 - Adam's Song,ios,990.0,Adam's Song,blink-182,Enema Of The State,fwdbtn,fwdbtn,True,True,rock
-2026-04-23 17:28:33,Steam,Played,Bongo Cat,,117000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 18:13:35,Steam,Played,Bongo Cat,,89000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 19:14:32,Steam,Played,Bongo Cat,,94000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 20:15:33,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 21:16:34,Steam,Played,Bongo Cat,,682000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-23 17:28:33,Steam,Played,Bongo Cat,,117000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 18:13:35,Steam,Played,Bongo Cat,,89000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 19:14:32,Steam,Played,Bongo Cat,,94000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 20:15:33,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 21:16:34,Steam,Played,Bongo Cat,,682000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-23 21:24:21,Spotify,Listened to,Bring Me The Horizon - Follow You,ios,29800.0,Follow You,Bring Me The Horizon,That's The Spirit,fwdbtn,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-23 22:13:58,Steam,Played,Bongo Cat,,1286000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 23:18:35,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-23 23:51:21,Steam,Played,Bongo Cat,,91000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-24 00:40:21,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-24 01:55:19,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-23 22:13:58,Steam,Played,Bongo Cat,,1286000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 23:18:35,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-23 23:51:21,Steam,Played,Bongo Cat,,91000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-24 00:40:21,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-24 01:55:19,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 08:01:36,Spotify,Listened to,Bring Me The Horizon - Follow You,ios,201317.0,Follow You,Bring Me The Horizon,That's The Spirit,appload,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 08:08:44,Spotify,Listened to,U2 - With Or Without You - Remastered 2007,ios,420509.0,With Or Without You - Remastered 2007,U2,The Joshua Tree,trackdone,trackdone,True,False,"alternative rock, rock, post-punk"
 2026-04-24 08:12:27,Spotify,Listened to,Matt Maeson - The Hearse,ios,222907.0,The Hearse,Matt Maeson,The Hearse,trackdone,trackdone,True,False,alternative
@@ -9527,21 +9527,21 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-24 16:49:05,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 16:52:25,Spotify,Listened to,Bring Me The Horizon - n/A,ios,200237.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 16:56:03,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,216447.0,mother tongue,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-24 17:52:17,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-24 17:52:17,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 17:58:11,Spotify,Listened to,Bring Me The Horizon - heavy metal (feat. Rahzel),ios,21972.0,heavy metal (feat. Rahzel),Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 18:02:51,Discord,Join VC,Channel: 1442593693453254816 | Server: 1442593498833621086,,,,,,,,,,
 2026-04-24 18:04:04,Discord,Leave VC,Channel: 1442593693453254816 | Server: 1442593498833621086 | Duration: 72774,,,,,,,,,,
 2026-04-24 18:05:27,Discord,Join VC,Channel: 1442593693453254816 | Server: 1442593498833621086,,,,,,,,,,
-2026-04-24 18:53:18,Steam,Played,Bongo Cat,,97000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-24 18:53:18,Steam,Played,Bongo Cat,,97000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 19:42:04,Discord,Leave VC,Channel: 1442593693453254816 | Server: 1442593498833621086 | Duration: 5796329,,,,,,,,,,
-2026-04-24 19:54:17,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-24 19:54:17,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 20:08:53,Steam,Played,Overwatch,,5485000.0,,,,,,,,"Action, Free To Play, multiplayer"
-2026-04-24 20:55:17,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-24 20:55:17,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 21:47:50,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-24 21:47:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
 2026-04-24 21:47:54,Maps,Searched for,91541 Rothenburg ob der Tauber,,,,,,,,,,
 2026-04-24 21:47:54,Maps,Viewed,Rothenburg ob der Tauber,,,,,,,,,,
-2026-04-24 21:51:09,Steam,Played,Bongo Cat,,107000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-24 21:51:09,Steam,Played,Bongo Cat,,107000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-25 09:26:43,Discord,Join VC,Channel: 1024713876769611827 | Server: 991744002527346748,,,,,,,,,,
 2026-04-25 09:32:03,Spotify,Listened to,Bring Me The Horizon - DIg It,linux,13958.0,DIg It,Bring Me The Horizon,POST HUMAN: NeX GEn,appload,logout,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-25 09:39:08,Discord,Join VC,Channel: 1024713876769611827 | Server: 991744002527346748,,,,,,,,,,
@@ -9632,7 +9632,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-26 13:02:26,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",ios,180840.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,trackdone,trackdone,False,False,"hard rock, rock"
 2026-04-26 13:05:38,Spotify,Listened to,Bring Me The Horizon - Throne,ios,191520.0,Throne,Bring Me The Horizon,That's The Spirit,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-26 13:06:37,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,57839.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,trackdone,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
-2026-04-26 13:10:43,Steam,Played,Bongo Cat,,1801000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-26 13:10:43,Steam,Played,Bongo Cat,,1801000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-26 13:25:22,Maps,Searched for,"Friends",,,,,,,,,,
 2026-04-26 13:25:27,Maps,Viewed,Friends,,,,,,,,,,
 2026-04-26 13:25:40,Maps,Directions to,"Home, Germany",,,,,,,,,,home
@@ -9647,9 +9647,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-26 13:47:11,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-26 13:47:11,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-26 13:47:19,Maps,Searched for,"Odeonsplatz, 80539 München",,,,,,,,,,
-2026-04-26 14:19:04,Steam,Played,Bongo Cat,,1180000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-26 15:22:03,Steam,Played,Bongo Cat,,3359000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-26 16:18:27,Steam,Played,Bongo Cat,,7593000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-26 14:19:04,Steam,Played,Bongo Cat,,1180000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-26 15:22:03,Steam,Played,Bongo Cat,,3359000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-26 16:18:27,Steam,Played,Bongo Cat,,7593000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-26 16:35:36,Spotify,Listened to,Bring Me The Horizon - DIg It,ios,281380.0,DIg It,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-26 16:35:42,Spotify,Listened to,Waterparks - PROWLER,ios,0.0,PROWLER,Waterparks,PROWLER,clickrow,endplay,False,True,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-26 16:38:27,Spotify,Listened to,Waterparks - PROWLER,ios,165690.0,PROWLER,Waterparks,PROWLER,clickrow,trackdone,False,False,"rock, alternative rock, pop punk, pop rock, punk"
@@ -9798,7 +9798,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-29 15:10:41,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,63793.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,trackdone,backbtn,False,True,"alternative rock, rock, glam rock"
 2026-04-29 15:10:42,Spotify,Listened to,Waterparks - PROWLER,ios,360.0,PROWLER,Waterparks,PROWLER,backbtn,backbtn,False,True,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-29 15:14:51,Spotify,Listened to,Foo Fighters - Everlong,ios,250547.0,Everlong,Foo Fighters,The Colour And The Shape,backbtn,trackdone,False,False,"alternative rock, rock, grunge"
-2026-04-29 15:14:51,Steam,Played,Bongo Cat,,10239000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-29 15:14:51,Steam,Played,Bongo Cat,,10239000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-29 15:15:01,Spotify,Listened to,Waterparks - PROWLER,ios,8223.0,PROWLER,Waterparks,PROWLER,trackdone,fwdbtn,False,True,"rock, alternative rock, pop punk, pop rock, punk"
 2026-04-29 15:15:02,Spotify,Listened to,Bring Me The Horizon - Top 10 staTues tHat CriEd bloOd,ios,650.0,Top 10 staTues tHat CriEd bloOd,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,backbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-29 15:15:02,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,780.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,fwdbtn,fwdbtn,False,True,"alternative rock, rock, glam rock"
@@ -9808,13 +9808,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-29 19:09:56,Discord,Join VC,Channel: 880864138581135433,,,,,,,,,,
 2026-04-29 19:32:27,Discord,Leave VC,Channel: 880864138581135433 | Duration: 1349359,,,,,,,,,,
 2026-04-29 19:32:27,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
-2026-04-29 19:48:39,Steam,Played,Bongo Cat,,2723000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-29 19:48:39,Steam,Played,Bongo Cat,,2723000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-29 20:47:29,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 4502314,,,,,,,,,,
 2026-04-29 21:25:20,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",ios,86400.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,trackdone,unexpected-exit-while-paused,False,False,"hard rock, rock"
-2026-04-29 21:52:54,Steam,Played,Bongo Cat,,1012000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-29 23:34:39,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-30 00:06:21,Steam,Played,Bongo Cat,,73000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-30 01:50:26,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-29 21:52:54,Steam,Played,Bongo Cat,,1012000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-29 23:34:39,Steam,Played,Bongo Cat,,96000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-30 00:06:21,Steam,Played,Bongo Cat,,73000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-30 01:50:26,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 08:51:01,Spotify,Listened to,Phlocalyst - Doinit,linux,95315.0,Doinit,Phlocalyst,Doinit,playbtn,trackdone,True,False,"hip hop, lo-fi, lo-fi hip hop"
 2026-04-30 08:53:04,Spotify,Listened to,Bring Me The Horizon - Throne.GOD,linux,122330.0,Throne.GOD,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-30 08:56:22,Spotify,Listened to,Bring Me The Horizon - koolaid.xxo,linux,198246.0,koolaid.xxo,Bring Me The Horizon,Lo-files,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
@@ -9872,7 +9872,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-30 12:46:00,Maps,Directions to,"Kranhalle, Hansastraße-Westpark",,,,,,,,,,
 2026-04-30 12:46:04,Maps,Directions to,"Kranhalle, Hansastraße-Westpark",,,,,,,,,,
 2026-04-30 12:46:41,Maps,Directions to,"Theresienwiese, Munich-Ludwigsvorstadt-Isarvorstadt",,,,,,,,,,
-2026-04-30 13:30:00,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 13:30:00,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 13:31:15,Spotify,Listened to,Rosa Walton - I Really Want to Stay at Your House,ios,196559.0,I Really Want to Stay at Your House,Rosa Walton,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,unexpected-exit-while-paused,False,False,"classical, composer, british composer"
 2026-04-30 13:35:50,Spotify,Listened to,Rosa Walton - I Really Want to Stay at Your House,ios,246653.0,I Really Want to Stay at Your House,Rosa Walton,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",appload,trackdone,False,False,"classical, composer, british composer"
 2026-04-30 13:40:44,Spotify,Listened to,Grimes - 4ÆM,ios,270983.0,4ÆM,Grimes,Miss Anthropocene,trackdone,trackdone,False,False,"pop, Unbekannt"
@@ -9880,7 +9880,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-30 13:47:45,Spotify,Listened to,Electric Callboy - Arrow of Love,ios,222875.0,Arrow of Love,Electric Callboy,TEKKNO,trackdone,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
 2026-04-30 13:51:46,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,213000.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,trackdone,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
 2026-04-30 13:55:13,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,206125.0,We Got the Moves,Electric Callboy,TEKKNO,trackdone,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
-2026-04-30 13:56:33,Steam,Played,Bongo Cat,,5640000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 13:56:33,Steam,Played,Bongo Cat,,5640000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 13:58:50,Spotify,Listened to,BABYMETAL - RATATATA,ios,217033.0,RATATATA,BABYMETAL,METAL FORTH,trackdone,trackdone,False,False,metal
 2026-04-30 14:02:11,Spotify,Listened to,The Hives - Hate To Say I Told You So,ios,200693.0,Hate To Say I Told You So,The Hives,Veni Vidi Vicious,trackdone,trackdone,False,False,"rock, Unbekannt"
 2026-04-30 14:06:17,Spotify,Listened to,Gorillaz - DARE (feat. Shaun Ryder & Roses Gabor),ios,245000.0,DARE (feat. Shaun Ryder & Roses Gabor),Gorillaz,Demon Days,trackdone,trackdone,False,False,"rock, electronic, alternative rock, trip hop"
@@ -9896,12 +9896,12 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-30 14:24:13,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,1680.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-30 14:24:16,Spotify,Listened to,Bring Me The Horizon - DIg It,ios,3260.0,DIg It,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-30 14:24:17,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,920.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
-2026-04-30 16:20:11,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-30 16:52:09,Steam,Played,Bongo Cat,,2483000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 16:20:11,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-30 16:52:09,Steam,Played,Bongo Cat,,2483000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 17:11:43,Maps,Searched for,"Friends",,,,,,,,,,
 2026-04-30 17:11:46,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-30 17:11:47,Maps,Viewed,Friends,,,,,,,,,,
-2026-04-30 17:57:26,Steam,Played,Bongo Cat,,4271000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 17:57:26,Steam,Played,Bongo Cat,,4271000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 18:30:00,Calendar,Event,[Jannik] Pia und Dani,,,,,,,,,,Jannik
 2026-04-30 18:31:39,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-30 18:31:40,Maps,Viewed,Friends,,,,,,,,,,
@@ -9948,7 +9948,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-30 19:57:44,Spotify,Listened to,Pearl Jam - Dark Matter,ios,59466.0,Dark Matter,Pearl Jam,Dark Matter,clickrow,endplay,True,True,"grunge, alternative rock, rock"
 2026-04-30 19:58:35,Spotify,Listened to,Aerosmith - Walk This Way,ios,28421.0,Walk This Way,Aerosmith,Toys In The Attic,clickrow,unexpected-exit-while-paused,True,False,"hard rock, blues rock, rock"
 2026-04-30 19:59:24,Spotify,Listened to,Slayer - Raining Blood,ios,45186.0,Raining Blood,Slayer,Reign In Blood,clickrow,endplay,True,True,"thrash metal, metal, speed metal"
-2026-04-30 19:59:27,Steam,Played,Bongo Cat,,70000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 19:59:27,Steam,Played,Bongo Cat,,70000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 19:59:53,Spotify,Listened to,Aerosmith - Dream On,ios,325.0,Dream On,Aerosmith,Aerosmith,clickrow,trackerror,True,False,"hard rock, blues rock, rock"
 2026-04-30 19:59:53,Spotify,Listened to,The Kinks - All Day and All of the Night,ios,27748.0,All Day and All of the Night,The Kinks,Kinks,clickrow,endplay,True,True,"rock, mod, rock & roll"
 2026-04-30 20:01:07,Spotify,Listened to,Foo Fighters - Everlong,ios,66873.0,Everlong,Foo Fighters,The Colour And The Shape,playbtn,endplay,False,True,"alternative rock, rock, grunge"
@@ -9974,13 +9974,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-30 20:27:24,Spotify,Listened to,Slipknot - Psychosocial,ios,53220.0,Psychosocial,Slipknot,All Hope Is Gone,clickrow,endplay,True,True,"nu metal, alternative metal, metal"
 2026-04-30 20:28:31,Spotify,Listened to,Jimmy Eat World - The Middle,ios,66827.0,The Middle,Jimmy Eat World,Bleed American,clickrow,endplay,True,True,"rock, alternative rock, emo, pop punk, punk"
 2026-04-30 20:30:51,Spotify,Listened to,The Cure - Just Like Heaven - Remastered 2006,ios,103445.0,Just Like Heaven - Remastered 2006,The Cure,Kiss Me Kiss Me Kiss Me,clickrow,fwdbtn,False,True,alternative
-2026-04-30 21:07:04,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-30 22:09:52,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-04-30 22:59:53,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-04-30 21:07:04,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-30 22:09:52,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-04-30 22:59:53,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-30 23:00:00,Calendar,Event,Morecore Party mit Uni Leuten + Vyno + Hannah + ???,,,,,,,,,,Both
 2026-05-01 00:00:00,Calendar,Event,[Jannik] Landshut,,,,,,,,,,Jannik
-2026-05-01 00:50:19,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-01 01:53:01,Steam,Played,Bongo Cat,,74000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-01 00:50:19,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-01 01:53:01,Steam,Played,Bongo Cat,,74000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-01 03:07:31,Spotify,Listened to,The Cure - Just Like Heaven - Remastered 2006,ios,17972.0,Just Like Heaven - Remastered 2006,The Cure,Kiss Me Kiss Me Kiss Me,fwdbtn,endplay,False,True,alternative
 2026-05-01 03:11:44,Spotify,Listened to,Foo Fighters - Everlong,ios,250547.0,Everlong,Foo Fighters,The Colour And The Shape,clickrow,trackdone,False,False,"alternative rock, rock, grunge"
 2026-05-01 03:14:30,Spotify,Listened to,Waterparks - PROWLER,ios,165690.0,PROWLER,Waterparks,PROWLER,trackdone,trackdone,False,False,"rock, alternative rock, pop punk, pop rock, punk"
@@ -9990,9 +9990,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-01 10:11:37,Maps,Searched for,Muffathalle,,,,,,,,,,
 2026-05-01 10:11:39,Maps,Viewed,Muffathalle,,,,,,,,,,
 2026-05-01 10:12:04,Maps,Viewed,Muffathalle,,,,,,,,,,
-2026-05-01 12:00:05,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-01 12:31:19,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-01 13:04:14,Steam,Played,Bongo Cat,,8921000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-01 12:00:05,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-01 12:31:19,Steam,Played,Bongo Cat,,62000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-01 13:04:14,Steam,Played,Bongo Cat,,8921000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-02 00:00:00,Calendar,Event,[Luca] Tim Geburtstagsfeier,,,,,,,,,,Luca
 2026-05-02 11:56:24,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,109326.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-02 11:56:30,Spotify,Listened to,Our Last Night - Habits (Stay High) - Rock,ios,60255.0,Habits (Stay High) - Rock,Our Last Night,Habits (Stay High),appload,endplay,False,True,alternative
@@ -10243,11 +10243,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-04 16:10:29,Spotify,Listened to,Throw The Fight - Awakening,ios,1290.0,Awakening,Throw The Fight,Awakening,fwdbtn,fwdbtn,True,True,rock
 2026-05-04 16:10:47,Spotify,Listened to,Bring Me The Horizon - Throne,ios,18150.0,Throne,Bring Me The Horizon,That's The Spirit,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-05-04 17:47:51,Spotify,Listened to,BABYMETAL - RATATATA,ios,162460.0,RATATATA,BABYMETAL,METAL FORTH,fwdbtn,unexpected-exit-while-paused,True,False,metal
-2026-05-04 18:13:18,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-04 18:57:13,Steam,Played,Bongo Cat,,143000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-04 19:29:59,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-04 20:56:33,Steam,Played,Bongo Cat,,5995000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-04 23:43:07,Steam,Played,Bongo Cat,,266000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-04 18:13:18,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-04 18:57:13,Steam,Played,Bongo Cat,,143000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-04 19:29:59,Steam,Played,Bongo Cat,,63000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-04 20:56:33,Steam,Played,Bongo Cat,,5995000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-04 23:43:07,Steam,Played,Bongo Cat,,266000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-05 14:42:09,Spotify,Listened to,Electric Callboy - Elevator Operator,ios,1060.0,Elevator Operator,Electric Callboy,Elevator Operator,fwdbtn,fwdbtn,True,True,"metalcore, electronicore, trancecore, metal"
 2026-05-05 14:42:11,Spotify,Listened to,PVRIS - GODDESS,ios,1400.0,GODDESS,PVRIS,EVERGREEN,fwdbtn,fwdbtn,True,True,"rock, pop rock, alternative rock, electronic rock"
 2026-05-05 14:42:12,Spotify,Listened to,MOTHICA - SENSITIVE,ios,1040.0,SENSITIVE,MOTHICA,Nocturnal,fwdbtn,fwdbtn,True,True,"pop, electropop, alternative pop, alternative"
@@ -10623,21 +10623,21 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-08 21:45:06,Steam,Played,Balatro,,156000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-05-09 07:14:44,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,110530.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-09 10:00:00,Calendar,Event,Bouldern,,,,,,,,,,Both
-2026-05-09 16:09:51,Steam,Played,Bongo Cat,,2620000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 17:23:33,Steam,Played,Bongo Cat,,5203000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 19:38:25,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 20:11:49,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 20:46:47,Steam,Played,Bongo Cat,,2163000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 22:46:38,Steam,Played,Bongo Cat,,1559000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-09 23:59:05,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-10 00:51:07,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-10 01:12:55,Steam,Played,Bongo Cat,,92000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-10 01:46:53,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-10 01:46:53,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-09 16:09:51,Steam,Played,Bongo Cat,,2620000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 17:23:33,Steam,Played,Bongo Cat,,5203000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 19:38:25,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 20:11:49,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 20:46:47,Steam,Played,Bongo Cat,,2163000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 22:46:38,Steam,Played,Bongo Cat,,1559000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-09 23:59:05,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-10 00:51:07,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-10 01:12:55,Steam,Played,Bongo Cat,,92000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-10 01:46:53,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-10 01:46:53,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-10 15:23:48,Steam,Played,Scritchy Scratchy,,25000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
-2026-05-10 18:38:27,Steam,Played,Bongo Cat,,1336000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-10 18:38:27,Steam,Played,Bongo Cat,,1336000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-10 18:57:45,Discord,Join VC,Channel: 1476667694924300450,,,,,,,,,,
-2026-05-10 19:26:52,Steam,Played,Bongo Cat,,6529000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-10 19:26:52,Steam,Played,Bongo Cat,,6529000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-10 19:47:55,Discord,Join VC,Channel: 1476667694924300450,,,,,,,,,,
 2026-05-10 19:56:14,Discord,Leave VC,Channel: 1476667694924300450 | Duration: 499013,,,,,,,,,,
 2026-05-10 19:57:45,Discord,Join VC,Channel: 880864138581135433,,,,,,,,,,
@@ -10651,14 +10651,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-10 20:25:50,Discord,Leave VC,Channel: 880864138581135433 | Duration: 592200,,,,,,,,,,
 2026-05-10 21:02:04,Steam,Played,Overwatch,,3242000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-05-10 21:56:58,Steam,Played,Scritchy Scratchy,,72000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
-2026-05-10 22:00:48,Steam,Played,Bongo Cat,,4513000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-10 22:00:48,Steam,Played,Bongo Cat,,4513000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-10 22:00:56,Steam,Played,Scritchy Scratchy,,1049000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
 2026-05-10 22:19:12,Steam,Played,Scritchy Scratchy,,14000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
 2026-05-10 22:19:27,Steam,Played,Overwatch,,270000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-05-10 22:27:42,Steam,Played,Scritchy Scratchy,,145000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
-2026-05-11 00:20:52,Steam,Played,Bongo Cat,,146000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-11 00:59:43,Steam,Played,Bongo Cat,,85000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-11 01:34:23,Steam,Played,Bongo Cat,,107000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-11 00:20:52,Steam,Played,Bongo Cat,,146000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-11 00:59:43,Steam,Played,Bongo Cat,,85000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-11 01:34:23,Steam,Played,Bongo Cat,,107000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-11 10:21:45,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,252253.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,appload,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-11 10:25:41,Spotify,Listened to,The Pretty Reckless - Make Me Wanna Die,ios,235653.0,Make Me Wanna Die,The Pretty Reckless,Light Me Up,trackdone,trackdone,True,False,"alternative rock, rock, pop"
 2026-05-11 10:29:20,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,218054.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
@@ -10672,7 +10672,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-11 10:41:51,Spotify,Listened to,Electric Callboy - Everytime We Touch - TEKKNO Version,ios,197250.0,Everytime We Touch - TEKKNO Version,Electric Callboy,Everytime We Touch,trackdone,trackdone,True,False,"metalcore, electronicore, trancecore, metal"
 2026-05-11 10:45:21,Spotify,Listened to,A Day To Remember - The Downfall Of Us All,ios,209093.0,The Downfall Of Us All,A Day To Remember,Homesick,trackdone,trackdone,True,False,"hard rock, rock"
 2026-05-11 10:48:59,Spotify,Listened to,grandson - Stigmata,ios,217459.0,Stigmata,grandson,a modern tragedy vol. 2,trackdone,trackdone,True,False,alternative
-2026-05-11 13:14:14,Steam,Played,Bongo Cat,,8240000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-11 13:14:14,Steam,Played,Bongo Cat,,8240000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-11 14:04:58,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
 2026-05-11 14:05:00,Discord,Leave VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
 2026-05-11 14:05:00,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
@@ -10693,7 +10693,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-11 15:43:10,Spotify,Listened to,Paramore - All I Wanted,ios,1280.0,All I Wanted,Paramore,Brand New Eyes,fwdbtn,fwdbtn,True,True,"pop rock, rock, pop punk, punk"
 2026-05-11 15:45:08,Spotify,Listened to,grandson - Something To Hide,ios,119048.0,Something To Hide,grandson,"I Love You, I’m Trying",fwdbtn,trackdone,True,False,alternative
 2026-05-11 15:48:07,Spotify,Listened to,Halestorm - I Miss the Misery,ios,177902.0,I Miss the Misery,Halestorm,The Strange Case of...,trackdone,fwdbtn,True,True,"hard rock, female fronted, alternative rock, rock"
-2026-05-11 15:51:53,Steam,Played,Bongo Cat,,163000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-11 15:51:53,Steam,Played,Bongo Cat,,163000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-11 15:52:12,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-11 15:52:21,Spotify,Listened to,Linkin Park - The Emptiness Machine,ios,7346.0,The Emptiness Machine,Linkin Park,From Zero,trackdone,backbtn,True,True,"nu metal, rock, rap rock, metal"
 2026-05-11 15:55:47,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,backbtn,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
@@ -10777,16 +10777,16 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-12 14:00:40,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,1270.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-05-12 14:04:05,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,206125.0,We Got the Moves,Electric Callboy,TEKKNO,fwdbtn,trackdone,True,False,"metalcore, electronicore, trancecore, metal"
 2026-05-12 14:06:55,Spotify,Listened to,Barns Courtney - Hellfire,ios,168853.0,Hellfire,Barns Courtney,The Attractions Of Youth,trackdone,trackdone,True,False,alternative
-2026-05-12 16:37:07,Steam,Played,Bongo Cat,,6986000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-12 16:37:07,Steam,Played,Bongo Cat,,6986000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-12 18:29:54,Spotify,Listened to,Bad Omens - Just Pretend,ios,77202.0,Just Pretend,Bad Omens,THE DEATH OF PEACE OF MIND,trackdone,unexpected-exit-while-paused,True,False,metal
 2026-05-12 18:33:03,Spotify,Listened to,The Neighbourhood - Yellow Box,ios,182760.0,Yellow Box,The Neighbourhood,Yellow Box,clickrow,trackdone,False,False,alternative
 2026-05-12 18:36:29,Spotify,Listened to,Bring Me The Horizon - LosT,ios,205482.0,LosT,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-12 18:41:01,Spotify,Listened to,Foo Fighters - The Pretender,ios,269306.0,The Pretender,Foo Fighters,"Echoes, Silence, Patience & Grace",trackdone,trackdone,False,False,"alternative rock, rock, grunge"
 2026-05-12 18:44:36,Spotify,Listened to,Bad Omens - Like A Villain,ios,210685.0,Like A Villain,Bad Omens,THE DEATH OF PEACE OF MIND,trackdone,trackdone,False,False,metal
 2026-05-12 18:48:55,Spotify,Listened to,The Smashing Pumpkins - Bullet With Butterfly Wings - Remastered 2012,ios,258467.0,Bullet With Butterfly Wings - Remastered 2012,The Smashing Pumpkins,Mellon Collie And The Infinite Sadness,trackdone,trackdone,False,False,"rock, alternative rock, dream pop, shoegaze"
-2026-05-12 19:22:44,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-12 20:11:57,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-12 21:00:27,Steam,Played,Bongo Cat,,76000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-12 19:22:44,Steam,Played,Bongo Cat,,93000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-12 20:11:57,Steam,Played,Bongo Cat,,100000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-12 21:00:27,Steam,Played,Bongo Cat,,76000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-12 21:01:37,Spotify,Listened to,Foo Fighters - Everlong,ios,248556.0,Everlong,Foo Fighters,The Colour And The Shape,trackdone,unexpected-exit-while-paused,False,False,"alternative rock, rock, grunge"
 2026-05-12 21:02:44,Steam,Played,Scritchy Scratchy,,80000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
 2026-05-12 21:04:09,Steam,Played,Scritchy Scratchy,,5194000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
@@ -10943,7 +10943,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-18 07:34:38,Maps,Viewed,Friends,,,,,,,,,,
 2026-05-18 10:53:29,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-18 10:53:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
-2026-05-18 13:02:35,Steam,Played,Bongo Cat,,1913000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-18 13:02:35,Steam,Played,Bongo Cat,,1913000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-18 14:40:18,Steam,Played,Scritchy Scratchy,,7481000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
 2026-05-18 15:21:49,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
 2026-05-18 16:35:27,Discord,Leave VC,Channel: 1442593500783968333 | Server: 1442593498833621086 | Duration: 4417171,,,,,,,,,,
@@ -11006,7 +11006,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-20 14:00:10,Maps,Directions to,"Deutsche Post Filiale 555, Deutsche Post Shop München GmbH, Sparkassenstraße 17, 80331 München",,,,,,,,,,
 2026-05-20 14:00:30,Maps,Directions to,"Deutsche Post Filiale 555, Deutsche Post Shop München GmbH, Sparkassenstraße 17, 80331 München",,,,,,,,,,
 2026-05-20 14:00:35,Maps,Directions to,"Deutsche Post Filiale 555, Deutsche Post Shop München GmbH, Sparkassenstraße 17, 80331 München",,,,,,,,,,
-2026-05-20 14:57:23,Steam,Played,Bongo Cat,,14949000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-20 14:57:23,Steam,Played,Bongo Cat,,14949000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-20 15:11:36,Spotify,Listened to,Against The Current - blindfolded,ios,26550.0,blindfolded,Against The Current,blindfolded,trackdone,unexpected-exit-while-paused,True,False,alternative
 2026-05-20 17:35:11,Spotify,Listened to,Against The Current - blindfolded,ios,172691.0,blindfolded,Against The Current,blindfolded,appload,trackdone,True,False,alternative
 2026-05-20 17:38:26,Spotify,Listened to,Seether - Fake It,ios,193893.0,Fake It,Seether,Finding Beauty In Negative Spaces,trackdone,trackdone,True,False,"hard rock, rock"
@@ -11027,9 +11027,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-20 18:28:54,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,238756.0,can u see me in the dark?,Halestorm,can u see me in the dark?,trackdone,trackdone,True,False,"hard rock, female fronted, alternative rock, rock"
 2026-05-20 18:32:15,Spotify,Listened to,Breaking Benjamin - The Diary of Jane - Single Version,ios,200547.0,The Diary of Jane - Single Version,Breaking Benjamin,Phobia,trackdone,trackdone,True,False,"alternative metal, post-grunge, alternative rock, metal"
 2026-05-20 18:36:16,Spotify,Listened to,Bring Me The Horizon - Top 10 staTues tHat CriEd bloOd,ios,240590.0,Top 10 staTues tHat CriEd bloOd,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
-2026-05-20 19:31:25,Steam,Played,Bongo Cat,,12350000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-20 19:31:25,Steam,Played,Bongo Cat,,12350000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-20 22:00:37,Spotify,Listened to,Set It Off - Fake Ass Friends,ios,113835.0,Fake Ass Friends,Set It Off,Set It Off,trackdone,unexpected-exit-while-paused,True,False,alternative
-2026-05-20 23:50:58,Steam,Played,Bongo Cat,,6660000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-20 23:50:58,Steam,Played,Bongo Cat,,6660000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-21 07:37:29,Maps,Searched for,c&a,,,,,,,,,,
 2026-05-21 07:37:40,Maps,Viewed,C&A München,,,,,,,,,,
 2026-05-21 12:39:34,Spotify,Listened to,Set It Off - Fake Ass Friends,ios,27104.0,Fake Ass Friends,Set It Off,Set It Off,appload,trackdone,True,False,alternative
@@ -11073,7 +11073,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-22 10:01:37,Spotify,Listened to,SiM - The Rumbling,ios,13718.0,The Rumbling,SiM,The Rumbling,clickrow,endplay,False,True,"rock, electronic, dubstep"
 2026-05-22 10:01:39,Spotify,Listened to,SiM - The Rumbling (TV Size),ios,2560.0,The Rumbling (TV Size),SiM,The Rumbling (TV Size),clickrow,endplay,False,True,"rock, electronic, dubstep"
 2026-05-22 10:01:47,Spotify,Listened to,SiM - Under the Tree,ios,7424.0,Under the Tree,SiM,Under the Tree,clickrow,endplay,False,True,"rock, electronic, dubstep"
-2026-05-22 17:24:24,Steam,Played,Bongo Cat,,66000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-22 17:24:24,Steam,Played,Bongo Cat,,66000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-22 19:29:24,Maps,Directions to,"Work",,,,,,,,,,arbeit
 2026-05-22 19:29:24,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-22 19:29:28,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
@@ -11206,10 +11206,10 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-24 22:42:30,Steam,Played,Elden Ring,,6651000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-25 08:55:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
 2026-05-25 08:55:29,Maps,Directions to,"Home",,,,,,,,,,home
-2026-05-25 17:58:23,Steam,Played,Bongo Cat,,16000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-25 17:58:23,Steam,Played,Bongo Cat,,16000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-25 17:59:18,Steam,Played,Elden Ring,,25000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-25 18:00:01,Steam,Played,Elden Ring,,6917000.0,,,,,,,,"Action, RPG, singleplayer"
-2026-05-25 22:24:07,Steam,Played,Bongo Cat,,152000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-25 22:24:07,Steam,Played,Bongo Cat,,152000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-25 22:25:03,Steam,Played,Elden Ring,,26000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-25 22:25:46,Steam,Played,Elden Ring,,3916000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-26 12:00:00,Calendar,Event,[Luca] Lernen mit Vyno,,,,,,,,,,Luca
@@ -11249,12 +11249,12 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-26 18:20:48,Spotify,Listened to,Palaye Royale - Showbiz,ios,165733.0,Showbiz,Palaye Royale,Death or Glory,fwdbtn,trackdone,True,False,"alternative rock, rock, glam rock"
 2026-05-26 19:58:11,Discord,Join VC,Channel: 880864138581135433,,,,,,,,,,
 2026-05-26 20:13:17,Discord,Leave VC,Channel: 880864138581135433 | Duration: 904070,,,,,,,,,,
-2026-05-26 21:04:19,Steam,Played,Bongo Cat,,2858000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-26 21:04:19,Steam,Played,Bongo Cat,,2858000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-26 21:51:58,Steam,Played,Overwatch,,1205000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-05-27 10:40:02,Maps,Directions to,Doctors,,,,,,,,,,
-2026-05-27 13:40:52,Steam,Played,Bongo Cat,,4723000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-27 15:28:51,Steam,Played,Bongo Cat,,1782000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-05-27 18:45:18,Steam,Played,Bongo Cat,,27000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-05-27 13:40:52,Steam,Played,Bongo Cat,,4723000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-27 15:28:51,Steam,Played,Bongo Cat,,1782000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-05-27 18:45:18,Steam,Played,Bongo Cat,,27000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-27 18:46:13,Steam,Played,Elden Ring,,2571000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-27 19:28:49,Discord,Join VC,Channel: 1024713876769611827 | Server: 991744002527346748,,,,,,,,,,
 2026-05-27 19:38:12,Discord,Leave VC,Channel: 1024713876769611827 | Server: 991744002527346748 | Duration: 562110,,,,,,,,,,
@@ -12090,7 +12090,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-16 15:36:47,Spotify,Listened to,The Smashing Pumpkins - Bullet With Butterfly Wings - Remastered 2012,ios,1200.0,Bullet With Butterfly Wings - Remastered 2012,The Smashing Pumpkins,Mellon Collie And The Infinite Sadness,fwdbtn,fwdbtn,False,True,"rock, alternative rock, dream pop, shoegaze"
 2026-06-16 15:36:50,Spotify,Listened to,Foo Fighters - Everlong,ios,2890.0,Everlong,Foo Fighters,The Colour And The Shape,fwdbtn,fwdbtn,False,True,"alternative rock, rock, grunge"
 2026-06-16 15:39:36,Spotify,Listened to,Waterparks - PROWLER,ios,165690.0,PROWLER,Waterparks,PROWLER,fwdbtn,trackdone,False,False,"rock, alternative rock, pop punk, pop rock, punk"
-2026-06-16 15:40:13,Steam,Played,Bongo Cat,,13874000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-16 15:40:13,Steam,Played,Bongo Cat,,13874000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-16 15:42:29,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,172171.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,trackdone,trackdone,False,False,"alternative rock, rock, glam rock"
 2026-06-16 15:46:10,Spotify,Listened to,Bring Me The Horizon - Top 10 staTues tHat CriEd bloOd,ios,220380.0,Top 10 staTues tHat CriEd bloOd,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-06-16 15:46:11,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,1170.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
@@ -12123,7 +12123,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-16 20:56:09,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 6433536,,,,,,,,,,
 2026-06-16 21:03:07,Steam,Played,Overwatch,,47000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-16 21:03:56,Steam,Played,Overwatch,,6909000.0,,,,,,,,"Action, Free To Play, multiplayer"
-2026-06-17 14:06:59,Steam,Played,Bongo Cat,,10525000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-17 14:06:59,Steam,Played,Bongo Cat,,10525000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-17 15:46:41,Spotify,Listened to,Twenty One Pilots - Chlorine,ios,39220.0,Chlorine,Twenty One Pilots,Trench,trackdone,unexpected-exit-while-paused,True,False,"alternative, alternative rock, indie pop, alternative rap"
 2026-06-17 15:48:17,Spotify,Listened to,The Downtown Fiction - I Just Wanna Run,ios,85680.0,I Just Wanna Run,The Downtown Fiction,Let's Be Animals,playbtn,fwdbtn,True,True,alternative
 2026-06-17 15:51:17,Spotify,Listened to,Fall Out Boy - We Didn’t Start The Fire (Bonus Track),ios,180130.0,We Didn’t Start The Fire (Bonus Track),Fall Out Boy,So Much (For) Stardust,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
@@ -12160,15 +12160,15 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-17 16:24:28,Spotify,Listened to,Barns Courtney - Kicks,ios,1150.0,Kicks,Barns Courtney,The Attractions Of Youth,fwdbtn,fwdbtn,True,True,alternative
 2026-06-17 16:24:30,Spotify,Listened to,Halestorm - I Miss the Misery,ios,1810.0,I Miss the Misery,Halestorm,The Strange Case of...,fwdbtn,fwdbtn,True,True,"hard rock, female fronted, alternative rock, rock"
 2026-06-17 16:27:40,Spotify,Listened to,Linkin Park - The Emptiness Machine,ios,190428.0,The Emptiness Machine,Linkin Park,From Zero,fwdbtn,trackdone,True,False,"nu metal, rock, rap rock, metal"
-2026-06-17 17:32:00,Steam,Played,Bongo Cat,,236000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-17 17:32:00,Steam,Played,Bongo Cat,,236000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-17 18:10:27,Discord,Join VC,Channel: 1024713876769611827 | Server: 991744002527346748,,,,,,,,,,
 2026-06-17 18:43:36,Discord,Join VC,Channel: 1470866307233742960,,,,,,,,,,
 2026-06-17 18:43:36,Discord,Leave VC,Channel: 1024713876769611827 | Server: 991744002527346748 | Duration: 1987191,,,,,,,,,,
-2026-06-17 19:01:53,Steam,Played,Bongo Cat,,1190000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-17 20:02:53,Steam,Played,Bongo Cat,,210000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-17 19:01:53,Steam,Played,Bongo Cat,,1190000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-17 20:02:53,Steam,Played,Bongo Cat,,210000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-17 20:21:50,Steam,Played,Overwatch,,7264000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-17 20:25:55,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 6137832,,,,,,,,,,
-2026-06-17 21:03:54,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-17 21:03:54,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-18 12:25:41,Spotify,Listened to,Nothing But Thieves - Is Everybody Going Crazy?,ios,90.0,Is Everybody Going Crazy?,Nothing But Thieves,Moral Panic,trackdone,unexpected-exit-while-paused,True,False,"alternative rock, rock, pop rock"
 2026-06-18 12:29:44,Spotify,Listened to,Nothing But Thieves - Is Everybody Going Crazy?,ios,237555.0,Is Everybody Going Crazy?,Nothing But Thieves,Moral Panic,appload,trackdone,True,False,"alternative rock, rock, pop rock"
 2026-06-18 12:31:25,Spotify,Listened to,Nothing But Thieves - Forever & Ever More,ios,100470.0,Forever & Ever More,Nothing But Thieves,What Did You Think When You Made Me This Way?,trackdone,fwdbtn,True,True,"alternative rock, rock, pop rock"
@@ -12337,7 +12337,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-19 22:08:29,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 5228341,,,,,,,,,,
 2026-06-19 22:31:08,Steam,Played,Balatro,,475000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-06-19 22:39:08,Steam,Played,Overwatch,,5401000.0,,,,,,,,"Action, Free To Play, multiplayer"
-2026-06-20 15:50:37,Steam,Played,Bongo Cat,,13036000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-20 15:50:37,Steam,Played,Bongo Cat,,13036000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-20 18:58:21,Discord,Join VC,Channel: 1470866307233742960,,,,,,,,,,
 2026-06-20 21:00:18,Steam,Played,Overwatch,,4983000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-20 21:28:45,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 9023098,,,,,,,,,,
@@ -12358,9 +12358,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-22 09:03:40,Maps,Viewed,Castellers Monument,,,,,,,,,,
 2026-06-22 09:03:52,Maps,Viewed,Museu Nacional d'Art de Catalunya,,,,,,,,,,
 2026-06-22 09:03:52,Maps,Viewed,Mirador Barcelona,,,,,,,,,,
-2026-06-22 12:04:33,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-22 12:27:25,Steam,Played,Bongo Cat,,9000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-22 12:27:37,Steam,Played,Bongo Cat,,16109000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-22 12:04:33,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-22 12:27:25,Steam,Played,Bongo Cat,,9000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-22 12:27:37,Steam,Played,Bongo Cat,,16109000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-22 14:58:05,Spotify,Listened to,Bring Me The Horizon - in the dark,ios,187710.0,in the dark,Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-06-22 14:59:34,Spotify,Listened to,Bring Me The Horizon - in the dark,ios,83477.0,in the dark,Bring Me The Horizon,amo,appload,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-06-22 14:59:36,Spotify,Listened to,Bad Omens - Like A Villain,ios,1850.0,Like A Villain,Bad Omens,THE DEATH OF PEACE OF MIND,trackdone,fwdbtn,True,True,metal
@@ -12411,13 +12411,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-22 15:48:15,Spotify,Listened to,Electric Callboy - TANZNEID,ios,185172.0,TANZNEID,Electric Callboy,TANZNEID,fwdbtn,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
 2026-06-22 15:48:19,Spotify,Listened to,Hannah Grae - Bitch,ios,3450.0,Bitch,Hannah Grae,Bitch,trackdone,fwdbtn,False,True,pop
 2026-06-22 15:48:24,Spotify,Listened to,Bring Me The Horizon - LosT,ios,4810.0,LosT,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,endplay,False,True,"metalcore, alternative rock, alternative metal, metal"
-2026-06-22 17:27:56,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-22 18:03:19,Steam,Played,Bongo Cat,,6092000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-22 17:27:56,Steam,Played,Bongo Cat,,60000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-22 18:03:19,Steam,Played,Bongo Cat,,6092000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-22 19:09:31,Discord,Join VC,Channel: 1470866307233742960,,,,,,,,,,
 2026-06-22 19:57:10,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 2858024,,,,,,,,,,
 2026-06-22 19:57:10,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
-2026-06-22 20:17:05,Steam,Played,Bongo Cat,,121000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-22 21:06:15,Steam,Played,Bongo Cat,,1053000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-22 20:17:05,Steam,Played,Bongo Cat,,121000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-22 21:06:15,Steam,Played,Bongo Cat,,1053000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-22 21:20:01,Steam,Played,Overwatch,,2226000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-22 21:32:06,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 5694602,,,,,,,,,,
 2026-06-22 21:57:27,Steam,Played,MECCHA CHAMELEON,,4179000.0,,,,,,,,"Casual, multiplayer"
@@ -12510,13 +12510,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-23 17:32:20,Spotify,Listened to,Friday Pilots Club - Sleeping On The Ceiling,ios,118200.0,Sleeping On The Ceiling,Friday Pilots Club,Sleeping On The Ceiling,trackdone,trackdone,True,False,alternative
 2026-06-23 17:36:50,Spotify,Listened to,Foo Fighters - The Pretender,ios,269306.0,The Pretender,Foo Fighters,"Echoes, Silence, Patience & Grace",trackdone,trackdone,True,False,"alternative rock, rock, grunge"
 2026-06-23 17:40:19,Spotify,Listened to,Cage The Elephant - Cigarette Daydreams,ios,208760.0,Cigarette Daydreams,Cage The Elephant,Melophobia,trackdone,trackdone,True,False,"rock, alternative rock, indie rock, garage rock"
-2026-06-23 19:31:13,Steam,Played,Bongo Cat,,6918000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-23 19:31:13,Steam,Played,Bongo Cat,,6918000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-23 23:13:06,Steam,Played,Balatro,,2128000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-06-24 12:00:42,Steam,Played,Bongo Cat,,600000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-24 12:36:25,Steam,Played,Bongo Cat,,1428000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-24 12:00:42,Steam,Played,Bongo Cat,,600000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-24 12:36:25,Steam,Played,Bongo Cat,,1428000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-24 13:00:14,Steam,Played,Balatro,,647000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-06-24 13:32:48,Steam,Played,Bongo Cat,,4000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-06-24 13:35:18,Steam,Played,Bongo Cat,,13350000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-24 13:32:48,Steam,Played,Bongo Cat,,4000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-06-24 13:35:18,Steam,Played,Bongo Cat,,13350000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-24 14:00:00,Calendar,Event,[Jannik] Zahnarzttermin,,,,,,,,,,Jannik
 2026-06-24 15:42:04,Spotify,Listened to,Bring Me The Horizon - medicine,ios,225810.0,medicine,Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-06-24 15:45:53,Spotify,Listened to,Bad Omens - Like A Villain,ios,0.0,Like A Villain,Bad Omens,THE DEATH OF PEACE OF MIND,trackdone,fwdbtn,True,True,metal
@@ -12603,7 +12603,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-25 13:05:37,Steam,Played,Balatro,,2074000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-06-25 13:20:10,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
 2026-06-25 13:42:20,Discord,Leave VC,Channel: 1442593500783968333 | Server: 1442593498833621086 | Duration: 1329610,,,,,,,,,,
-2026-06-25 15:20:38,Steam,Played,Bongo Cat,,3395000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-25 15:20:38,Steam,Played,Bongo Cat,,3395000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-25 16:03:58,Spotify,Listened to,Twenty One Pilots - Overcompensate,ios,69160.0,Overcompensate,Twenty One Pilots,Clancy,playbtn,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
 2026-06-25 16:06:26,Spotify,Listened to,Loveless - happier than ever,ios,147456.0,happier than ever,Loveless,happier than ever,fwdbtn,trackdone,True,False,rock
 2026-06-25 16:06:30,Spotify,Listened to,Linkin Park - One Step Closer,ios,3380.0,One Step Closer,Linkin Park,Hybrid Theory,trackdone,fwdbtn,True,True,"nu metal, rock, rap rock, metal"
@@ -12694,7 +12694,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-27 10:06:39,Maps,Viewed,Thien Hom - Thai Massage München,,,,,,,,,,
 2026-06-27 10:08:06,Maps,Visited,http://www.thienhom.de/?gad_campaignid=19920715819&wbraid={wbraid},,,,,,,,,,
 2026-06-27 13:00:00,Calendar,Event,[Jannik] Spielenachmittag,,,,,,,,,,Jannik
-2026-06-27 14:13:09,Steam,Played,Bongo Cat,,4688000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-27 14:13:09,Steam,Played,Bongo Cat,,4688000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-27 14:16:54,Spotify,Listened to,The Ghost Club - Same Graves,ios,105920.0,Same Graves,The Ghost Club,The Ghost Club,trackdone,unexpected-exit-while-paused,True,False,alternative
 2026-06-27 14:17:00,Spotify,Listened to,Bring Me The Horizon - Dehumanized,ios,2040.0,Dehumanized,Bring Me The Horizon,Dehumanized,unknown,endplay,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-06-27 14:20:21,Spotify,Listened to,Nothing But Thieves - City Haunts,ios,191389.0,City Haunts,Nothing But Thieves,Dead Club City,fwdbtn,trackdone,True,False,"alternative rock, rock, pop rock"
@@ -12743,7 +12743,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-27 15:31:17,Steam,Played,Balatro,,2061000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-06-27 18:58:50,Steam,Played,Overwatch,,2558000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-27 19:30:00,Calendar,Event,Toto kommt vorbei,,,,,,,,,,Both
-2026-06-27 19:41:28,Steam,Played,Bongo Cat,,2535000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-06-27 19:41:28,Steam,Played,Bongo Cat,,2535000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-06-27 20:16:36,Steam,Played,Balatro,,9653000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-06-27 23:03:21,Steam,Played,Overwatch,,3124000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-06-28 18:25:12,Steam,Played,Balatro,,1385000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -12943,11 +12943,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-01 15:08:34,Spotify,Listened to,BABYMETAL - RATATATA,ios,217033.0,RATATATA,BABYMETAL,METAL FORTH,trackdone,trackdone,True,False,metal
 2026-07-01 15:12:04,Spotify,Listened to,Linkin Park - Good Things Go,ios,209845.0,Good Things Go,Linkin Park,From Zero,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
 2026-07-01 15:16:33,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,268861.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
-2026-07-01 16:02:23,Steam,Played,Bongo Cat,,2150000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-01 16:02:23,Steam,Played,Bongo Cat,,2150000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-01 16:02:59,Steam,Played,Balatro,,651000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-01 17:16:06,Steam,Played,Bongo Cat,,92000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-01 17:16:06,Steam,Played,Bongo Cat,,92000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-01 17:18:11,Steam,Played,Balatro,,4036000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-01 18:31:05,Steam,Played,Bongo Cat,,653000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-01 18:31:05,Steam,Played,Bongo Cat,,653000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-01 18:37:24,Steam,Played,Balatro,,1243000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-01 19:00:00,Calendar,Event,[Jannik] Sushi Essen,,,,,,,,,,Jannik
 2026-07-01 20:48:32,Steam,Played,Balatro,,1193000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -13320,7 +13320,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-05 12:11:41,Spotify,Listened to,Dead Poet Society - Sound and Silence,osx,171920.0,Sound and Silence,Dead Poet Society,Axiom,trackdone,trackdone,False,False,rock
 2026-07-05 12:16:03,Spotify,Listened to,Dead Poet Society - I Never Loved Myself Like I Loved You,osx,261680.0,I Never Loved Myself Like I Loved You,Dead Poet Society,-!-,trackdone,trackdone,False,False,rock
 2026-07-05 12:20:12,Spotify,Listened to,Dead Poet Society - Animation,osx,248745.0,Animation,Dead Poet Society,Dempsey,trackdone,trackdone,False,False,rock
-2026-07-05 12:23:16,Steam,Played,Bongo Cat,,8892000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 12:23:16,Steam,Played,Bongo Cat,,8892000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-05 12:23:40,Spotify,Listened to,Dead Poet Society - My Condition,osx,207670.0,My Condition,Dead Poet Society,FISSION,trackdone,trackdone,False,False,rock
 2026-07-05 12:27:16,Spotify,Listened to,Dead Poet Society - Bacalar,osx,215531.0,Bacalar,Dead Poet Society,Bacalar,trackdone,trackdone,False,False,rock
 2026-07-05 12:30:56,Spotify,Listened to,Dead Poet Society - .loveyoulikethat.,osx,219333.0,.loveyoulikethat.,Dead Poet Society,-!-,trackdone,trackdone,False,False,rock
@@ -13410,21 +13410,21 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-05 16:17:29,Spotify,Listened to,Dead Poet Society - .intoodeep.,osx,219907.0,.intoodeep.,Dead Poet Society,-!-,trackdone,trackdone,False,False,rock
 2026-07-05 16:20:58,Spotify,Listened to,Dead Poet Society - Sinner Systems,osx,208620.0,Sinner Systems,Dead Poet Society,Sinner Systems,trackdone,trackdone,False,False,rock
 2026-07-05 16:24:39,Spotify,Listened to,Dead Poet Society - I hope you hate me.,osx,220219.0,I hope you hate me.,Dead Poet Society,FISSION,trackdone,trackdone,False,False,rock
-2026-07-05 16:26:41,Steam,Played,Bongo Cat,,6166000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 16:26:41,Steam,Played,Bongo Cat,,6166000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-05 16:27:40,Spotify,Listened to,Dead Poet Society - American Blood,osx,181097.0,American Blood,Dead Poet Society,American Blood,trackdone,trackdone,False,False,rock
 2026-07-05 17:25:07,Spotify,Listened to,Dead Poet Society - Roach,ios,94130.0,Roach,Dead Poet Society,Roach,clickrow,unexpected-exit-while-paused,False,False,rock
-2026-07-05 18:09:30,Steam,Played,Bongo Cat,,2433000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 18:09:30,Steam,Played,Bongo Cat,,2433000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-05 18:42:27,Discord,Join VC,Channel: 941425289777541190 | Server: 753556257377353738,,,,,,,,,,
 2026-07-05 18:42:51,Discord,Leave VC,Channel: 941425289777541190 | Server: 753556257377353738 | Duration: 22816,,,,,,,,,,
 2026-07-05 18:42:52,Discord,Join VC,Channel: 941425289777541190 | Server: 753556257377353738,,,,,,,,,,
 2026-07-05 18:43:00,Discord,Leave VC,Channel: 941425289777541190 | Server: 753556257377353738 | Duration: 0,,,,,,,,,,
 2026-07-05 18:43:27,Discord,Join VC,Channel: 941425289777541190 | Server: 753556257377353738,,,,,,,,,,
-2026-07-05 19:21:25,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-07-05 19:54:29,Steam,Played,Bongo Cat,,251000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 19:21:25,Steam,Played,Bongo Cat,,98000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-07-05 19:54:29,Steam,Played,Bongo Cat,,251000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-05 20:31:15,Discord,Leave VC,Channel: 941425289777541190 | Server: 753556257377353738 | Duration: 6449195,,,,,,,,,,
-2026-07-05 20:32:40,Steam,Played,Bongo Cat,,121000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 20:32:40,Steam,Played,Bongo Cat,,121000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-05 20:42:28,Steam,Played,MECCHA CHAMELEON,,6498000.0,,,,,,,,"Casual, multiplayer"
-2026-07-05 21:13:18,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-05 21:13:18,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-06 09:02:02,Spotify,Listened to,Dead Poet Society - Running In Circles,ios,233322.0,Running In Circles,Dead Poet Society,FISSION,fwdbtn,trackdone,False,False,rock
 2026-07-06 09:04:34,Spotify,Listened to,Dead Poet Society - .CoDA.,osx,93832.0,.CoDA.,Dead Poet Society,-!-,trackdone,remote,False,False,rock
 2026-07-06 09:05:37,Spotify,Listened to,Dead Poet Society - HURT (feat. The Warning),ios,213925.0,HURT (feat. The Warning),Dead Poet Society,HURT (feat. The Warning),trackdone,trackdone,False,False,rock
@@ -13651,19 +13651,19 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-10 16:30:00,Calendar,Event,Trip nach Landshut,,,,,,,,,,Both
 2026-07-11 12:21:44,Steam,Played,Balatro,,569000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-11 12:39:41,Steam,Played,Balatro,,2126000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-11 14:06:43,Steam,Played,Bongo Cat,,114000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-07-11 14:39:01,Steam,Played,Bongo Cat,,15478000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-11 14:06:43,Steam,Played,Bongo Cat,,114000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-07-11 14:39:01,Steam,Played,Bongo Cat,,15478000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-11 18:57:04,Steam,Played,Balatro,,1390000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-11 19:09:19,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-07-11 19:10:12,Maps,Viewed,Niu Asian Café München,,,,,,,,,,essen
 2026-07-11 19:10:58,Maps,Viewed,Niu Asian Café München,,,,,,,,,,essen
 2026-07-11 20:15:57,Steam,Played,Balatro,,5911000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-12 19:18:49,Steam,Played,Bongo Cat,,331000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-12 19:18:49,Steam,Played,Bongo Cat,,331000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-12 19:38:14,Steam,Played,Balatro,,2199000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-12 20:30:11,Steam,Played,Balatro,,557000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-12 20:39:37,Steam,Played,Balatro,,30000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-12 20:40:15,Steam,Played,Balatro,,4417000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-12 20:43:06,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-12 20:43:06,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-13 08:01:18,Spotify,Listened to,Nothing But Thieves - Stray Dogs,ios,0.0,Stray Dogs,Nothing But Thieves,Stray Dogs,unknown,unexpected-exit,False,False,"alternative rock, rock, pop rock"
 2026-07-13 08:07:49,Spotify,Listened to,Twenty One Pilots - Chlorine,ios,322170.0,Chlorine,Twenty One Pilots,Trench,playbtn,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
 2026-07-13 08:07:50,Spotify,Listened to,Barns Courtney - Supernatural,ios,1390.0,Supernatural,Barns Courtney,Supernatural,fwdbtn,fwdbtn,True,True,alternative
@@ -13752,8 +13752,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-14 07:35:58,Spotify,Listened to,Twenty One Pilots - Paladin Strait,ios,267300.0,Paladin Strait,Twenty One Pilots,Clancy,trackdone,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
 2026-07-14 07:36:00,Spotify,Listened to,Bring Me The Horizon - medicine,ios,1660.0,medicine,Bring Me The Horizon,amo,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-07-14 07:38:18,Spotify,Listened to,Twenty One Pilots - Shy Away,ios,138530.0,Shy Away,Twenty One Pilots,Scaled And Icy,fwdbtn,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
-2026-07-14 12:21:21,Steam,Played,Bongo Cat,,15000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-07-14 12:21:39,Steam,Played,Bongo Cat,,12275000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 12:21:21,Steam,Played,Bongo Cat,,15000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-07-14 12:21:39,Steam,Played,Bongo Cat,,12275000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 13:53:55,Spotify,Listened to,Twenty One Pilots - Drum Show,ios,189520.0,Drum Show,Twenty One Pilots,Breach,fwdbtn,unexpected-exit-while-paused,True,False,"alternative, alternative rock, indie pop, alternative rap"
 2026-07-14 13:57:41,Spotify,Listened to,Friday Pilots Club - Ms. Supernova,ios,221693.0,Ms. Supernova,Friday Pilots Club,Life Support / Ms. Supernova,fwdbtn,trackdone,True,False,alternative
 2026-07-14 14:01:48,Spotify,Listened to,Dead Poet Society - Animation,ios,246150.0,Animation,Dead Poet Society,Dempsey,trackdone,fwdbtn,True,True,rock
@@ -13804,9 +13804,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-14 14:51:48,Spotify,Listened to,Twenty One Pilots - Paladin Strait,ios,272290.0,Paladin Strait,Twenty One Pilots,Clancy,trackdone,fwdbtn,True,True,"alternative, alternative rock, indie pop, alternative rap"
 2026-07-14 14:51:50,Spotify,Listened to,Bring Me The Horizon - medicine,ios,1910.0,medicine,Bring Me The Horizon,amo,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-07-14 14:54:45,Spotify,Listened to,Twenty One Pilots - Shy Away,ios,175044.0,Shy Away,Twenty One Pilots,Scaled And Icy,fwdbtn,trackdone,True,False,"alternative, alternative rock, indie pop, alternative rap"
-2026-07-14 16:35:03,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 16:35:03,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 17:07:15,Spotify,Listened to,Twenty One Pilots - Drum Show,ios,98860.0,Drum Show,Twenty One Pilots,Breach,trackdone,endplay,True,True,"alternative, alternative rock, indie pop, alternative rap"
-2026-07-14 17:08:27,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 17:08:27,Steam,Played,Bongo Cat,,99000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 17:09:54,Spotify,Listened to,Twenty One Pilots - Lavish,ios,158867.0,Lavish,Twenty One Pilots,Clancy,playbtn,trackdone,False,False,"alternative, alternative rock, indie pop, alternative rap"
 2026-07-14 17:11:54,Spotify,Listened to,Bring Me The Horizon - Doomed,ios,119150.0,Doomed,Bring Me The Horizon,That's The Spirit,trackdone,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-07-14 17:15:43,Spotify,Listened to,The Offspring - The Kids Aren't Alright,ios,0.0,The Kids Aren't Alright,The Offspring,Americana,trackdone,fwdbtn,False,True,"rock, punk rock, pop punk, punk"
@@ -13843,7 +13843,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-14 17:38:23,Spotify,Listened to,Falling In Reverse - Popular Monster,ios,84020.0,Popular Monster,Falling In Reverse,Popular Monster,clickrow,fwdbtn,True,True,"hard rock, rock"
 2026-07-14 17:38:24,Spotify,Listened to,Set It Off - Fake Ass Friends,ios,1320.0,Fake Ass Friends,Set It Off,Set It Off,fwdbtn,fwdbtn,True,True,alternative
 2026-07-14 17:38:44,Spotify,Listened to,Arcane - Paint The Town Blue (from the series Arcane League of Legends),ios,19460.0,Paint The Town Blue (from the series Arcane League of Legends),Arcane,Arcane League of Legends: Season 2 (Soundtrack from the Animated Series),fwdbtn,fwdbtn,True,True,"pop rap, trap metal, metal"
-2026-07-14 17:46:16,Steam,Played,Bongo Cat,,95000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 17:46:16,Steam,Played,Bongo Cat,,95000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 18:01:26,Spotify,Listened to,Bring Me The Horizon - Throne,ios,300730.0,Throne,Bring Me The Horizon,That's The Spirit,fwdbtn,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-07-14 18:04:07,Spotify,Listened to,MIYAVI - Snakes (from the series Arcane League of Legends),ios,161377.0,Snakes (from the series Arcane League of Legends),MIYAVI,Snakes (from the series Arcane League of Legends),trackdone,trackdone,True,False,"rock, guitarist, visual kei"
 2026-07-14 18:05:06,Spotify,Listened to,Dead Poet Society - .SALT.,ios,57812.0,.SALT.,Dead Poet Society,-!-,trackdone,fwdbtn,True,True,rock
@@ -13851,10 +13851,10 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-14 18:08:34,Spotify,Listened to,Bad Omens - Just Pretend,ios,204677.0,Just Pretend,Bad Omens,THE DEATH OF PEACE OF MIND,fwdbtn,trackdone,True,False,metal
 2026-07-14 18:11:50,Spotify,Listened to,Linkin Park - The Emptiness Machine,ios,190428.0,The Emptiness Machine,Linkin Park,From Zero,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
 2026-07-14 18:15:41,Spotify,Listened to,Linkin Park - BURN IT DOWN,ios,230253.0,BURN IT DOWN,Linkin Park,LIVING THINGS,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
-2026-07-14 18:35:06,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 18:35:06,Steam,Played,Bongo Cat,,61000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 19:30:44,Discord,Join VC,Channel: 1470866307233742960,,,,,,,,,,
-2026-07-14 19:48:12,Steam,Played,Bongo Cat,,1735000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-07-14 20:49:15,Steam,Played,Bongo Cat,,82000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-07-14 19:48:12,Steam,Played,Bongo Cat,,1735000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-07-14 20:49:15,Steam,Played,Bongo Cat,,82000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-14 20:50:04,Discord,Leave VC,Channel: 1470866307233742960 | Duration: 4759033,,,,,,,,,,
 2026-07-14 21:31:07,Steam,Played,Overwatch,,4735000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-07-14 23:02:30,Steam,Played,Balatro,,1800000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -15020,7 +15020,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-07 16:48:10,Spotify,Listened to,Bring Me The Horizon - sugar honey ice & tea,ios,5110.0,sugar honey ice & tea,Bring Me The Horizon,amo,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-08-07 16:48:14,Spotify,Listened to,PVRIS - GODDESS,ios,3940.0,GODDESS,PVRIS,EVERGREEN,fwdbtn,fwdbtn,True,True,"rock, pop rock, alternative rock, electronic rock"
 2026-08-07 16:49:48,Spotify,Listened to,Nothing But Thieves - Evolution,ios,93610.0,Evolution,Nothing But Thieves,Evolution,fwdbtn,fwdbtn,True,True,"alternative rock, rock, pop rock"
-2026-08-07 22:23:46,Steam,Played,Bongo Cat,,17000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-08-07 22:23:46,Steam,Played,Bongo Cat,,17000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-08-07 22:24:13,Steam,Played,Balatro,,2554000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-08-08 10:26:12,Spotify,Listened to,Bring Me The Horizon - LosT,ios,172280.0,LosT,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-08-08 13:19:17,Spotify,Listened to,Bring Me The Horizon - LosT,ios,2540.0,LosT,Bring Me The Horizon,POST HUMAN: NeX GEn,appload,endplay,True,True,"metalcore, alternative rock, alternative metal, metal"
@@ -16353,7 +16353,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-05 12:54:28,Maps,Searched for,venice,,,,,,,,,,
 2026-09-05 12:54:38,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-09-05 12:54:48,Maps,Viewed,Frary's,,,,,,,,,,
-2026-09-05 13:20:21,Steam,Played,Bongo Cat,,11427000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-09-05 13:20:21,Steam,Played,Bongo Cat,,11427000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-09-05 14:07:08,Spotify,Listened to,Dead Poet Society - Cold,ios,1088.0,Cold,Dead Poet Society,Cold,appload,unexpected-exit-while-paused,False,False,rock
 2026-09-05 14:10:49,Spotify,Listened to,Anime Titties - Carpet Flavored Betty,ios,213289.0,Carpet Flavored Betty,Anime Titties,Are You Still Watching?,clickrow,trackdone,False,False,"rock, hip hop, chicago, underground hip hop"
 2026-09-05 14:12:45,Spotify,Listened to,Nothing But Thieves - Ban All the Music,ios,115050.0,Ban All the Music,Nothing But Thieves,Nothing But Thieves,trackdone,fwdbtn,False,True,"alternative rock, rock, pop rock"
@@ -16368,11 +16368,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-05 14:23:32,Spotify,Listened to,Catch Your Breath - Dial Tone,ios,1130.0,Dial Tone,Catch Your Breath,Shame On Me,fwdbtn,fwdbtn,False,True,"nu metal, metal"
 2026-09-05 14:23:34,Spotify,Listened to,The Devil Wears Prada - Ritual,ios,1640.0,Ritual,The Devil Wears Prada,Flowers,fwdbtn,fwdbtn,False,True,"metalcore, post-hardcore, hardcore, metal, rock"
 2026-09-05 16:32:42,Steam,Played,Fields of Mistria,,1064000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
-2026-09-05 17:08:06,Steam,Played,Bongo Cat,,112000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
-2026-09-05 17:42:33,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-09-05 17:08:06,Steam,Played,Bongo Cat,,112000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
+2026-09-05 17:42:33,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-09-05 18:03:13,Discord,Join VC,Channel: 1537594543174582342 | Server: 1537550710043054130,,,,,,,,,,
 2026-09-05 18:06:43,Discord,Leave VC,Channel: 1537594543174582342 | Server: 1537550710043054130 | Duration: 209580,,,,,,,,,,
-2026-09-05 18:09:11,Steam,Played,Bongo Cat,,554000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, multiplayer"
+2026-09-05 18:09:11,Steam,Played,Bongo Cat,,554000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-09-05 18:56:01,Steam,Played,Fields of Mistria,,2240000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-05 20:02:03,Steam,Played,Big Walk,,17823000.0,,,,,,,,"Adventure, multiplayer"
 2026-09-06 11:30:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
