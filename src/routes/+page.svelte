@@ -63,9 +63,9 @@
     {#if events.length}
 
         <section>
-            <h2>All events</h2>
+            <h2>Every bit of data collected</h2>
             <p>
-                Over the span of the last few months a lot of data has been collected. This chart shows all of the collected data from 
+                Over the span of the last few months a lot of data on my personal life has been collected. This chart shows all of the collected data from 
                 January to October.
             </p>
 
@@ -117,7 +117,7 @@
                 </div>
             </div>
             <p>
-                So what did I do while I was in a voice call:
+                So let's see what I did while I was in a voice call:
             </p>
 
             <div class="chart-with-margin">
@@ -172,7 +172,7 @@
                 <br>
                 On the data itself though: 2026 was a really busy year. Compressing all of it into one page makes it look so much shorter than it actually was.
                 I feel like this year made me a completely different person. From writing my first exams in my new bachelors degree, to going 
-                to my graduation of my previous bachelors degree. Plus seeing your friends get married and visiting multiple cities of the world.
+                to my graduation of my previous bachelors degree. Plus seeing my friends get married and visiting multiple cities of the world.
                 I won't forget this year.
             </p>
         </section>

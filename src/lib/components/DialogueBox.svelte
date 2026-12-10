@@ -104,7 +104,7 @@
                 a few times. This is because my mother recently moved to spain, so I don't see her that often anymore.` 
         }, 
         { avatar: standRight, text: 
-            `It's interesting to see that Google has probably noticed that to — though they don't know that my mother
+            `It's interesting to see that Google has probably noticed that too — though they don't know that my mother
                 moved away so now I just look like a bad son. ` 
         },
         { avatar: think, text: 
@@ -124,7 +124,7 @@
             `We did however spend a lot of time together — we went to almost half of the events together` 
         }, 
         { avatar: yay, text: 
-            `My personal favorites: the three vacations we went on and our friends wedding.` 
+            `My personal favorites: the three vacations we went on and our friends' wedding.` 
         }, 
     ];
 
