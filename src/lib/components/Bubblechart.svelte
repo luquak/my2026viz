@@ -13,7 +13,7 @@
   } from '../dataProcessors/genreProcessor';
 
   const width = 1000;
-  const height = 640;
+  const height = 700;
   const minZoom = 1;
   const maxZoom = 8;
   const bubbleFillRatio = 0.35;
