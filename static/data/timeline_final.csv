@@ -12,11 +12,11 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-02 00:17:54,Maps,Viewed,Drivers Licence Office,,,,,,,,,,
 2026-01-02 00:17:54,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-02 00:17:54,Maps,Directions to,"Drivers Licence Office",,,,,,,,,,
-2026-01-02 00:17:54,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-02 00:17:54,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-02 00:18:04,Maps,Directions to,"Drivers Licence Office",,,,,,,,,,
 2026-01-02 08:36:36,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-02 08:36:36,Maps,Searched for,"Drivers Licence Office",,,,,,,,,,
-2026-01-02 08:36:36,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-02 08:36:36,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-02 08:36:37,Maps,Directions to,"Drivers Licence Office",,,,,,,,,,
 2026-01-02 08:36:37,Maps,Viewed,Drivers Licence Office,,,,,,,,,,
 2026-01-02 08:55:25,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,238756.0,can u see me in the dark?,Halestorm,can u see me in the dark?,backbtn,trackdone,True,False,"hard rock, female fronted, alternative rock, rock"
@@ -206,7 +206,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-04 18:45:00,Calendar,Event,[Luca] Eislaufen,,,,,,,,,,Luca
 2026-01-04 20:32:18,Steam,Played,Cyberpunk 2077,,13198000.0,,,,,,,,"RPG, singleplayer"
 2026-01-05 08:59:11,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-05 08:59:11,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-05 08:59:11,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-05 08:59:18,Maps,Viewed,Brutzeln & Blubbern 小魚砂鍋,,,,,,,,,,
 2026-01-05 08:59:57,Maps,Viewed,Brutzeln & Blubbern 小魚砂鍋,,,,,,,,,,
 2026-01-05 11:35:07,Spotify,Listened to,Bring Me The Horizon - medicine,ios,227265.0,medicine,Bring Me The Horizon,amo,clickrow,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -322,8 +322,8 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-05 16:19:52,Maps,Viewed,Kistlerhofstraße 172A,,,,,,,,,,
 2026-01-05 16:20:02,Maps,Directions to,Königswieser Str. 5,,,,,,,,,,
 2026-01-05 16:20:03,Maps,Viewed,Königswieser Str. 5,,,,,,,,,,
-2026-01-05 16:20:15,Maps,Directions to,Hanne-Hiob-Str. 10,,,,,,,,,,arbeit
-2026-01-05 16:20:16,Maps,Viewed,Hanne-Hiob-Straße 10,,,,,,,,,,arbeit
+2026-01-05 16:20:15,Maps,Directions to,Hanne-Hiob-Str. 10,,,,,,,,,,work
+2026-01-05 16:20:16,Maps,Viewed,Hanne-Hiob-Straße 10,,,,,,,,,,work
 2026-01-05 16:20:41,Maps,Viewed,Rosenkavalierpl. 5,,,,,,,,,,
 2026-01-05 16:20:41,Maps,Directions to,Rosenkavalierplatz 5,,,,,,,,,,
 2026-01-05 16:20:59,Spotify,Listened to,Bring Me The Horizon - DArkSide,ios,165357.0,DArkSide,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
@@ -332,7 +332,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-05 16:21:17,Spotify,Listened to,Bring Me The Horizon - in_the_dark.ech,ios,16324.0,in_the_dark.ech,Bring Me The Horizon,Lo-files,trackdone,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-01-05 16:23:36,Maps,Directions to,"Rosenkavalierpl. 5, 81925 München",,,,,,,,,,
 2026-01-05 16:23:59,Maps,Directions to,"Rosenkavalierpl. 5, 81925 München",,,,,,,,,,
-2026-01-05 16:23:59,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-05 16:23:59,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-05 16:23:59,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-05 16:25:09,Spotify,Listened to,Bring Me The Horizon - Shadow Moses,ios,232590.0,Shadow Moses,Bring Me The Horizon,Sempiternal,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-01-05 16:27:30,Spotify,Listened to,MIYAVI - Snakes (from the series Arcane League of Legends),ios,140580.0,Snakes (from the series Arcane League of Legends),MIYAVI,Snakes (from the series Arcane League of Legends),fwdbtn,fwdbtn,True,True,"rock, guitarist, visual kei"
@@ -358,7 +358,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-05 16:44:01,Spotify,Listened to,Bohnes - Raging on a Sunday,ios,1230.0,Raging on a Sunday,Bohnes,206: Act II,fwdbtn,backbtn,True,True,"pop, pop rock, emo pop"
 2026-01-05 17:57:00,Maps,Viewed,Brutzeln & Blubbern 小魚砂鍋,,,,,,,,,,
 2026-01-05 17:57:00,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-05 17:57:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-05 17:57:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-05 18:12:13,Spotify,Listened to,Bring Me The Horizon - Avalanche,ios,168810.0,Avalanche,Bring Me The Horizon,That's The Spirit,backbtn,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-01-05 18:16:47,Spotify,Listened to,Bring Me The Horizon - sugar honey ice & tea,ios,261560.0,sugar honey ice & tea,Bring Me The Horizon,amo,playbtn,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-01-05 18:20:30,Spotify,Listened to,Bring Me The Horizon - Drown,ios,222093.0,Drown,Bring Me The Horizon,That's The Spirit,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
@@ -1009,7 +1009,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-14 13:35:07,Spotify,Listened to,Paramore - All I Wanted,ios,225787.0,All I Wanted,Paramore,Brand New Eyes,fwdbtn,trackdone,True,False,"pop rock, rock, pop punk, punk"
 2026-01-14 13:39:40,Spotify,Listened to,Nothing But Thieves - Amsterdam,ios,272240.0,Amsterdam,Nothing But Thieves,Broken Machine (Deluxe),trackdone,trackdone,True,False,"alternative rock, rock, pop rock"
 2026-01-14 18:00:00,Calendar,Event,SAM Essen gehen mit Family,,,,,,,,,,Both
-2026-01-14 21:02:30,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-14 21:02:30,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-14 21:02:30,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-14 21:02:40,Maps,Viewed,Asaka Sushi,,,,,,,,,,
 2026-01-14 21:02:45,Maps,Searched for,Uni laden,,,,,,,,,,
@@ -1101,15 +1101,15 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-16 16:47:05,Spotify,Listened to,Bring Me The Horizon - medicine,ios,213330.0,medicine,Bring Me The Horizon,amo,trackdone,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-01-16 16:47:06,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,1240.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-01-16 16:47:11,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,4450.0,can u see me in the dark?,Halestorm,can u see me in the dark?,fwdbtn,backbtn,False,True,"hard rock, female fronted, alternative rock, rock"
-2026-01-16 17:26:53,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-16 17:26:53,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-16 17:26:57,Maps,Searched for,Supermärkte,,,,,,,,,,
 2026-01-16 17:37:25,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-16 17:37:25,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-16 17:37:25,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-16 17:37:27,Maps,Visited,https://www.tegut.com/marktplatz/ernaehrung/bewusste-ernaehrung.html,,,,,,,,,,
 2026-01-16 17:37:27,Maps,Directions to,"tegut... gute Lebensmittel, Passauerstraße 183",,,,,,,,,,
 2026-01-16 17:37:29,Maps,Visited,https://www.tegut.com/marktplatz/ernaehrung/bewusste-ernaehrung.html?gad_campaignid=21689739345&wbraid={wbraid},,,,,,,,,,
 2026-01-16 22:59:18,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-16 22:59:18,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-16 22:59:18,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-16 22:59:19,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-16 23:00:59,Maps,Viewed,tegut... gute Lebensmittel,,,,,,,,,,
 2026-01-16 23:12:13,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,221720.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,backbtn,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -2232,7 +2232,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-24 15:00:52,Steam,Played,Cyberpunk 2077,,1114000.0,,,,,,,,"RPG, singleplayer"
 2026-01-24 15:20:45,Steam,Played,Cyberpunk 2077,,3032000.0,,,,,,,,"RPG, singleplayer"
 2026-01-24 15:56:16,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-24 15:56:16,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-24 15:56:16,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-24 15:56:33,Maps,Searched for,Dhl,,,,,,,,,,
 2026-01-24 15:57:06,Maps,Viewed,Deutsche Post Filiale,,,,,,,,,,
 2026-01-24 17:36:06,Spotify,Listened to,Cavetown - a kind thing to do (feat. Vic Fuentes),ios,7808.0,a kind thing to do (feat. Vic Fuentes),Cavetown,worm food,clickrow,endplay,False,True,"pop, indie pop, bedroom pop"
@@ -2512,9 +2512,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-27 11:56:40,Spotify,Listened to,Bring Me The Horizon - Can You Feel My Heart,ios,2160.0,Can You Feel My Heart,Bring Me The Horizon,Sempiternal,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-01-27 11:58:34,Spotify,Listened to,Arcane - Paint The Town Blue (from the series Arcane League of Legends),ios,114600.0,Paint The Town Blue (from the series Arcane League of Legends),Arcane,Arcane League of Legends: Season 2 (Soundtrack from the Animated Series),fwdbtn,trackdone,True,False,"pop rap, trap metal, metal"
 2026-01-27 14:23:00,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-27 14:23:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-27 14:23:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-27 14:23:03,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-27 14:26:19,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-27 14:26:19,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-27 17:00:00,Calendar,Event,[Luca] Bouldern Uni,,,,,,,,,,Luca
 2026-01-27 17:38:14,Spotify,Listened to,Bad Omens - Just Pretend,ios,5520.0,Just Pretend,Bad Omens,THE DEATH OF PEACE OF MIND,trackdone,unexpected-exit-while-paused,True,False,metal
 2026-01-27 17:38:25,Spotify,Listened to,Papa Roach - Getting Away With Murder,ios,5770.0,Getting Away With Murder,Papa Roach,Getting Away With Murder,fwdbtn,fwdbtn,True,True,"nu metal, hard rock, alternative rock, metal, rock"
@@ -2664,7 +2664,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-29 11:58:59,Spotify,Listened to,blink-182 - First Date,ios,2130.0,First Date,blink-182,Take Off Your Pants And Jacket,fwdbtn,backbtn,True,True,rock
 2026-01-29 12:03:27,Spotify,Listened to,Fall Out Boy - Thnks fr th Mmrs,ios,203507.0,Thnks fr th Mmrs,Fall Out Boy,Infinity On High,backbtn,trackdone,True,False,"rock, pop punk, alternative rock, pop rock, punk"
 2026-01-29 12:33:43,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-29 12:33:43,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-29 12:33:43,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-29 12:34:29,Maps,Viewed,Doctors,,,,,,,,,,doctors
 2026-01-29 12:34:29,Maps,Directions to,"Doctors",,,,,,,,,,doctors
 2026-01-29 12:34:29,Maps,Searched for,"Doctors",,,,,,,,,,doctors
@@ -2841,7 +2841,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-01-31 03:38:19,Maps,Directions to,"Home",,,,,,,,,,home
 2026-01-31 03:38:48,Maps,Directions to,"Home, Germany",,,,,,,,,,home
 2026-01-31 04:22:14,Maps,Directions to,"Home",,,,,,,,,,home
-2026-01-31 04:22:14,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-01-31 04:22:14,Maps,Directions to,"Work",,,,,,,,,,work
 2026-01-31 16:18:50,Spotify,Listened to,Electric Callboy - Hypa Hypa,osx,1163.0,Hypa Hypa,Electric Callboy,Hypa Hypa,playbtn,logout,False,False,"metalcore, electronicore, trancecore, metal"
 2026-01-31 20:07:45,Discord,Join VC,Channel: 1117914259876229253 | Server: 953624258003763280,,,,,,,,,,
 2026-01-31 21:10:02,Steam,Played,Borderlands® 4,,63000.0,,,,,,,,"Action, Adventure, RPG, multiplayer"
@@ -2850,7 +2850,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-01 19:30:28,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
 2026-02-01 20:32:42,Steam,Played,Raft,,7211000.0,,,,,,,,"Adventure, Indie, Simulation, multiplayer"
 2026-02-01 22:19:06,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 10116707,,,,,,,,,,
-2026-02-02 09:10:46,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-02 09:10:46,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-02 09:10:46,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-02 09:10:52,Maps,Searched for,Schreibwaren,,,,,,,,,,
 2026-02-02 15:17:28,Spotify,Listened to,Beartooth - Riptide,ios,211119.0,Riptide,Beartooth,The Surface,clickrow,trackdone,False,False,"metal, Unbekannt"
@@ -2878,7 +2878,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-02 18:54:38,Maps,Directions to,Neubiberg,,,,,,,,,,
 2026-02-02 18:54:40,Maps,Directions to,Neubiberg,,,,,,,,,,
 2026-02-02 18:55:02,Maps,Viewed,Harras,,,,,,,,,,
-2026-02-02 20:23:16,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-02 20:23:16,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-02 20:23:16,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-02 20:23:25,Maps,Searched for,"Großhadern Clinic, Marchioninistraße 15, 81377 München",,,,,,,,,,
 2026-02-02 20:23:25,Maps,Viewed,Großhadern Clinic,,,,,,,,,,
@@ -3465,7 +3465,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-06 18:40:53,Spotify,Listened to,"Bring Me The Horizon - Go to Hell, for Heaven's Sake",ios,2810.0,"Go to Hell, for Heaven's Sake",Bring Me The Horizon,Sempiternal,clickrow,endplay,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-02-06 18:45:54,Spotify,Listened to,Bring Me The Horizon - And the Snakes Start to Sing,ios,301010.0,And the Snakes Start to Sing,Bring Me The Horizon,Sempiternal,clickrow,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-06 18:45:56,Spotify,Listened to,Bring Me The Horizon - Seen It All Before,ios,679.0,Seen It All Before,Bring Me The Horizon,Sempiternal,trackdone,backbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
-2026-02-06 19:17:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-06 19:17:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-06 19:17:05,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-06 19:17:11,Maps,Searched for,"Neuaubing, 81249 München",,,,,,,,,,
 2026-02-06 19:17:14,Maps,Directions to,"Neuaubing, 81249 München",,,,,,,,,,
@@ -3473,27 +3473,27 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-06 19:17:29,Maps,Directions to,"Neuaubing, 81249 München",,,,,,,,,,
 2026-02-06 19:17:44,Maps,Directions to,Neubiberg,,,,,,,,,,
 2026-02-06 20:00:00,Calendar,Event,Teresa Party,,,,,,,,,,Both
-2026-02-06 20:31:52,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-06 20:31:52,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-06 20:31:52,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-06 20:31:57,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-02-06 20:31:58,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
 2026-02-06 20:32:02,Maps,Shared,"Bouldering",,,,,,,,,,bouldering
 2026-02-06 20:32:14,Maps,Shared,Bouldering,,,,,,,,,,bouldering
 2026-02-06 21:38:59,Steam,Played,Cyberpunk 2077,,4767000.0,,,,,,,,"RPG, singleplayer"
-2026-02-06 23:07:43,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-06 23:07:43,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-06 23:07:43,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-06 23:07:49,Maps,Searched for,Wertstoffhof,,,,,,,,,,
 2026-02-06 23:08:02,Maps,Searched for,"Recycling center in Munich Thalkirchen, Thalkirchner Str. 260, 81371 München",,,,,,,,,,
 2026-02-06 23:08:02,Maps,Viewed,Recycling center in Munich Thalkirchen,,,,,,,,,,
 2026-02-07 09:21:32,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-07 09:21:32,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-07 09:21:32,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-07 09:21:39,Maps,Searched for,Neubiberg,,,,,,,,,,
 2026-02-07 09:21:39,Maps,Directions to,Neubiberg,,,,,,,,,,
 2026-02-07 09:21:40,Maps,Viewed,Neubiberg,,,,,,,,,,
 2026-02-07 09:21:56,Maps,Directions to,Neubiberg,,,,,,,,,,
 2026-02-07 09:22:42,Maps,Searched for,"Neuperlach Süd, 81739 München",,,,,,,,,,
 2026-02-07 10:03:41,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-07 10:03:41,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-07 10:03:41,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-07 10:03:45,Maps,Viewed,Neubiberg,,,,,,,,,,
 2026-02-07 10:03:45,Maps,Searched for,Neubiberg,,,,,,,,,,
 2026-02-07 10:03:56,Maps,Directions to,Neubiberg,,,,,,,,,,
@@ -3515,11 +3515,11 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-07 11:42:41,Spotify,Listened to,Bring Me The Horizon - medicine,ios,227265.0,medicine,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-07 11:47:10,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,268861.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-07 11:51:09,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,238756.0,can u see me in the dark?,Halestorm,can u see me in the dark?,trackdone,trackdone,False,False,"hard rock, female fronted, alternative rock, rock"
-2026-02-07 12:06:01,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-07 12:06:01,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-07 12:06:01,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-07 12:06:04,Maps,Searched for,"Neubiberg, 85579 Neubiberg",,,,,,,,,,
 2026-02-07 12:06:07,Maps,Directions to,"Neubiberg, 85579 Neubiberg",,,,,,,,,,
-2026-02-07 12:33:26,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-07 12:33:26,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-07 12:33:26,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-07 12:33:30,Maps,Directions to,"Neubiberg, 85579 Neubiberg",,,,,,,,,,
 2026-02-07 12:33:36,Maps,Searched for,"Neuperlach Süd, 81739 München",,,,,,,,,,
@@ -3545,7 +3545,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-07 19:26:21,Spotify,Listened to,Bring Me The Horizon - Join the Club,ios,184330.0,Join the Club,Bring Me The Horizon,Sempiternal,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-07 19:39:39,Maps,Viewed,"Fürstenrieder Str. 277, 81377 München",,,,,,,,,,
 2026-02-07 19:39:39,Maps,Searched for,"Locanda Busento Pizzeria, Fürstenrieder Str. 277, 81377 München",,,,,,,,,,
-2026-02-07 19:39:40,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-07 19:39:40,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-07 19:39:40,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-07 20:00:00,Calendar,Event,[Luca] Tim Wohnungseinweihung?,,,,,,,,,,Luca
 2026-02-07 23:09:59,Spotify,Listened to,Bring Me The Horizon - Deathbeds,ios,473043.0,Deathbeds,Bring Me The Horizon,Sempiternal,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -3563,7 +3563,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-08 11:47:56,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,268861.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-08 11:51:07,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,189549.0,can u see me in the dark?,Halestorm,can u see me in the dark?,trackdone,endplay,False,True,"hard rock, female fronted, alternative rock, rock"
 2026-02-08 11:54:28,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-08 11:54:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-08 11:54:29,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-08 11:54:32,Maps,Searched for,"Doctors",,,,,,,,,,doctors
 2026-02-08 11:54:33,Maps,Viewed,Doctors,,,,,,,,,,doctors
 2026-02-08 11:54:41,Maps,Directions to,"Doctors",,,,,,,,,,doctors
@@ -3576,7 +3576,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-08 14:02:22,Maps,Viewed,http://maps.google.com/?cid=7309932217570931913,,,,,,,,,,
 2026-02-08 14:02:22,Maps,Searched for,Jannik Work,,,,,,,,,,
 2026-02-08 14:21:19,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-08 14:21:19,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-08 14:21:19,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-08 14:21:28,Maps,Viewed,Doctors,,,,,,,,,,doctors
 2026-02-08 14:21:31,Maps,Directions to,"Doctors",,,,,,,,,,doctors
 2026-02-08 14:22:01,Maps,Searched for,"Odeonsplatz, 80539 München",,,,,,,,,,
@@ -3592,7 +3592,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-08 14:41:28,Spotify,Listened to,Muse - Time is Running Out,ios,54950.0,Time is Running Out,Muse,Absolution,fwdbtn,endplay,False,True,alternative
 2026-02-08 14:45:32,Spotify,Listened to,Gorillaz - DARE (feat. Shaun Ryder & Roses Gabor),ios,245000.0,DARE (feat. Shaun Ryder & Roses Gabor),Gorillaz,Demon Days,clickrow,trackdone,False,False,"rock, electronic, alternative rock, trip hop"
 2026-02-08 14:49:24,Spotify,Listened to,Everclear - Father Of Mine,ios,231400.0,Father Of Mine,Everclear,So Much For The Afterglow,trackdone,trackdone,False,False,"rock, alternative rock, grunge"
-2026-02-08 14:50:07,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-08 14:50:07,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-08 14:50:07,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-08 14:50:14,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-02-08 14:50:15,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
@@ -3600,11 +3600,11 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-08 14:52:19,Maps,Searched for,Supermärkte,,,,,,,,,,
 2026-02-08 14:53:32,Spotify,Listened to,Cavetown - a kind thing to do (feat. Vic Fuentes),ios,247013.0,a kind thing to do (feat. Vic Fuentes),Cavetown,worm food,trackdone,trackdone,False,False,"pop, indie pop, bedroom pop"
 2026-02-08 15:08:40,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-08 15:08:40,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-08 15:08:40,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-08 15:08:50,Maps,Directions to,"Doctors",,,,,,,,,,doctors
 2026-02-08 15:08:59,Maps,Directions to,"Doctors",,,,,,,,,,doctors
 2026-02-08 15:22:12,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-08 15:22:12,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-08 15:22:12,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-08 15:22:17,Maps,Viewed,Doctors,,,,,,,,,,doctors
 2026-02-08 15:22:17,Maps,Searched for,"Doctors",,,,,,,,,,doctors
 2026-02-08 16:21:34,Spotify,Listened to,All Time Low - Something's Gotta Give,ios,34175.0,Something's Gotta Give,All Time Low,Future Hearts,trackdone,endplay,False,True,alternative
@@ -3639,7 +3639,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-08 21:01:09,Steam,Played,Balatro,,2135000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-02-09 10:12:14,Spotify,Listened to,Bring Me The Horizon - 1x1.syncd,osx,5253.0,1x1.syncd,Bring Me The Horizon,Lo-files,remote,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-02-09 10:14:17,Spotify,Listened to,Phlocalyst - Gloomy Nights,osx,122117.0,Gloomy Nights,Phlocalyst,Patterns,fwdbtn,unexpected-exit-while-paused,True,False,"hip hop, lo-fi, lo-fi hip hop"
-2026-02-09 12:23:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-09 12:23:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-09 12:23:05,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-09 12:23:21,Maps,Searched for,"Olymluca Hall, Olymlucapark München, Spiridon-Louis-Ring 21, 80809 München",,,,,,,,,,
 2026-02-09 12:23:30,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
@@ -3713,7 +3713,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-10 09:20:14,Spotify,Listened to,All Time Low - Something's Gotta Give,ios,189418.0,Something's Gotta Give,All Time Low,Future Hearts,trackdone,trackdone,False,False,alternative
 2026-02-10 09:23:48,Spotify,Listened to,"Fall Out Boy - ""The Take Over, The Breaks Over""",ios,213587.0,"""The Take Over, The Breaks Over""",Fall Out Boy,Infinity On High,trackdone,trackdone,False,False,"rock, pop punk, alternative rock, pop rock, punk"
 2026-02-10 09:27:29,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-10 09:27:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-10 09:27:29,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-10 09:27:33,Maps,Searched for,"Doctors",,,,,,,,,,doctors
 2026-02-10 09:27:34,Maps,Viewed,Doctors,,,,,,,,,,doctors
 2026-02-10 09:27:43,Maps,Searched for,"Doctors",,,,,,,,,,doctors
@@ -3754,7 +3754,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-10 17:32:31,Spotify,Listened to,MOTHICA - SENSITIVE,ios,960.0,SENSITIVE,MOTHICA,Nocturnal,fwdbtn,fwdbtn,True,True,"pop, electropop, alternative pop, alternative"
 2026-02-10 17:32:33,Spotify,Listened to,Fall Out Boy - Uma Thurman,ios,1770.0,Uma Thurman,Fall Out Boy,American Beauty/American Psycho,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
 2026-02-10 17:48:21,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-10 17:48:21,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-10 17:48:21,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-10 17:48:25,Maps,Searched for,"Apotheke Maxvorstadt, Türkenstraße 42, 80799 München",,,,,,,,,,
 2026-02-10 17:48:40,Maps,Viewed,Apotheke Maxvorstadt,,,,,,,,,,
 2026-02-10 19:37:20,Discord,Join VC,Channel: 1442593500783968332 | Server: 1442593498833621086,,,,,,,,,,
@@ -3770,12 +3770,12 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-10 22:35:48,Spotify,Listened to,Pierce The Veil - Pass The Nirvana,ios,129310.0,Pass The Nirvana,Pierce The Veil,The Jaws Of Life,fwdbtn,unexpected-exit-while-paused,True,False,"post-hardcore, easycore, rock"
 2026-02-10 23:25:37,Steam,Played,Balatro,,1160000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-02-11 17:48:59,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-11 17:48:59,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-11 17:48:59,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-11 17:49:35,Maps,Viewed,Life Supermarkt,,,,,,,,,,
 2026-02-11 18:00:53,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-11 18:01:07,Maps,Searched for,"Hauptbahnhof Nord, 80335 München",,,,,,,,,,
 2026-02-11 18:08:08,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-11 18:08:08,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-11 18:08:08,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-11 18:08:10,Maps,Searched for,Edeka,,,,,,,,,,
 2026-02-11 18:08:30,Maps,Directions to,"EDEKA Türkyilmaz, Zielstattstraße 8, 81379 München",,,,,,,,,,bouldering
 2026-02-11 18:08:37,Maps,Directions to,"EDEKA Sabisz, Passauerstraße 36",,,,,,,,,,
@@ -3783,13 +3783,13 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-11 18:08:53,Maps,Viewed,EDEKA Sabisz,,,,,,,,,,
 2026-02-11 18:13:33,Maps,Viewed,REWE,,,,,,,,,,
 2026-02-11 18:21:54,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-11 18:21:54,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-11 18:21:54,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-11 18:21:58,Maps,Viewed,REWE,,,,,,,,,,
 2026-02-11 18:21:58,Maps,Directions to,"REWE, Flößergasse 6f",,,,,,,,,,
-2026-02-11 19:51:46,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-11 19:51:46,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-11 19:51:48,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-11 19:52:20,Maps,Searched for,"Hauptbahnhof Nord, 80335 München",,,,,,,,,,
-2026-02-11 20:13:25,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-11 20:13:25,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-11 20:13:25,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-11 20:13:26,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-11 20:41:56,Maps,Directions to,"Home, Germany",,,,,,,,,,home
@@ -3803,7 +3803,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-12 07:53:29,Spotify,Listened to,Radiohead - Creep,ios,2380.0,Creep,Radiohead,Pablo Honey,fwdbtn,fwdbtn,False,True,"alternative rock, art rock, rock"
 2026-02-12 07:53:30,Spotify,Listened to,Metallica - Nothing Else Matters - Remastered 2021,ios,1100.0,Nothing Else Matters - Remastered 2021,Metallica,Metallica,fwdbtn,fwdbtn,False,True,"thrash metal, heavy metal, metal"
 2026-02-12 07:57:17,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,228470.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-02-12 09:04:01,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-12 09:04:01,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-12 09:04:01,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-12 09:04:06,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-02-12 09:04:06,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
@@ -3826,7 +3826,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-12 16:09:07,Spotify,Listened to,Halestorm - can u see me in the dark?,ios,64741.0,can u see me in the dark?,Halestorm,can u see me in the dark?,trackdone,endplay,False,True,"hard rock, female fronted, alternative rock, rock"
 2026-02-12 16:13:13,Spotify,Listened to,Cavetown - a kind thing to do (feat. Vic Fuentes),ios,247013.0,a kind thing to do (feat. Vic Fuentes),Cavetown,worm food,clickrow,trackdone,False,False,"pop, indie pop, bedroom pop"
 2026-02-12 16:33:55,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-12 16:33:55,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-12 16:33:55,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-12 16:34:02,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
 2026-02-12 16:34:02,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-02-12 19:12:07,Spotify,Listened to,All Time Low - Something's Gotta Give,ios,12387.0,Something's Gotta Give,All Time Low,Future Hearts,trackdone,unexpected-exit-while-paused,False,False,alternative
@@ -3905,7 +3905,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-13 15:50:22,Spotify,Listened to,Bring Me The Horizon - Throne,ios,191520.0,Throne,Bring Me The Horizon,That's The Spirit,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-02-13 19:22:39,Maps,Searched for,"5 Commercial Street,London,United kingdom",,,,,,,,,,
 2026-02-13 19:22:40,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-13 19:22:40,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-13 19:22:40,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-13 19:22:41,Maps,Viewed,5 Commercial St,,,,,,,,,,
 2026-02-13 19:23:48,Maps,Directions to,Hospital Block,,,,,,,,,,doctors
 2026-02-13 19:23:50,Maps,Directions to,Hospital Block,,,,,,,,,,doctors
@@ -4103,7 +4103,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-17 16:57:11,Spotify,Listened to,Fall Out Boy - Uma Thurman,ios,1050.0,Uma Thurman,Fall Out Boy,American Beauty/American Psycho,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
 2026-02-17 16:57:12,Spotify,Listened to,Nothing But Thieves - Tomorrow Is Closed,ios,1380.0,Tomorrow Is Closed,Nothing But Thieves,Dead Club City,fwdbtn,fwdbtn,True,True,"alternative rock, rock, pop rock"
 2026-02-17 17:37:45,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-17 17:37:45,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-17 17:37:45,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-17 17:37:47,Maps,Searched for,Ace & Tate,,,,,,,,,,
 2026-02-17 17:37:50,Maps,Visited,https://www.aceandtate.com/de?gad_campaignid=1341762408&gbraid={gbraid}&wbraid={wbraid},,,,,,,,,,
 2026-02-17 17:38:14,Maps,Viewed,Ace & Tate,,,,,,,,,,
@@ -4441,7 +4441,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-21 14:29:31,Spotify,Listened to,Hozier - All Things End,ios,8832.0,All Things End,Hozier,Unreal Unearth: Unaired,fwdbtn,fwdbtn,False,True,"pop, soul, blues, indie rock"
 2026-02-21 14:29:42,Spotify,Listened to,Hozier - To Someone From A Warm Climate (Uiscefhuaraithe),ios,0.0,To Someone From A Warm Climate (Uiscefhuaraithe),Hozier,Unreal Unearth: Unaired,fwdbtn,fwdbtn,False,True,"pop, soul, blues, indie rock"
 2026-02-21 14:51:11,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-21 14:51:11,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-21 14:51:11,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-21 14:51:18,Maps,Searched for,"Tikka N Talk Stachus Passagen, Karlsplatz 1, 80335 München",,,,,,,,,,
 2026-02-21 14:51:19,Maps,Viewed,Tikka N Talk Stachus Passagen,,,,,,,,,,
 2026-02-21 14:51:28,Maps,Searched for,"Tikka N Talk Werksviertel, Atelierstraße 14",,,,,,,,,,
@@ -4454,7 +4454,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-21 23:38:44,Spotify,Listened to,Hozier - Butchered Tongue,ios,661.0,Butchered Tongue,Hozier,Unreal Unearth: Unaired,fwdbtn,unexpected-exit-while-paused,False,False,"pop, soul, blues, indie rock"
 2026-02-22 13:50:59,Steam,Played,Cult of the Lamb,,1892000.0,,,,,,,,"Action, Adventure, Indie, Strategy, singleplayer"
 2026-02-22 19:01:09,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-22 19:01:09,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-22 19:01:09,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-22 19:01:16,Maps,Searched for,"Taste of India Munich, Forstenrieder Allee 247, 81476 München",,,,,,,,,,
 2026-02-22 19:01:17,Maps,Viewed,Taste of India Munich,,,,,,,,,,
 2026-02-22 19:54:48,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
@@ -4536,7 +4536,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-23 21:11:47,Spotify,Listened to,I DONT KNOW HOW BUT THEY FOUND ME - Mad IQs,ios,34904.0,Mad IQs,I DONT KNOW HOW BUT THEY FOUND ME,RAZZMATAZZ,trackdone,unexpected-exit-while-paused,True,False,"alternative, new wave, alternative rock, indie pop"
 2026-02-23 21:56:41,Steam,Played,Cult of the Lamb,,3993000.0,,,,,,,,"Action, Adventure, Indie, Strategy, singleplayer"
 2026-02-24 09:24:08,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-24 09:24:08,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-24 09:24:08,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-24 11:41:39,Maps,Searched for,"Barber",,,,,,,,,,
 2026-02-24 11:41:48,Maps,Directions to,"Barber",,,,,,,,,,
 2026-02-24 11:41:49,Maps,Viewed,Barber,,,,,,,,,,
@@ -4564,7 +4564,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-24 12:03:07,Spotify,Listened to,Finger Eleven - Paralyzer,ios,1230.0,Paralyzer,Finger Eleven,Them Vs. You Vs. Me,fwdbtn,fwdbtn,True,True,"alternative, rock, alternative rock"
 2026-02-24 12:03:08,Spotify,Listened to,All Time Low - Monsters (feat. blackbear),ios,930.0,Monsters (feat. blackbear),All Time Low,"Wake Up, Sunshine",fwdbtn,backbtn,True,True,alternative
 2026-02-24 12:09:30,Maps,Directions to,"Barber",,,,,,,,,,
-2026-02-24 12:09:31,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-24 12:09:31,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-24 12:09:31,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-24 12:24:44,Maps,Directions to,"Barber",,,,,,,,,,
 2026-02-24 12:24:47,Maps,Directions to,"Barber",,,,,,,,,,
@@ -4707,7 +4707,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-25 23:16:55,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-25 23:16:55,Maps,Viewed,Elsässer Str. 19,,,,,,,,,,
 2026-02-25 23:16:55,Maps,Directions to,"Elsässer Str. 19, 81667 München",,,,,,,,,,
-2026-02-25 23:16:55,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-25 23:16:55,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-25 23:17:05,Maps,Directions to,"Elsässer Str. 19, 81667 München",,,,,,,,,,
 2026-02-26 06:49:47,Spotify,Listened to,ILLENIUM - Slave to the Rithm,ios,440.0,Slave to the Rithm,ILLENIUM,ODYSSEY,fwdbtn,fwdbtn,True,True,"melodic dubstep, dubstep, trap edm"
 2026-02-26 06:54:19,Spotify,Listened to,Nothing But Thieves - Amsterdam,ios,272240.0,Amsterdam,Nothing But Thieves,Broken Machine (Deluxe),fwdbtn,trackdone,True,False,"alternative rock, rock, pop rock"
@@ -4746,7 +4746,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-26 08:02:26,Maps,Searched for,"Elsässer Str. 19, 81667 München, Deutschland",,,,,,,,,,
 2026-02-26 08:02:27,Maps,Viewed,Elsässer Str. 19,,,,,,,,,,
 2026-02-26 08:02:27,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-26 08:02:27,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-26 08:02:27,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-26 17:48:55,Spotify,Listened to,Loveless - happier than ever,ios,59155.0,happier than ever,Loveless,happier than ever,fwdbtn,unexpected-exit-while-paused,True,False,rock
 2026-02-26 17:53:20,Spotify,Listened to,Loveless - happier than ever,ios,249296.0,happier than ever,Loveless,happier than ever,appload,trackdone,True,False,rock
 2026-02-26 17:53:25,Spotify,Listened to,My Chemical Romance - Planetary (GO!),ios,3194.0,Planetary (GO!),My Chemical Romance,Danger Days: The True Lives of the Fabulous Killjoys,trackdone,fwdbtn,True,True,"rock, pop punk, alternative rock, emo, punk"
@@ -4829,9 +4829,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-02-26 18:15:12,Spotify,Listened to,Fall Out Boy - Novocaine,ios,1010.0,Novocaine,Fall Out Boy,American Beauty/American Psycho,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
 2026-02-26 18:16:49,Spotify,Listened to,Mother Mother - Hayloft,ios,97460.0,Hayloft,Mother Mother,O My Heart,fwdbtn,fwdbtn,True,True,alternative
 2026-02-26 18:47:47,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-26 18:47:47,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-26 18:47:47,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-26 18:47:52,Maps,Directions to,"Home",,,,,,,,,,home
-2026-02-26 19:41:32,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-02-26 19:41:32,Maps,Directions to,"Work",,,,,,,,,,work
 2026-02-26 19:41:32,Maps,Directions to,"Home",,,,,,,,,,home
 2026-02-26 19:41:40,Maps,Directions to,"Friends",,,,,,,,,,
 2026-02-26 19:42:17,Maps,Directions to,"Friends",,,,,,,,,,
@@ -5408,7 +5408,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-06 17:47:05,Spotify,Listened to,Interpol - Obstacle 1,ios,246583.0,Obstacle 1,Interpol,Turn On The Bright Lights,trackdone,unexpected-exit-while-paused,True,False,"indie rock, post-punk, post-punk revival"
 2026-03-06 17:52:24,Maps,Searched for,"Doctors",,,,,,,,,,
 2026-03-06 17:52:25,Maps,Viewed,Doctors,,,,,,,,,,
-2026-03-06 17:52:26,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-06 17:52:26,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-06 17:52:26,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-07 12:37:01,Spotify,Listened to,System Of A Down - Lonely Day,ios,520.0,Lonely Day,System Of A Down,Hypnotize,fwdbtn,fwdbtn,True,True,"alternative metal, alternative rock, nu metal, metal"
 2026-03-07 12:37:02,Spotify,Listened to,Audioslave - Like a Stone,ios,910.0,Like a Stone,Audioslave,Audioslave,fwdbtn,fwdbtn,True,True,"alternative rock, hard rock, post-grunge, rock"
@@ -5749,7 +5749,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-10 21:16:57,Spotify,Listened to,Barns Courtney - Kicks,linux,388.0,Kicks,Barns Courtney,The Attractions Of Youth,trackdone,logout,True,False,alternative
 2026-03-10 22:19:37,Steam,Played,Cyberpunk 2077,,1801000.0,,,,,,,,"RPG, singleplayer"
 2026-03-10 23:17:35,Steam,Played,Cyberpunk 2077,,1115000.0,,,,,,,,"RPG, singleplayer"
-2026-03-10 23:23:31,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-10 23:23:31,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-10 23:23:31,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-11 10:32:11,Discord,Join VC,Channel: 1479410774588784650 | Server: 422146336801030145,,,,,,,,,,
 2026-03-11 10:42:33,Spotify,Listened to,My Chemical Romance - Thank You for the Venom,linux,221093.0,Thank You for the Venom,My Chemical Romance,Three Cheers for Sweet Revenge,fwdbtn,trackdone,True,False,"rock, pop punk, alternative rock, emo, punk"
@@ -6355,9 +6355,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-16 10:40:28,Spotify,Listened to,Electric Callboy - Everytime We Touch - TEKKNO Version,ios,180985.0,Everytime We Touch - TEKKNO Version,Electric Callboy,Everytime We Touch,trackdone,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
 2026-03-16 10:42:02,Spotify,Listened to,Electric Callboy - Arrow of Love,ios,94830.0,Arrow of Love,Electric Callboy,TEKKNO,fwdbtn,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
 2026-03-16 10:42:03,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,820.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,fwdbtn,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
-2026-03-16 10:43:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-16 10:43:29,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-16 10:43:29,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-16 10:43:30,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-16 10:43:30,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-16 10:45:28,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,206125.0,We Got the Moves,Electric Callboy,TEKKNO,fwdbtn,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
 2026-03-16 10:48:58,Spotify,Listened to,BABYMETAL - RATATATA,ios,208065.0,RATATATA,BABYMETAL,METAL FORTH,trackdone,fwdbtn,False,True,metal
 2026-03-16 10:48:59,Spotify,Listened to,The Hives - Hate To Say I Told You So,ios,1180.0,Hate To Say I Told You So,The Hives,Veni Vidi Vicious,fwdbtn,backbtn,False,True,"rock, Unbekannt"
@@ -6377,7 +6377,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-16 10:49:09,Spotify,Listened to,Muse - Time is Running Out,ios,830.0,Time is Running Out,Muse,Absolution,fwdbtn,fwdbtn,False,True,alternative
 2026-03-16 10:53:07,Spotify,Listened to,Radiohead - Creep,ios,238640.0,Creep,Radiohead,Pablo Honey,fwdbtn,trackdone,False,False,"alternative rock, art rock, rock"
 2026-03-16 11:16:53,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-16 11:16:53,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-16 11:16:53,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-16 11:16:57,Maps,Viewed,Doctors,,,,,,,,,,
 2026-03-16 11:16:57,Maps,Searched for,"Doctors",,,,,,,,,,doctors
 2026-03-16 11:17:06,Maps,Viewed,Doctors,,,,,,,,,,
@@ -6812,7 +6812,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-20 14:56:51,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,206125.0,We Got the Moves,Electric Callboy,TEKKNO,trackdone,trackdone,False,False,"metalcore, electronicore, trancecore, metal"
 2026-03-20 15:00:28,Spotify,Listened to,BABYMETAL - RATATATA,ios,217033.0,RATATATA,BABYMETAL,METAL FORTH,trackdone,trackdone,False,False,metal
 2026-03-20 15:59:01,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-20 15:59:01,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-20 15:59:01,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-20 15:59:03,Maps,Searched for,"Mittersendling",,,,,,,,,,
 2026-03-20 15:59:05,Maps,Directions to,"Mittersendling",,,,,,,,,,
 2026-03-20 15:59:52,Steam,Played,Cyberpunk 2077,,2583000.0,,,,,,,,"RPG, singleplayer"
@@ -6828,16 +6828,16 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-20 16:15:05,Spotify,Listened to,Grimes - Oblivion,ios,251267.0,Oblivion,Grimes,Visions,fwdbtn,trackdone,False,False,"pop, Unbekannt"
 2026-03-20 16:18:56,Spotify,Listened to,Grimes - Delicate Weapon,ios,230270.0,Delicate Weapon,Grimes,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,trackdone,False,False,"pop, Unbekannt"
 2026-03-20 16:23:03,Spotify,Listened to,Rosa Walton - I Really Want to Stay at Your House,ios,246653.0,I Really Want to Stay at Your House,Rosa Walton,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,trackdone,False,False,"classical, composer, british composer"
-2026-03-20 17:07:42,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-20 17:07:42,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-20 17:07:42,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-20 17:07:46,Maps,Directions to,"Mittersendling",,,,,,,,,,
-2026-03-20 17:19:40,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-20 17:19:40,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-20 17:19:40,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-20 17:19:43,Maps,Searched for,"Mittersendling",,,,,,,,,,
 2026-03-20 17:19:45,Maps,Directions to,"Mittersendling",,,,,,,,,,
 2026-03-20 17:19:55,Maps,Searched for,"Harras, 81373 München",,,,,,,,,,
 2026-03-20 23:20:37,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-20 23:20:37,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-20 23:20:37,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-20 23:20:38,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-20 23:37:30,Spotify,Listened to,Grimes - 4ÆM,ios,33491.0,4ÆM,Grimes,Miss Anthropocene,trackdone,unexpected-exit-while-paused,False,False,"pop, Unbekannt"
 2026-03-21 12:15:29,Spotify,Listened to,Rosa Walton - I Really Want to Stay at Your House,ios,460.0,I Really Want to Stay at Your House,Rosa Walton,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",backbtn,backbtn,False,True,"classical, composer, british composer"
@@ -6912,7 +6912,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-22 17:54:57,Spotify,Listened to,Electric Callboy - Party at the Horror House,ios,7659.0,Party at the Horror House,Electric Callboy,We Are the Mess (Deluxe Edition),trackdone,endplay,True,True,"metalcore, electronicore, trancecore, metal"
 2026-03-22 17:58:11,Spotify,Listened to,Electric Callboy - Everytime We Touch - TEKKNO Version,ios,193820.0,Everytime We Touch - TEKKNO Version,Electric Callboy,Everytime We Touch,clickrow,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
 2026-03-22 17:58:12,Spotify,Listened to,Electric Callboy - Arrow of Love,ios,1400.0,Arrow of Love,Electric Callboy,TEKKNO,fwdbtn,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
-2026-03-22 18:26:25,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-22 18:26:25,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-22 18:26:25,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-22 18:26:26,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-22 19:34:33,Discord,Join VC,Channel: 1476667694924300450,,,,,,,,,,
@@ -6928,15 +6928,15 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-23 11:08:30,Maps,Viewed,DIJöN - Hampstead,,,,,,,,,,
 2026-03-23 11:08:35,Maps,Viewed,Indigo at One Aldwych Restaurant,,,,,,,,,,
 2026-03-23 11:09:09,Maps,Viewed,Mildreds Soho,,,,,,,,,,
-2026-03-23 11:09:28,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,essen
+2026-03-23 11:09:28,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,food
 2026-03-23 11:10:28,Maps,Viewed,Cream Dream – Plant-Based and Gluten Free Cafe,,,,,,,,,,
 2026-03-23 11:10:31,Maps,Viewed,Niche Gluten-free Dining,,,,,,,,,,
 2026-03-23 11:11:01,Spotify,Listened to,Grimes - Oblivion,ios,251267.0,Oblivion,Grimes,Visions,clickrow,trackdone,False,False,"pop, Unbekannt"
 2026-03-23 11:11:08,Maps,Viewed,Purezza Camden,,,,,,,,,,
 2026-03-23 11:11:40,Maps,Viewed,The Free From Bakehouse,,,,,,,,,,
 2026-03-23 11:12:24,Maps,Viewed,Ugly Dumpling,,,,,,,,,,
-2026-03-23 11:12:33,Maps,Viewed,The Gluten Free Bakery,,,,,,,,,,essen
-2026-03-23 11:12:54,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,essen
+2026-03-23 11:12:33,Maps,Viewed,The Gluten Free Bakery,,,,,,,,,,food
+2026-03-23 11:12:54,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,food
 2026-03-23 11:12:56,Maps,Viewed,Bella Italia - Queensway 108,,,,,,,,,,
 2026-03-23 11:13:10,Maps,Viewed,The After School Cookie Club - Shoreditch,,,,,,,,,,
 2026-03-23 11:14:52,Spotify,Listened to,Grimes - Delicate Weapon,ios,230270.0,Delicate Weapon,Grimes,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,trackdone,False,False,"pop, Unbekannt"
@@ -7081,7 +7081,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-24 21:13:45,Steam,Played,Cyberpunk 2077,,6198000.0,,,,,,,,"RPG, singleplayer"
 2026-03-24 22:04:56,Spotify,Listened to,Bring Me The Horizon - Parasite Eve,ios,161772.0,Parasite Eve,Bring Me The Horizon,POST HUMAN: SURVIVAL HORROR,trackdone,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-03-24 23:16:33,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-24 23:16:33,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-24 23:16:33,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-24 23:16:48,Maps,Searched for,"Terminal 2 (Gates G), 85356 Oberding",,,,,,,,,,
 2026-03-24 23:16:48,Maps,Directions to,"Terminal 2 (Gates G), Oberding",,,,,,,,,,
 2026-03-24 23:16:58,Maps,Viewed,Terminal 2 (Gates G),,,,,,,,,,
@@ -7090,23 +7090,23 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-24 23:20:19,Maps,Directions to,"Terminal 2 (Gates G), Oberding",,,,,,,,,,
 2026-03-25 00:00:00,Calendar,Event,London,,,,,,,,,,Both
 2026-03-25 06:44:21,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-25 06:44:21,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-25 06:44:21,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-25 06:44:27,Maps,Directions to,Terminal 2 (Gates G),,,,,,,,,,
 2026-03-25 09:49:43,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,2048.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,clickrow,logout,False,False,"metalcore, electronicore, trancecore, metal"
 2026-03-25 11:49:49,Maps,Searched for,"5 Commercial Street, London, United kingdom",,,,,,,,,,
 2026-03-25 12:06:35,Maps,Viewed,5 Commercial St,,,,,,,,,,
 2026-03-25 12:06:35,Maps,Directions to,"5 Commercial St, London E1 6BF, UK",,,,,,,,,,
-2026-03-25 12:23:48,Maps,Directions to,"Ma Ma Boutique Bakery, 30 Chiswick High Rd., Chiswick, London W4 1TE, United Kingdom",,,,,,,,,,essen
+2026-03-25 12:23:48,Maps,Directions to,"Ma Ma Boutique Bakery, 30 Chiswick High Rd., Chiswick, London W4 1TE, United Kingdom",,,,,,,,,,food
 2026-03-25 12:24:49,Maps,Viewed,Ugly Dumpling,,,,,,,,,,
-2026-03-25 12:24:57,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,essen
+2026-03-25 12:24:57,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,food
 2026-03-25 12:26:28,Maps,Viewed,5 Commercial St,,,,,,,,,,
-2026-03-25 12:26:28,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,essen
+2026-03-25 12:26:28,Maps,Viewed,Ma Ma Boutique Bakery,,,,,,,,,,food
 2026-03-25 12:26:31,Maps,Searched for,Glutenfree,,,,,,,,,,
 2026-03-25 12:54:59,Maps,Directions to,5 Commercial St,,,,,,,,,,
 2026-03-25 16:07:25,Maps,Searched for,"1, Sky Garden, Sky Garden Walk, London EC3M 8AF, United Kingdom",,,,,,,,,,
 2026-03-25 16:07:26,Maps,Viewed,Sky Garden,,,,,,,,,,
 2026-03-25 16:08:13,Maps,Viewed,http://maps.google.com/?cid=18093552737351882937,,,,,,,,,,
-2026-03-25 16:08:13,Maps,Searched for,Octopus energy,,,,,,,,,,arbeit
+2026-03-25 16:08:13,Maps,Searched for,Octopus energy,,,,,,,,,,work
 2026-03-25 16:08:13,Maps,Viewed,Sky Garden,,,,,,,,,,
 2026-03-25 16:08:22,Maps,Viewed,Kyoto Garden,,,,,,,,,,
 2026-03-25 16:09:09,Maps,Viewed,Holland Park,,,,,,,,,,
@@ -7185,9 +7185,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-25 18:04:34,Maps,Searched for,"Hopstop Donuts, 83 Brick Ln, London E1 6QL, United Kingdom",,,,,,,,,,
 2026-03-25 18:04:35,Maps,Viewed,Hopstop Donuts,,,,,,,,,,
 2026-03-25 18:05:01,Maps,Viewed,Hopstop Donuts,,,,,,,,,,
-2026-03-25 18:10:50,Maps,Searched for,"5th Floor, Octopus Energy (London), United Kingdom House, 164-182 Oxford St, London W1D 1NN, United Kingdom",,,,,,,,,,arbeit
-2026-03-25 18:11:06,Maps,Viewed,Octopus Energy (London),,,,,,,,,,arbeit
-2026-03-25 18:11:33,Maps,Viewed,Octopus Energy (London),,,,,,,,,,arbeit
+2026-03-25 18:10:50,Maps,Searched for,"5th Floor, Octopus Energy (London), United Kingdom House, 164-182 Oxford St, London W1D 1NN, United Kingdom",,,,,,,,,,work
+2026-03-25 18:11:06,Maps,Viewed,Octopus Energy (London),,,,,,,,,,work
+2026-03-25 18:11:33,Maps,Viewed,Octopus Energy (London),,,,,,,,,,work
 2026-03-25 19:27:17,Maps,Searched for,UNIQLO,,,,,,,,,,
 2026-03-25 19:27:27,Maps,Searched for,Fashion,,,,,,,,,,
 2026-03-25 19:30:13,Maps,Viewed,Tower Bridge,,,,,,,,,,
@@ -7231,7 +7231,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-26 09:49:14,Maps,Viewed,Cream Dream – Plant-Based and Gluten Free Cafe,,,,,,,,,,
 2026-03-26 09:49:14,Maps,Viewed,Ladurée,,,,,,,,,,
 2026-03-26 09:54:03,Maps,Viewed,The Veg Box Cafe,,,,,,,,,,
-2026-03-26 09:54:03,Maps,Viewed,Amalfi Ristorante - Argyll Street,,,,,,,,,,essen
+2026-03-26 09:54:03,Maps,Viewed,Amalfi Ristorante - Argyll Street,,,,,,,,,,food
 2026-03-26 09:54:03,Maps,Viewed,Ugly Dumpling,,,,,,,,,,
 2026-03-26 09:54:03,Maps,Viewed,Vantra Vegan,,,,,,,,,,
 2026-03-26 09:54:03,Maps,Viewed,Hobson`s Fish & Chips soho,,,,,,,,,,
@@ -7254,15 +7254,15 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-26 10:29:52,Maps,Viewed,Lola's Cupcakes Covent Garden,,,,,,,,,,
 2026-03-26 10:29:53,Maps,Viewed,Zia Lucia - Aldgate East,,,,,,,,,,
 2026-03-26 10:29:55,Maps,Viewed,Rodeo Doughnuts,,,,,,,,,,
-2026-03-26 10:29:58,Maps,Directions to,"188-189 Drury Ln, London WC2B 5QD",,,,,,,,,,essen
+2026-03-26 10:29:58,Maps,Directions to,"188-189 Drury Ln, London WC2B 5QD",,,,,,,,,,food
 2026-03-26 10:29:59,Maps,Viewed,Drury Covent Garden | Cafe & Brunch,,,,,,,,,,
 2026-03-26 10:32:30,Maps,Viewed,Drury Covent Garden | Cafe & Brunch,,,,,,,,,,
 2026-03-26 10:32:30,Maps,Viewed,Rodeo Doughnuts,,,,,,,,,,
 2026-03-26 10:32:58,Maps,Viewed,Cream Dream – Plant-Based and Gluten Free Cafe,,,,,,,,,,
 2026-03-26 10:33:16,Maps,Viewed,Cream Dream – Plant-Based and Gluten Free Cafe,,,,,,,,,,
-2026-03-26 15:39:21,Maps,Searched for,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,essen
-2026-03-26 15:39:21,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,essen
-2026-03-26 15:39:41,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,essen
+2026-03-26 15:39:21,Maps,Searched for,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,food
+2026-03-26 15:39:21,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,food
+2026-03-26 15:39:41,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,food
 2026-03-26 15:41:14,Maps,Searched for,"Cotto, 89 Westminster Bridge Rd, London SE1 7HR, United Kingdom",,,,,,,,,,
 2026-03-26 15:41:15,Maps,Viewed,Cotto,,,,,,,,,,
 2026-03-26 15:41:58,Maps,Viewed,Tapioc Wraps,,,,,,,,,,
@@ -7276,13 +7276,13 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-26 16:55:14,Maps,Viewed,Unisex toilet,,,,,,,,,,
 2026-03-26 18:43:37,Maps,Searched for,Otta,,,,,,,,,,
 2026-03-26 18:47:59,Maps,Viewed,OITA Soho,,,,,,,,,,
-2026-03-26 18:48:43,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,essen
-2026-03-26 18:48:43,Maps,Searched for,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,essen
-2026-03-26 18:49:25,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,essen
-2026-03-26 18:50:40,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,essen
-2026-03-26 19:38:07,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,essen
-2026-03-26 19:38:44,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,essen
-2026-03-26 19:47:38,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,essen
+2026-03-26 18:48:43,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,food
+2026-03-26 18:48:43,Maps,Searched for,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,food
+2026-03-26 18:49:25,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,food
+2026-03-26 18:50:40,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,food
+2026-03-26 19:38:07,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,food
+2026-03-26 19:38:44,Maps,Directions to,"Hakata Ramen + Bar, 177 Bermondsey St, London SE1 3UW, United Kingdom",,,,,,,,,,food
+2026-03-26 19:47:38,Maps,Viewed,Hakata Ramen + Bar,,,,,,,,,,food
 2026-03-26 21:11:16,Maps,Searched for,"5 Commercial Street, London, United kingdom",,,,,,,,,,
 2026-03-26 21:11:18,Maps,Viewed,5 Commercial St,,,,,,,,,,
 2026-03-26 21:21:34,Maps,Searched for,"Abbey Street (Stop M), London SE1 3LW, United Kingdom",,,,,,,,,,
@@ -7334,7 +7334,7 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-27 10:12:40,Maps,Viewed,Borough 22,,,,,,,,,,
 2026-03-27 10:14:23,Maps,Searched for,Pabellón,,,,,,,,,,
 2026-03-27 10:14:24,Maps,Viewed,Pabellon Venezuelan Food,,,,,,,,,,
-2026-03-27 10:15:01,Maps,Viewed,Floris' Bakery,,,,,,,,,,essen
+2026-03-27 10:15:01,Maps,Viewed,Floris' Bakery,,,,,,,,,,food
 2026-03-27 10:15:01,Maps,Viewed,Pabellon Venezuelan Food,,,,,,,,,,
 2026-03-27 10:15:23,Maps,Searched for,Arepazo Bros,,,,,,,,,,
 2026-03-27 10:15:25,Maps,Viewed,Arepazo Bros Arepa,,,,,,,,,,
@@ -7357,9 +7357,9 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-27 10:23:01,Maps,Searched for,"Indigo at One Aldwych Restaurant, 1 Aldwych, London WC2B 4BZ, United Kingdom",,,,,,,,,,
 2026-03-27 10:23:02,Maps,Viewed,Indigo at One Aldwych Restaurant,,,,,,,,,,
 2026-03-27 10:23:17,Maps,Viewed,Indigo at One Aldwych Restaurant,,,,,,,,,,
-2026-03-27 10:23:21,Maps,Searched for,Libbys,,,,,,,,,,essen
-2026-03-27 10:23:56,Maps,Searched for,"Floris' Bakery, Broadway Market, London E8 4QJ, United Kingdom",,,,,,,,,,essen
-2026-03-27 10:23:56,Maps,Viewed,Floris' Bakery,,,,,,,,,,essen
+2026-03-27 10:23:21,Maps,Searched for,Libbys,,,,,,,,,,food
+2026-03-27 10:23:56,Maps,Searched for,"Floris' Bakery, Broadway Market, London E8 4QJ, United Kingdom",,,,,,,,,,food
+2026-03-27 10:23:56,Maps,Viewed,Floris' Bakery,,,,,,,,,,food
 2026-03-27 10:24:13,Maps,Searched for,"Galapagos Foods, Manna Dew, Battersea High St, Battersea Park, London SW11 3JS, United Kingdom",,,,,,,,,,
 2026-03-27 10:24:14,Maps,Viewed,Manna Dew,,,,,,,,,,
 2026-03-27 10:24:36,Maps,Viewed,Manna Dew,,,,,,,,,,
@@ -7387,8 +7387,8 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-27 16:55:55,Maps,Viewed,Mercato Mayfair,,,,,,,,,,
 2026-03-27 17:29:12,Maps,Viewed,Pho Soho,,,,,,,,,,
 2026-03-27 17:29:29,Maps,Viewed,Pho Soho,,,,,,,,,,
-2026-03-27 17:52:20,Maps,Searched for,"5th Floor, Octopus Energy (London), United Kingdom House, 164-182 Oxford St, London W1D 1NN, United Kingdom",,,,,,,,,,arbeit
-2026-03-27 17:52:21,Maps,Viewed,Octopus Energy (London),,,,,,,,,,arbeit
+2026-03-27 17:52:20,Maps,Searched for,"5th Floor, Octopus Energy (London), United Kingdom House, 164-182 Oxford St, London W1D 1NN, United Kingdom",,,,,,,,,,work
+2026-03-27 17:52:21,Maps,Viewed,Octopus Energy (London),,,,,,,,,,work
 2026-03-27 17:56:52,Maps,Searched for,"Future Stores, 95 Oxford St, London W1D 2AD, United Kingdom",,,,,,,,,,
 2026-03-27 17:56:55,Maps,Viewed,Future Stores,,,,,,,,,,
 2026-03-27 17:57:27,Maps,Viewed,Future Stores,,,,,,,,,,
@@ -7401,13 +7401,13 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-27 18:46:05,Maps,Searched for,"Chook Chook, 137 Lower Richmond Rd., London SW15 1EZ, United Kingdom",,,,,,,,,,
 2026-03-27 18:46:06,Maps,Viewed,Chook Chook,,,,,,,,,,
 2026-03-27 18:46:42,Maps,Viewed,Chook Chook,,,,,,,,,,
-2026-03-27 18:46:49,Maps,Searched for,Indian Gourmet,,,,,,,,,,essen
-2026-03-27 18:46:50,Maps,Directions to,"Indian Gourmet, 64 Borough High St, London SE1 1XF, United Kingdom",,,,,,,,,,essen
+2026-03-27 18:46:49,Maps,Searched for,Indian Gourmet,,,,,,,,,,food
+2026-03-27 18:46:50,Maps,Directions to,"Indian Gourmet, 64 Borough High St, London SE1 1XF, United Kingdom",,,,,,,,,,food
 2026-03-27 18:48:52,Maps,Searched for,Paro,,,,,,,,,,
 2026-03-27 18:48:54,Maps,Viewed,Paro,,,,,,,,,,
-2026-03-27 18:49:06,Maps,Viewed,Paro - Covent Garden & Strand - Best Indian Restaurant London,,,,,,,,,,essen
-2026-03-27 18:49:06,Maps,Searched for,"Paro - Covent Garden & Strand - Best Indian Restaurant London, 21 Wellington St, London WC2E 7DN, United Kingdom",,,,,,,,,,essen
-2026-03-27 18:49:35,Maps,Viewed,Paro - Covent Garden & Strand - Best Indian Restaurant London,,,,,,,,,,essen
+2026-03-27 18:49:06,Maps,Viewed,Paro - Covent Garden & Strand - Best Indian Restaurant London,,,,,,,,,,food
+2026-03-27 18:49:06,Maps,Searched for,"Paro - Covent Garden & Strand - Best Indian Restaurant London, 21 Wellington St, London WC2E 7DN, United Kingdom",,,,,,,,,,food
+2026-03-27 18:49:35,Maps,Viewed,Paro - Covent Garden & Strand - Best Indian Restaurant London,,,,,,,,,,food
 2026-03-27 18:50:03,Maps,Searched for,"Mowgli Street Food Charlotte Street, 5 Charlotte St., London W1T 1RE, United Kingdom",,,,,,,,,,
 2026-03-27 18:50:04,Maps,Viewed,Mowgli Street Food Charlotte Street,,,,,,,,,,
 2026-03-27 18:50:29,Maps,Viewed,Mowgli Street Food Charlotte Street,,,,,,,,,,
@@ -7428,17 +7428,17 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-27 18:55:15,Maps,Viewed,Cinnamon Bazaar,,,,,,,,,,
 2026-03-27 18:56:23,Maps,Searched for,Little India,,,,,,,,,,
 2026-03-27 18:57:28,Maps,Viewed,Little India,,,,,,,,,,
-2026-03-27 18:58:07,Maps,Searched for,"Calm Indian Cow, Telephone House, 69 Front Yard, Paul St, London EC2A 4NG, United Kingdom",,,,,,,,,,essen
-2026-03-27 18:58:08,Maps,Viewed,Calm Indian Cow,,,,,,,,,,essen
-2026-03-27 18:58:22,Maps,Searched for,Indian gluten free,,,,,,,,,,essen
-2026-03-27 18:58:50,Maps,Viewed,Calm Indian Cow,,,,,,,,,,essen
-2026-03-27 18:58:50,Maps,Viewed,Keep Chaating Indian Vegetarian Restaurant,,,,,,,,,,essen
-2026-03-27 19:02:39,Maps,Viewed,Indian Gourmet,,,,,,,,,,essen
-2026-03-27 19:02:39,Maps,Searched for,"Indian Gourmet, 64 Borough High St, London SE1 1XF, United Kingdom",,,,,,,,,,essen
-2026-03-27 19:02:47,Maps,Viewed,Indian Gourmet,,,,,,,,,,essen
+2026-03-27 18:58:07,Maps,Searched for,"Calm Indian Cow, Telephone House, 69 Front Yard, Paul St, London EC2A 4NG, United Kingdom",,,,,,,,,,food
+2026-03-27 18:58:08,Maps,Viewed,Calm Indian Cow,,,,,,,,,,food
+2026-03-27 18:58:22,Maps,Searched for,Indian gluten free,,,,,,,,,,food
+2026-03-27 18:58:50,Maps,Viewed,Calm Indian Cow,,,,,,,,,,food
+2026-03-27 18:58:50,Maps,Viewed,Keep Chaating Indian Vegetarian Restaurant,,,,,,,,,,food
+2026-03-27 19:02:39,Maps,Viewed,Indian Gourmet,,,,,,,,,,food
+2026-03-27 19:02:39,Maps,Searched for,"Indian Gourmet, 64 Borough High St, London SE1 1XF, United Kingdom",,,,,,,,,,food
+2026-03-27 19:02:47,Maps,Viewed,Indian Gourmet,,,,,,,,,,food
 2026-03-27 19:02:47,Maps,Viewed,Dishoom Shoreditch,,,,,,,,,,
 2026-03-27 19:02:47,Maps,Viewed,Taste of Jaipur,,,,,,,,,,
-2026-03-27 19:02:47,Maps,Viewed,Masala Essence Indian Restaurant,,,,,,,,,,essen
+2026-03-27 19:02:47,Maps,Viewed,Masala Essence Indian Restaurant,,,,,,,,,,food
 2026-03-27 19:02:47,Maps,Viewed,Chettinad Restaurant,,,,,,,,,,
 2026-03-27 19:02:47,Maps,Viewed,Namaste Holborn,,,,,,,,,,
 2026-03-27 19:07:50,Maps,Viewed,SushiDog Bishopsgate,,,,,,,,,,
@@ -7461,15 +7461,15 @@ Standard_Timestamp,Standard_Source,Standard_Action,Standard_Details,platform,ms_
 2026-03-28 19:57:34,Maps,Viewed,Wicked Fish Spitalfields,,,,,,,,,,
 2026-03-28 22:54:52,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-03-28 22:56:01,Maps,Viewed,The Free From Bakehouse,,,,,,,,,,
-2026-03-28 22:56:31,Maps,Directions to,"Libby's - Notting Hill, 61a Ledbury Rd, London W11 2AA, United Kingdom",,,,,,,,,,essen
+2026-03-28 22:56:31,Maps,Directions to,"Libby's - Notting Hill, 61a Ledbury Rd, London W11 2AA, United Kingdom",,,,,,,,,,food
 2026-03-28 22:57:40,Maps,Viewed,Museum of Brands,,,,,,,,,,
-2026-03-28 22:57:46,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,essen
-2026-03-28 22:59:44,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,essen
+2026-03-28 22:57:46,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,food
+2026-03-28 22:59:44,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,food
 2026-03-28 22:59:44,Maps,Viewed,Museum of Brands,,,,,,,,,,
 2026-03-28 22:59:44,Maps,Viewed,The Free From Bakehouse,,,,,,,,,,
-2026-03-29 10:43:28,Maps,Searched for,"Libby's - Notting Hill, 61a Ledbury Rd, London W11 2AA, United Kingdom",,,,,,,,,,essen
-2026-03-29 10:43:29,Maps,Directions to,"Libby's - Notting Hill, Ledbury Road, London, UK",,,,,,,,,,essen
-2026-03-29 10:43:30,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,essen
+2026-03-29 10:43:28,Maps,Searched for,"Libby's - Notting Hill, 61a Ledbury Rd, London W11 2AA, United Kingdom",,,,,,,,,,food
+2026-03-29 10:43:29,Maps,Directions to,"Libby's - Notting Hill, Ledbury Road, London, UK",,,,,,,,,,food
+2026-03-29 10:43:30,Maps,Viewed,Libby's - Notting Hill,,,,,,,,,,food
 2026-03-29 12:33:20,Maps,Searched for,Fenchurch Street toilet,,,,,,,,,,
 2026-03-29 12:33:50,Maps,Viewed,Wheelchair Accessible Bathroom,,,,,,,,,,
 2026-03-29 12:33:50,Maps,Viewed,Bathroom,,,,,,,,,,
@@ -7507,7 +7507,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-03-29 21:20:31,Spotify,Listened to,Bring Me The Horizon - in the dark,ios,270213.0,in the dark,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-03-29 21:25:14,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,273436.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-03-29 23:08:23,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-29 23:08:23,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-29 23:08:23,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-29 23:08:24,Maps,Directions to,"Home",,,,,,,,,,home
 2026-03-30 14:05:23,Spotify,Listened to,Bring Me The Horizon - ouch,ios,53320.0,ouch,Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-03-30 14:10:22,Spotify,Listened to,Bring Me The Horizon - nihilist blues (feat. Grimes),ios,290970.0,nihilist blues (feat. Grimes),Bring Me The Horizon,amo,clickrow,endplay,False,True,"metalcore, alternative rock, alternative metal, metal"
@@ -7573,7 +7573,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-03-30 15:31:31,Spotify,Listened to,Fall Out Boy - Wilson (Expensive Mistakes),ios,960.0,Wilson (Expensive Mistakes),Fall Out Boy,MANIA,fwdbtn,fwdbtn,True,True,"rock, pop punk, alternative rock, pop rock, punk"
 2026-03-30 15:31:32,Spotify,Listened to,Beartooth - Riptide,ios,920.0,Riptide,Beartooth,The Surface,fwdbtn,fwdbtn,True,True,"metal, Unbekannt"
 2026-03-30 15:32:11,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-30 15:32:11,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-30 15:32:11,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-30 15:35:04,Spotify,Listened to,Palaye Royale - You'll Be Fine,ios,213395.0,You'll Be Fine,Palaye Royale,Boom Boom Room (Side B),fwdbtn,trackdone,True,False,"alternative rock, rock, glam rock"
 2026-03-30 15:37:42,Spotify,Listened to,Linkin Park - One Step Closer,ios,157333.0,One Step Closer,Linkin Park,Hybrid Theory,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
 2026-03-30 15:41:23,Spotify,Listened to,Falling In Reverse - Popular Monster,ios,220537.0,Popular Monster,Falling In Reverse,Popular Monster,trackdone,trackdone,True,False,"hard rock, rock"
@@ -7583,7 +7583,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-03-30 15:52:46,Spotify,Listened to,Lovejoy - Normal People Things,ios,164845.0,Normal People Things,Lovejoy,Normal People Things,trackdone,trackdone,True,False,rock
 2026-03-30 15:58:00,Maps,Viewed,"Smartphoneland, Wilhelmstraße 15, 80801 München",,,,,,,,,,
 2026-03-30 15:58:00,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-30 15:58:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-30 15:58:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-30 19:26:34,Spotify,Listened to,Palaye Royale - Dead To Me,ios,11835.0,Dead To Me,Palaye Royale,Dead To Me,trackdone,unexpected-exit-while-paused,True,False,"alternative rock, rock, glam rock"
 2026-03-30 21:10:56,Steam,Played,Cyberpunk 2077,,601000.0,,,,,,,,"RPG, singleplayer"
 2026-03-31 08:23:15,Maps,Searched for,"Friends",,,,,,,,,,
@@ -7715,12 +7715,12 @@ Drawbridge & Locks",,,,,,,,,,
 2026-03-31 20:50:57,Steam,Played,Overwatch,,5778000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-03-31 20:53:03,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,144700.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,fwdbtn,unexpected-exit-while-paused,True,False,"alternative rock, rock, glam rock"
 2026-03-31 21:32:47,Maps,Directions to,"Home",,,,,,,,,,home
-2026-03-31 21:32:47,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-03-31 21:32:47,Maps,Directions to,"Work",,,,,,,,,,work
 2026-03-31 21:32:52,Maps,Searched for,"Moosburg, 85368 Moosburg an der Isar",,,,,,,,,,
 2026-03-31 21:32:53,Maps,Directions to,"Moosburg, 85368 Moosburg an der Isar",,,,,,,,,,
 2026-03-31 21:33:09,Maps,Directions to,"Moosburg, 85368 Moosburg an der Isar",,,,,,,,,,
 2026-04-01 00:00:00,Calendar,Event,Cavetown Concert,,,,,,,,,,Both
-2026-04-01 07:26:01,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-01 07:26:01,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-01 07:26:01,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-01 07:26:03,Maps,Viewed,MOOD Beauty,,,,,,,,,,
 2026-04-01 07:26:03,Maps,Searched for,"MOOD Beauty, Theresienstraße 38, 80333 München",,,,,,,,,,
@@ -7764,7 +7764,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-01 14:50:33,Spotify,Listened to,Electric Callboy - Arrow of Love,ios,114010.0,Arrow of Love,Electric Callboy,TEKKNO,trackdone,fwdbtn,True,True,"metalcore, electronicore, trancecore, metal"
 2026-04-01 14:51:10,Spotify,Listened to,Cage The Elephant - Ain't No Rest For The Wicked - Original Version,ios,37110.0,Ain't No Rest For The Wicked - Original Version,Cage The Elephant,Cage The Elephant,fwdbtn,fwdbtn,True,True,"rock, alternative rock, indie rock, garage rock"
 2026-04-01 16:25:21,Spotify,Listened to,The White Stripes - Seven Nation Army,ios,191700.0,Seven Nation Army,The White Stripes,Elephant,fwdbtn,unexpected-exit-while-paused,True,False,"rock, alternative rock, indie rock, blues rock"
-2026-04-01 16:52:39,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-01 16:52:39,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-01 16:52:39,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-01 16:52:46,Maps,Searched for,"Technikum, Speicherstraße 26",,,,,,,,,,
 2026-04-01 16:52:46,Maps,Directions to,"Technikum, Speicherstraße, Munich-Berg am Laim",,,,,,,,,,
@@ -7796,7 +7796,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 08:47:07,Spotify,Listened to,Three Days Grace - Riot,ios,1050.0,Riot,Three Days Grace,One-X,fwdbtn,fwdbtn,True,True,"rock, alternative rock, hard rock"
 2026-04-02 08:47:08,Spotify,Listened to,Finger Eleven - Paralyzer,ios,1000.0,Paralyzer,Finger Eleven,Them Vs. You Vs. Me,fwdbtn,backbtn,True,True,"alternative, rock, alternative rock"
 2026-04-02 08:50:34,Spotify,Listened to,Three Days Grace - Riot,ios,207587.0,Riot,Three Days Grace,One-X,backbtn,trackdone,True,False,"rock, alternative rock, hard rock"
-2026-04-02 08:52:41,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 08:52:41,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 08:52:41,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-02 08:52:44,Maps,Searched for,"MediCenterGermering, Hartstraße 52, 82110 Germering",,,,,,,,,,doctors
 2026-04-02 08:52:54,Maps,Directions to,"MediCenterGermering, Hartstraße, Germering-Unterpfaffenhofen",,,,,,,,,,doctors
@@ -7817,7 +7817,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 11:15:20,Spotify,Listened to,Bring Me The Horizon - sTraNgeRs,ios,194879.0,sTraNgeRs,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 11:18:43,Spotify,Listened to,Bring Me The Horizon - R.i.p. (duskCOre RemIx),ios,202800.0,R.i.p. (duskCOre RemIx),Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 11:21:25,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-02 11:21:25,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 11:21:25,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 11:21:26,Maps,Directions to,"MediCenterGermering, Hartstraße, Germering-Unterpfaffenhofen",,,,,,,,,,doctors
 2026-04-02 11:21:53,Spotify,Listened to,Bring Me The Horizon - AmEN! (feat. Lil Uzi Vert and Daryl Palumbo of Glassjaw),ios,188606.0,AmEN! (feat. Lil Uzi Vert and Daryl Palumbo of Glassjaw),Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 11:24:42,Spotify,Listened to,Bring Me The Horizon - [ost] p.u.s.s.-e,ios,168158.0,[ost] p.u.s.s.-e,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -7828,7 +7828,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 11:34:19,Spotify,Listened to,Bring Me The Horizon - [ost] dreamseeker,ios,18330.0,[ost] dreamseeker,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 11:38:22,Spotify,Listened to,Bring Me The Horizon - YOUtoluca,ios,241723.0,YOUtoluca,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 11:42:10,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,227511.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-02 11:43:59,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 11:43:59,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 11:43:59,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-02 11:44:04,Maps,Directions to,"MediCenterGermering, Hartstraße, Germering-Unterpfaffenhofen",,,,,,,,,,doctors
 2026-04-02 11:44:04,Maps,Searched for,"MediCenterGermering, Hartstraße 52, 82110 Germering",,,,,,,,,,doctors
@@ -7858,7 +7858,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 12:32:01,Maps,Viewed,Second Music & Fun - Records Munich,,,,,,,,,,
 2026-04-02 12:32:01,Maps,Viewed,Vinyl | Best Records An- und Verkauf | München,,,,,,,,,,
 2026-04-02 12:33:09,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-02 12:33:09,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 12:33:09,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 12:33:11,Maps,Searched for,Edeka,,,,,,,,,,
 2026-04-02 13:27:00,Spotify,Listened to,Bring Me The Horizon - nihilist blues (feat. Grimes),ios,89485.0,nihilist blues (feat. Grimes),Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 13:31:40,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,274403.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,clickrow,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -7877,7 +7877,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 14:30:00,Calendar,Event,[Luca] Arnold Termin (+Urin),,,,,,,,,,Luca
 2026-04-02 14:34:16,Spotify,Listened to,Bring Me The Horizon - nihilist blues (feat. Grimes),ios,325502.0,nihilist blues (feat. Grimes),Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 14:35:31,Spotify,Listened to,Grimes - Oblivion,ios,69836.0,Oblivion,Grimes,Visions,trackdone,endplay,False,True,"pop, Unbekannt"
-2026-04-02 14:38:12,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 14:38:12,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 14:38:12,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-02 14:38:14,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-02 14:38:14,Maps,Searched for,"Friends",,,,,,,,,,
@@ -7905,16 +7905,16 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-02 15:19:06,Spotify,Listened to,Bring Me The Horizon - n/A,ios,200237.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-02 15:36:40,Steam,Played,Celeste,,947000.0,,,,,,,,"Action, Adventure, Indie, singleplayer"
 2026-04-02 15:53:13,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-02 15:53:13,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 15:53:13,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 15:53:17,Maps,Viewed,Friends,,,,,,,,,,
 2026-04-02 15:53:18,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-02 15:56:16,Maps,Searched for,"Pasing, 81241 München",,,,,,,,,,
 2026-04-02 17:00:00,Calendar,Event,Paul Treffen,,,,,,,,,,Both
-2026-04-02 17:01:44,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 17:01:44,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 17:01:44,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-02 17:01:57,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-04-02 20:17:25,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-02 20:17:25,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-02 20:17:25,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-02 20:17:28,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-02 20:58:28,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,26813.0,mother tongue,Bring Me The Horizon,amo,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-03 12:27:47,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,274403.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,clickrow,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -7989,7 +7989,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-04 08:57:43,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-04 09:01:03,Spotify,Listened to,Bring Me The Horizon - n/A,ios,200237.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-04 09:01:05,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-04 09:01:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-04 09:01:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-04 09:01:10,Maps,Searched for,LEGO,,,,,,,,,,
 2026-04-04 09:01:15,Maps,Directions to,"The LEGO Store München Zentrum, Kaufingerstraße 9, 80331 München",,,,,,,,,,
 2026-04-04 09:04:41,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,216459.0,mother tongue,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -8033,7 +8033,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-04 14:48:22,Spotify,Listened to,Grimes - Delicate Weapon,ios,230270.0,Delicate Weapon,Grimes,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,trackdone,False,False,"pop, Unbekannt"
 2026-04-04 17:08:17,Spotify,Listened to,Rosa Walton - I Really Want to Stay at Your House,ios,67960.0,I Really Want to Stay at Your House,Rosa Walton,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",trackdone,unexpected-exit-while-paused,False,False,"classical, composer, british composer"
 2026-04-05 08:45:21,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-05 08:45:21,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-05 08:45:21,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-05 08:45:26,Maps,Viewed,Eichenstraße,,,,,,,,,,parents
 2026-04-05 08:45:26,Maps,Directions to,"Eichenstraße, Germering-Unterpfaffenhofen",,,,,,,,,,parents
 2026-04-05 08:45:26,Maps,Searched for,"Eichenstraße, 82110 Germering-Unterpfaffenhofen",,,,,,,,,,parents
@@ -8057,7 +8057,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-05 09:53:16,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-05 12:00:00,Calendar,Event,[Luca] Ostern bei Mama,,,,,,,,,,Luca
 2026-04-05 16:55:05,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-05 16:55:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-05 16:55:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-05 16:55:05,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-05 16:55:09,Maps,Directions to,"Home, Germany",,,,,,,,,,home
 2026-04-05 17:57:28,Spotify,Listened to,Bring Me The Horizon - n/A,ios,4076.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -8245,7 +8245,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-07 10:26:16,Spotify,Listened to,Loveless - happier than ever,ios,147456.0,happier than ever,Loveless,happier than ever,fwdbtn,trackdone,True,False,rock
 2026-04-07 11:02:12,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
 2026-04-07 12:50:47,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-07 12:50:47,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-07 12:50:47,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-07 12:50:51,Maps,Searched for,"Ice Roulé, Amalienstraße 47, 80799 München",,,,,,,,,,
 2026-04-07 12:50:52,Maps,Viewed,Ice Roulé,,,,,,,,,,
 2026-04-07 13:52:43,Discord,Leave VC,Channel: 1442593500783968333 | Server: 1442593498833621086 | Duration: 10230161,,,,,,,,,,
@@ -8609,7 +8609,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-11 00:10:24,Spotify,Listened to,The Who - Baba O'Riley,ios,48553.0,Baba O'Riley,The Who,Who's Next,clickrow,unexpected-exit-while-paused,True,False,"rock, hard rock, classic rock"
 2026-04-11 02:46:20,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 02:50:07,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-11 02:50:07,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 02:50:07,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 02:50:08,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 02:50:38,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 03:09:55,Maps,Searched for,"Wilhelm-Hale-Straße, 80639 München",,,,,,,,,,
@@ -8652,7 +8652,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-11 14:09:35,Spotify,Listened to,Bring Me The Horizon - DIg It,ios,239140.0,DIg It,Bring Me The Horizon,POST HUMAN: NeX GEn,backbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 14:09:37,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,1190.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 14:12:56,Spotify,Listened to,Bring Me The Horizon - n/A,ios,200237.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-11 15:30:18,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 15:30:18,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 15:30:18,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 15:30:23,Maps,Searched for,"Friends",,,,,,,,,,
 2026-04-11 15:30:24,Maps,Directions to,"Friends",,,,,,,,,,
@@ -8666,17 +8666,17 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-11 16:03:48,Spotify,Listened to,Bring Me The Horizon - DiE4u,ios,207114.0,DiE4u,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 16:07:09,Spotify,Listened to,Bring Me The Horizon - n/A,ios,200237.0,n/A,Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 16:10:47,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,216479.0,mother tongue,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-11 16:12:40,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 16:12:40,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 16:12:40,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 16:14:03,Spotify,Listened to,Bring Me The Horizon - heavy metal (feat. Rahzel),ios,195014.0,heavy metal (feat. Rahzel),Bring Me The Horizon,amo,trackdone,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 16:37:37,Steam,Played,Dispatch,,3273000.0,,,,,,,,"Action, Adventure, Casual, Indie, Strategy, singleplayer"
-2026-04-11 16:42:55,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 16:42:55,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 16:42:55,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 16:42:57,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 16:43:04,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-11 17:00:00,Calendar,Event,[Jannik] Keramik Bemalen,,,,,,,,,,Jannik
 2026-04-11 17:01:07,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-11 17:01:07,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 17:01:07,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 17:01:10,Maps,Viewed,Friends,,,,,,,,,,
 2026-04-11 17:01:10,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-11 17:01:17,Maps,Searched for,"Uni",,,,,,,,,,uni
@@ -8705,7 +8705,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-11 22:23:19,Spotify,Listened to,YUNGBLUD - Happier (feat. Oli Sykes of Bring Me The Horizon),ios,1340.0,Happier (feat. Oli Sykes of Bring Me The Horizon),YUNGBLUD,Happier (feat. Oli Sykes of Bring Me The Horizon),fwdbtn,fwdbtn,True,True,"alternative rock, rap rock, rock"
 2026-04-11 22:23:20,Spotify,Listened to,Bring Me The Horizon - True Friends,ios,1110.0,True Friends,Bring Me The Horizon,That's The Spirit,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 22:24:38,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,78110.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
-2026-04-11 22:28:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-11 22:28:50,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-11 22:28:50,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 22:29:01,Spotify,Listened to,Bring Me The Horizon - Ludens,ios,263070.0,Ludens,Bring Me The Horizon,POST HUMAN: SURVIVAL HORROR,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-11 22:29:04,Spotify,Listened to,Bring Me The Horizon - Drown,ios,2040.0,Drown,Bring Me The Horizon,That's The Spirit,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
@@ -8720,11 +8720,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-11 22:55:44,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-11 23:01:48,Spotify,Listened to,Bring Me The Horizon - LosT,ios,204134.0,LosT,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,unexpected-exit-while-paused,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-12 12:22:13,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-12 12:22:13,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-12 12:22:13,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-12 12:22:19,Maps,Searched for,feierwerk,,,,,,,,,,
 2026-04-12 12:22:28,Maps,Searched for,"Feierwerk, Hansastraße 39-41, 81373 München",,,,,,,,,,
 2026-04-12 12:22:29,Maps,Viewed,Feierwerk,,,,,,,,,,
-2026-04-12 13:11:46,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-12 13:11:46,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-12 13:11:47,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-04-12 13:11:47,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-12 13:12:17,Maps,Viewed,GlutenfreiGeniessen.de,,,,,,,,,,
@@ -8764,9 +8764,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-13 11:03:43,Spotify,Listened to,Reignwolf - Black and Red,ios,1050.0,Black and Red,Reignwolf,Hear Me Out,fwdbtn,fwdbtn,True,True,"rock, blues, blues rock"
 2026-04-13 11:03:44,Spotify,Listened to,Coldplay - Viva La Vida,ios,1490.0,Viva La Vida,Coldplay,Viva La Vida or Death and All His Friends,fwdbtn,fwdbtn,True,True,alternative
 2026-04-13 11:03:45,Spotify,Listened to,Written by Wolves - Elastic Heart - Rock Version,ios,1130.0,Elastic Heart - Rock Version,Written by Wolves,THE ARCHIVES,fwdbtn,fwdbtn,True,True,rock
-2026-04-13 11:22:48,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-13 11:22:48,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-13 11:22:48,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-13 11:22:52,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-13 11:22:52,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-13 16:05:56,Spotify,Listened to,Palaye Royale - Dark Side of the Silver Spoon,ios,74230.0,Dark Side of the Silver Spoon,Palaye Royale,Death or Glory,fwdbtn,unexpected-exit-while-paused,True,False,"alternative rock, rock, glam rock"
 2026-04-13 16:09:53,Spotify,Listened to,Palaye Royale - Dark Side of the Silver Spoon,ios,189893.0,Dark Side of the Silver Spoon,Palaye Royale,Death or Glory,appload,trackdone,True,False,"alternative rock, rock, glam rock"
 2026-04-13 16:12:59,Spotify,Listened to,Linkin Park - Stained,ios,185415.0,Stained,Linkin Park,From Zero,trackdone,trackdone,True,False,"nu metal, rock, rap rock, metal"
@@ -9058,7 +9058,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-16 11:57:51,Spotify,Listened to,MOTHICA - buzzkill,ios,890.0,buzzkill,MOTHICA,forever fifteen,fwdbtn,fwdbtn,False,True,"pop, electropop, alternative pop, alternative"
 2026-04-16 12:00:10,Spotify,Listened to,Bring Me The Horizon - i apologise if you feel something,ios,139564.0,i apologise if you feel something,Bring Me The Horizon,amo,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-16 12:03:23,Spotify,Listened to,Arcane - The Line (from the series Arcane League of Legends),ios,192000.0,The Line (from the series Arcane League of Legends),Arcane,Arcane League of Legends: Season 2 (Soundtrack from the Animated Series),trackdone,trackdone,False,False,"pop rap, trap metal, metal"
-2026-04-16 12:41:38,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-16 12:41:38,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-16 12:41:38,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-16 12:41:46,Maps,Searched for,Hermes,,,,,,,,,,
 2026-04-16 14:01:06,Spotify,Listened to,Arctic Monkeys - Do I Wanna Know?,ios,269884.0,Do I Wanna Know?,Arctic Monkeys,AM,trackdone,unexpected-exit-while-paused,False,False,alternative
@@ -9321,7 +9321,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-20 19:35:00,Calendar,Event,Essen!!!,,,,,,,,,,Both
 2026-04-21 14:29:19,Steam,Played,Bongo Cat,,1087000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-21 14:30:32,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-21 14:30:32,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-21 14:30:32,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-21 14:30:40,Maps,Searched for,Bouldering,,,,,,,,,,bouldering
 2026-04-21 14:30:42,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
 2026-04-21 14:30:43,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
@@ -9519,7 +9519,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-24 16:19:33,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,3300.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,fwdbtn,fwdbtn,False,True,"alternative rock, rock, glam rock"
 2026-04-24 16:23:25,Spotify,Listened to,Bring Me The Horizon - Top 10 staTues tHat CriEd bloOd,ios,230990.0,Top 10 staTues tHat CriEd bloOd,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 16:27:35,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,251940.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-04-24 16:30:00,Calendar,Event,[Jannik] Biergarten nach Arbeit?,,,,,,,,,,Jannik
+2026-04-24 16:30:00,Calendar,Event,[Jannik] Biergarten nach work?,,,,,,,,,,Jannik
 2026-04-24 16:30:37,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",ios,180840.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,trackdone,trackdone,False,False,"hard rock, rock"
 2026-04-24 16:33:49,Spotify,Listened to,Bring Me The Horizon - Throne,ios,191520.0,Throne,Bring Me The Horizon,That's The Spirit,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-24 16:38:24,Spotify,Listened to,Bring Me The Horizon - wonderful life (feat. Dani Filth),ios,274403.0,wonderful life (feat. Dani Filth),Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -9538,7 +9538,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-24 20:08:53,Steam,Played,Overwatch,,5485000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-04-24 20:55:17,Steam,Played,Bongo Cat,,0.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-04-24 21:47:50,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-24 21:47:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-24 21:47:50,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-24 21:47:54,Maps,Searched for,91541 Rothenburg ob der Tauber,,,,,,,,,,
 2026-04-24 21:47:54,Maps,Viewed,Rothenburg ob der Tauber,,,,,,,,,,
 2026-04-24 21:51:09,Steam,Played,Bongo Cat,,107000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
@@ -9569,7 +9569,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-25 12:14:42,Spotify,Listened to,Palaye Royale - Tonight Is The Night I Die,ios,540.0,Tonight Is The Night I Die,Palaye Royale,The Bastards,backbtn,fwdbtn,False,True,"alternative rock, rock, glam rock"
 2026-04-25 12:18:45,Spotify,Listened to,Bring Me The Horizon - Top 10 staTues tHat CriEd bloOd,ios,239620.0,Top 10 staTues tHat CriEd bloOd,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-25 13:19:10,Maps,Searched for,"48.147729420528776,11.568891907907295",,,,,,,,,,
-2026-04-25 13:19:11,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-25 13:19:11,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-25 13:19:11,Maps,Directions to,Munich Museum of Egyptian Art,,,,,,,,,,
 2026-04-25 13:19:11,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-25 14:44:32,Spotify,Listened to,Bring Me The Horizon - liMOusIne (feat. AURORA),ios,236650.0,liMOusIne (feat. AURORA),Bring Me The Horizon,POST HUMAN: NeX GEn,trackdone,unexpected-exit-while-paused,False,False,"metalcore, alternative rock, alternative metal, metal"
@@ -9613,7 +9613,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-25 16:32:07,Spotify,Listened to,Bring Me The Horizon - Kingslayer (feat. BABYMETAL),ios,22425.0,Kingslayer (feat. BABYMETAL),Bring Me The Horizon,POST HUMAN: SURVIVAL HORROR,trackdone,logout,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-04-25 21:16:55,Steam,Played,DEATH STRANDING DIRECTOR'S CUT,,7960000.0,,,,,,,,"Action, Adventure, singleplayer"
 2026-04-26 10:28:47,Maps,Searched for,Kampenwandstr 5a,,,,,,,,,,
-2026-04-26 10:28:48,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-26 10:28:48,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-26 10:28:48,Maps,Viewed,Friends,,,,,,,,,,
 2026-04-26 10:28:48,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-26 10:28:48,Maps,Directions to,"Friends",,,,,,,,,,
@@ -9643,7 +9643,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-26 13:26:13,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-26 13:26:18,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-26 13:26:30,Maps,Directions to,"Friends",,,,,,,,,,
-2026-04-26 13:47:11,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-26 13:47:11,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-26 13:47:11,Maps,Directions to,"Friends",,,,,,,,,,
 2026-04-26 13:47:11,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-26 13:47:19,Maps,Searched for,"Odeonsplatz, 80539 München",,,,,,,,,,
@@ -9679,7 +9679,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-26 17:02:04,Spotify,Listened to,Electric Callboy - Everytime We Touch - TEKKNO Version,ios,49000.0,Everytime We Touch - TEKKNO Version,Electric Callboy,Everytime We Touch,fwdbtn,fwdbtn,False,True,"metalcore, electronicore, trancecore, metal"
 2026-04-26 17:03:36,Spotify,Listened to,Bring Me The Horizon - Kool-Aid,ios,91760.0,Kool-Aid,Bring Me The Horizon,POST HUMAN: NeX GEn,fwdbtn,fwdbtn,False,True,"metalcore, alternative rock, alternative metal, metal"
 2026-04-26 17:54:15,Maps,Directions to,"Home",,,,,,,,,,home
-2026-04-26 17:54:15,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-26 17:54:15,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-26 17:54:16,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-26 17:54:30,Maps,Directions to,"Home",,,,,,,,,,home
 2026-04-26 17:54:31,Maps,Directions to,"Home, Germany",,,,,,,,,,home
@@ -9734,7 +9734,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-04-27 10:04:39,Spotify,Listened to,Green Day - Good Riddance (Time of Your Life),ios,1150.0,Good Riddance (Time of Your Life),Green Day,Nimrod,fwdbtn,fwdbtn,True,True,alternative
 2026-04-27 10:04:40,Spotify,Listened to,The Ghost Club - Same Graves,ios,1180.0,Same Graves,The Ghost Club,The Ghost Club,fwdbtn,fwdbtn,True,True,alternative
 2026-04-27 10:04:41,Spotify,Listened to,blink-182 - All The Small Things,ios,950.0,All The Small Things,blink-182,Enema Of The State,fwdbtn,fwdbtn,True,True,rock
-2026-04-27 10:35:58,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-04-27 10:35:58,Maps,Directions to,"Work",,,,,,,,,,work
 2026-04-27 11:00:00,Calendar,Event,[Luca] Kontrolltermin OP,,,,,,,,,,Luca
 2026-04-28 07:18:21,Maps,Searched for,Ringseisstr. 11a,,,,,,,,,,
 2026-04-28 07:18:22,Maps,Directions to,"Ringseisstraße 11A, 80337 München",,,,,,,,,,
@@ -10092,7 +10092,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-03 16:44:05,Maps,Viewed,Gluten Free San Pietro,,,,,,,,,,
 2026-05-03 16:44:07,Maps,Viewed,Mercato Hostaria Roma,,,,,,,,,,
 2026-05-03 16:44:33,Maps,Viewed,New Food Gluten Free - Ponte Sisto,,,,,,,,,,
-2026-05-03 16:44:47,Maps,Viewed,Mama Eat Roma,,,,,,,,,,essen
+2026-05-03 16:44:47,Maps,Viewed,Mama Eat Roma,,,,,,,,,,food
 2026-05-03 16:44:49,Maps,Viewed,Glummy - Gluten free delights,,,,,,,,,,
 2026-05-03 16:44:50,Maps,Viewed,New Food Experience,,,,,,,,,,
 2026-05-03 16:44:56,Maps,Viewed,New Food Gluten Free - lucazza Fiume,,,,,,,,,,
@@ -10112,7 +10112,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-03 16:48:51,Maps,Viewed,Er Ciriaco - box 97 testaccio senza glutine gluten free,,,,,,,,,,
 2026-05-03 16:50:02,Maps,Viewed,"Rosso Vivo Musei Vaticani - Pizza Bio di Grani Toscani, anche Gluten-Free",,,,,,,,,,
 2026-05-03 16:50:55,Maps,Viewed,Pantha Rei,,,,,,,,,,
-2026-05-03 16:51:35,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,essen
+2026-05-03 16:51:35,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,food
 2026-05-03 16:51:39,Maps,Viewed,Dispensa Caffe e Cucina,,,,,,,,,,
 2026-05-03 16:52:04,Maps,Viewed,Il Tulipano Nero,,,,,,,,,,
 2026-05-03 16:52:58,Maps,Viewed,New Food Gluten Free - Ponte Milvio,,,,,,,,,,
@@ -10121,25 +10121,25 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-03 16:54:13,Maps,Viewed,Erudito Gluten Free - Pigneto,,,,,,,,,,
 2026-05-03 16:55:16,Maps,Viewed,Celiachiamo Lab,,,,,,,,,,
 2026-05-03 16:55:24,Maps,Viewed,New Gluten Free Food,,,,,,,,,,
-2026-05-03 16:55:27,Maps,Viewed,Sans De Blé - Pasticceria senza glutine e senza lattosio,,,,,,,,,,essen
+2026-05-03 16:55:27,Maps,Viewed,Sans De Blé - Pasticceria senza glutine e senza lattosio,,,,,,,,,,food
 2026-05-03 16:55:30,Maps,Viewed,Celiachiamo,,,,,,,,,,
 2026-05-03 16:55:32,Maps,Viewed,Écru,,,,,,,,,,
 2026-05-03 16:56:09,Maps,Viewed,Pandalì,,,,,,,,,,
-2026-05-03 16:56:22,Maps,Viewed,Pasticceria Gluten Free Roma Dolci & Co Senza Pensieri Healthy Bakery,,,,,,,,,,essen
+2026-05-03 16:56:22,Maps,Viewed,Pasticceria Gluten Free Roma Dolci & Co Senza Pensieri Healthy Bakery,,,,,,,,,,food
 2026-05-03 16:56:46,Maps,Viewed,GlutenAlt,,,,,,,,,,
-2026-05-03 16:56:51,Maps,Viewed,Mama Eat - Roma Ponte Milvio,,,,,,,,,,essen
+2026-05-03 16:56:51,Maps,Viewed,Mama Eat - Roma Ponte Milvio,,,,,,,,,,food
 2026-05-03 16:56:57,Maps,Viewed,Roma Senza Glutine,,,,,,,,,,
 2026-05-03 16:57:43,Maps,Viewed,La Mela D'oro,,,,,,,,,,
 2026-05-03 16:57:47,Maps,Viewed,Tosca - Trattoria Pinseria,,,,,,,,,,
-2026-05-03 16:57:57,Maps,Viewed,Melarancio Ristorante,,,,,,,,,,essen
-2026-05-03 16:58:03,Maps,Viewed,Ristorante Mangiafuoco Pizza&Grill,,,,,,,,,,essen
+2026-05-03 16:57:57,Maps,Viewed,Melarancio Ristorante,,,,,,,,,,food
+2026-05-03 16:58:03,Maps,Viewed,Ristorante Mangiafuoco Pizza&Grill,,,,,,,,,,food
 2026-05-03 16:59:20,Maps,Viewed,Fiocco di neve,,,,,,,,,,
 2026-05-03 16:59:59,Maps,Viewed,Vini & Cucina Blasi,,,,,,,,,,
 2026-05-03 17:02:12,Maps,Viewed,I Vitelloni SAN GIOVANNI,,,,,,,,,,
 2026-05-03 17:03:32,Maps,Viewed,Laboratorio Napoleoni Gluten Free,,,,,,,,,,
 2026-05-03 17:03:57,Maps,Viewed,Twist & Chips,,,,,,,,,,
-2026-05-03 17:04:05,Maps,Viewed,BIBO Ristorante e Bar dal 1969,,,,,,,,,,essen
-2026-05-03 17:04:20,Maps,Viewed,Ristorante Jiki Roma,,,,,,,,,,essen
+2026-05-03 17:04:05,Maps,Viewed,BIBO Ristorante e Bar dal 1969,,,,,,,,,,food
+2026-05-03 17:04:20,Maps,Viewed,Ristorante Jiki Roma,,,,,,,,,,food
 2026-05-03 17:04:25,Maps,Viewed,Timoty Drinks & Kitchen,,,,,,,,,,
 2026-05-03 17:05:12,Maps,Viewed,Grangia - Risotteria pizzeria gluten-free,,,,,,,,,,
 2026-05-03 17:06:01,Maps,Searched for,gluten free,,,,,,,,,,
@@ -10614,7 +10614,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-08 16:52:32,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,238470.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-05-08 16:52:35,Spotify,Listened to,Architects - Animals,ios,2780.0,Animals,Architects,For Those That Wish To Exist,fwdbtn,fwdbtn,True,True,"metalcore, metal, alternative metal"
 2026-05-08 16:52:36,Spotify,Listened to,Falling In Reverse - Fuck You and All Your Friends,ios,970.0,Fuck You and All Your Friends,Falling In Reverse,Coming Home,fwdbtn,fwdbtn,True,True,"hard rock, rock"
-2026-05-08 17:00:00,Calendar,Event,[Luca] Bouldern mit Arbeit,,,,,,,,,,Luca
+2026-05-08 17:00:00,Calendar,Event,[Luca] Bouldern mit work,,,,,,,,,,Luca
 2026-05-08 19:27:14,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
 2026-05-08 19:32:52,Discord,Leave VC,Channel: 753642330686488668 | Server: 753556257377353738 | Duration: 336505,,,,,,,,,,
 2026-05-08 21:26:53,Steam,Played,Ultimate Chicken Horse,,161000.0,,,,,,,,"Action, Casual, Indie, multiplayer"
@@ -10828,18 +10828,18 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-14 16:34:29,Maps,Viewed,Pasta in Corso Pantheon,,,,,,,,,,
 2026-05-14 16:34:51,Maps,Viewed,Fiocco di neve,,,,,,,,,,
 2026-05-14 16:35:19,Maps,Searched for,neapolitan pizza gluten free,,,,,,,,,,
-2026-05-14 16:36:09,Maps,Searched for,Mama Eat,,,,,,,,,,essen
+2026-05-14 16:36:09,Maps,Searched for,Mama Eat,,,,,,,,,,food
 2026-05-14 16:36:50,Maps,Viewed,Fusioni,,,,,,,,,,
-2026-05-14 16:37:25,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,essen
-2026-05-14 16:40:20,Maps,Searched for,mama eat,,,,,,,,,,essen
-2026-05-14 16:40:25,Maps,Directions to,Mama Eat Roma,,,,,,,,,,essen
+2026-05-14 16:37:25,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,food
+2026-05-14 16:40:20,Maps,Searched for,mama eat,,,,,,,,,,food
+2026-05-14 16:40:25,Maps,Directions to,Mama Eat Roma,,,,,,,,,,food
 2026-05-14 16:40:25,Maps,Visited,https://www.mamaeat.com/it/?gad_campaignid=22390942749&wbraid={wbraid},,,,,,,,,,
-2026-05-14 16:40:38,Maps,Directions to,"Borgo Pio, 28, 00193 Roma RM, Italy",,,,,,,,,,essen
-2026-05-14 18:32:16,Maps,Viewed,Perfegg - Borgo Pio,,,,,,,,,,essen
-2026-05-14 18:32:40,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,essen
+2026-05-14 16:40:38,Maps,Directions to,"Borgo Pio, 28, 00193 Roma RM, Italy",,,,,,,,,,food
+2026-05-14 18:32:16,Maps,Viewed,Perfegg - Borgo Pio,,,,,,,,,,food
+2026-05-14 18:32:40,Maps,Viewed,Mama Eat - Roma Vaticano,,,,,,,,,,food
 2026-05-14 18:32:40,Maps,Viewed,Pasta in Corso Pantheon,,,,,,,,,,
 2026-05-14 18:32:40,Maps,Viewed,Fusioni,,,,,,,,,,
-2026-05-14 18:33:49,Maps,Viewed,Perfegg - Borgo Pio,,,,,,,,,,essen
+2026-05-14 18:33:49,Maps,Viewed,Perfegg - Borgo Pio,,,,,,,,,,food
 2026-05-15 10:49:09,Maps,Searched for,Ceasar,,,,,,,,,,
 2026-05-15 10:49:10,Maps,Searched for,Caesar stabbing,,,,,,,,,,
 2026-05-15 10:49:11,Maps,Searched for,Pantheon,,,,,,,,,,
@@ -10879,8 +10879,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-16 14:33:42,Spotify,Listened to,Bring Me The Horizon - why you gotta kick me when i'm down?,ios,267957.0,why you gotta kick me when i'm down?,Bring Me The Horizon,amo,fwdbtn,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-16 14:37:00,Spotify,Listened to,Bring Me The Horizon - fresh bruises,ios,197516.0,fresh bruises,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-16 14:40:38,Spotify,Listened to,Bring Me The Horizon - mother tongue,ios,216482.0,mother tongue,Bring Me The Horizon,amo,trackdone,trackdone,False,False,"metalcore, alternative rock, alternative metal, metal"
-2026-05-16 17:21:58,Maps,Searched for,"Work",,,,,,,,,,arbeit
-2026-05-16 17:22:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-16 17:21:58,Maps,Searched for,"Work",,,,,,,,,,work
+2026-05-16 17:22:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-16 17:31:09,Maps,Searched for,book,,,,,,,,,,
 2026-05-16 17:48:30,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-16 17:52:34,Maps,Directions to,"Home",,,,,,,,,,home
@@ -10902,7 +10902,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-17 11:52:31,Spotify,Listened to,Waterparks - REAL SUPER DARK,ios,142250.0,REAL SUPER DARK,Waterparks,INTELLECTUAL PROPERTY,fwdbtn,fwdbtn,True,True,"rock, alternative rock, pop punk, pop rock, punk"
 2026-05-17 11:52:35,Spotify,Listened to,Drowning Pool - Bodies,ios,3360.0,Bodies,Drowning Pool,Sinner,fwdbtn,fwdbtn,True,True,"nu metal, alternative metal, hard rock, metal, rock"
 2026-05-17 11:55:01,Spotify,Listened to,Loveless - happier than ever,ios,147456.0,happier than ever,Loveless,happier than ever,fwdbtn,trackdone,True,False,rock
-2026-05-17 13:29:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-17 13:29:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-17 13:29:05,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-17 13:29:10,Maps,Searched for,"Studentenstadt, 80805 München",,,,,,,,,,
 2026-05-17 13:29:11,Maps,Directions to,"Studentenstadt, 80805 München",,,,,,,,,,
@@ -10942,7 +10942,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-18 07:34:37,Maps,Directions to,"Friends",,,,,,,,,,
 2026-05-18 07:34:38,Maps,Viewed,Friends,,,,,,,,,,
 2026-05-18 10:53:29,Maps,Directions to,"Home",,,,,,,,,,home
-2026-05-18 10:53:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-18 10:53:29,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-18 13:02:35,Steam,Played,Bongo Cat,,1913000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-18 14:40:18,Steam,Played,Scritchy Scratchy,,7481000.0,,,,,,,,"Casual, Indie, Simulation, singleplayer"
 2026-05-18 15:21:49,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
@@ -10971,10 +10971,10 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-19 14:46:39,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,1000.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,fwdbtn,fwdbtn,True,True,"metalcore, electronicore, trancecore, metal"
 2026-05-19 14:46:40,Spotify,Listened to,Pierce The Veil - Pass The Nirvana,ios,1090.0,Pass The Nirvana,Pierce The Veil,The Jaws Of Life,fwdbtn,fwdbtn,True,True,"post-hardcore, easycore, rock"
 2026-05-19 14:48:51,Spotify,Listened to,"AS IT IS - ILY, HOW ARE YOU?",ios,131364.0,"ILY, HOW ARE YOU?",AS IT IS,I WENT TO HELL AND BACK,fwdbtn,trackdone,True,False,"pop punk, rock, pop, punk"
-2026-05-19 15:31:41,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-19 15:31:41,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-19 15:31:41,Maps,Directions to,"Home",,,,,,,,,,home
-2026-05-19 15:31:42,Maps,Directions to,"Work",,,,,,,,,,arbeit
-2026-05-19 15:31:44,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-19 15:31:42,Maps,Directions to,"Work",,,,,,,,,,work
+2026-05-19 15:31:44,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-19 21:26:59,Spotify,Listened to,"A Day To Remember - I'm Made Of Wax, Larry, What Are You Made Of?",ios,42406.0,"I'm Made Of Wax, Larry, What Are You Made Of?",A Day To Remember,Homesick,trackdone,unexpected-exit-while-paused,True,False,"hard rock, rock"
 2026-05-20 11:56:57,Spotify,Listened to,Architects - Animals,ios,2950.0,Animals,Architects,For Those That Wish To Exist,fwdbtn,fwdbtn,True,True,"metalcore, metal, alternative metal"
 2026-05-20 11:57:02,Spotify,Listened to,The Hives - Hate To Say I Told You So,ios,5060.0,Hate To Say I Told You So,The Hives,Veni Vidi Vicious,fwdbtn,fwdbtn,True,True,"rock, Unbekannt"
@@ -10993,7 +10993,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-20 12:31:13,Spotify,Listened to,A Day To Remember - The Downfall Of Us All,ios,35826.0,The Downfall Of Us All,A Day To Remember,Homesick,trackdone,fwdbtn,True,True,"hard rock, rock"
 2026-05-20 12:34:26,Spotify,Listened to,Bring Me The Horizon - Throne,ios,191520.0,Throne,Bring Me The Horizon,That's The Spirit,fwdbtn,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
 2026-05-20 13:16:00,Maps,Directions to,"Home",,,,,,,,,,home
-2026-05-20 13:16:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-20 13:16:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-20 13:16:09,Maps,Searched for,Sparkassenstraße555,,,,,,,,,,
 2026-05-20 13:16:19,Maps,Searched for,Sparkassenstraße 55,,,,,,,,,,
 2026-05-20 13:16:20,Maps,Directions to,"Sparkassenstraße 55, 80331 München",,,,,,,,,,
@@ -11074,12 +11074,12 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-22 10:01:39,Spotify,Listened to,SiM - The Rumbling (TV Size),ios,2560.0,The Rumbling (TV Size),SiM,The Rumbling (TV Size),clickrow,endplay,False,True,"rock, electronic, dubstep"
 2026-05-22 10:01:47,Spotify,Listened to,SiM - Under the Tree,ios,7424.0,Under the Tree,SiM,Under the Tree,clickrow,endplay,False,True,"rock, electronic, dubstep"
 2026-05-22 17:24:24,Steam,Played,Bongo Cat,,66000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
-2026-05-22 19:29:24,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-22 19:29:24,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-22 19:29:24,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-22 19:29:28,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-05-22 19:29:29,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
 2026-05-22 19:29:31,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
-2026-05-22 21:14:58,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-22 21:14:58,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-22 21:14:58,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-22 21:15:04,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
 2026-05-22 21:15:05,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
@@ -11120,7 +11120,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-23 18:24:07,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,213000.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,fwdbtn,trackdone,True,False,"metalcore, electronicore, trancecore, metal"
 2026-05-23 21:51:30,Steam,Played,Elden Ring,,6536000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-24 09:10:53,Maps,Directions to,"Home",,,,,,,,,,home
-2026-05-24 09:10:53,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-24 09:10:53,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-24 11:00:00,Calendar,Event,[Luca] Lernen mit Vyno,,,,,,,,,,Luca
 2026-05-24 14:00:54,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,129630.0,We Got the Moves,Electric Callboy,TEKKNO,trackdone,unexpected-exit-while-paused,True,False,"metalcore, electronicore, trancecore, metal"
 2026-05-24 14:01:02,Spotify,Listened to,Electric Callboy - We Got the Moves,ios,2400.0,We Got the Moves,Electric Callboy,TEKKNO,appload,fwdbtn,True,True,"metalcore, electronicore, trancecore, metal"
@@ -11204,7 +11204,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-05-24 22:17:27,Steam,Played,DEATH STRANDING DIRECTOR'S CUT,,358000.0,,,,,,,,"Action, Adventure, singleplayer"
 2026-05-24 22:23:46,Steam,Played,Elden Ring,,1085000.0,,,,,,,,"Action, RPG, singleplayer"
 2026-05-24 22:42:30,Steam,Played,Elden Ring,,6651000.0,,,,,,,,"Action, RPG, singleplayer"
-2026-05-25 08:55:29,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-05-25 08:55:29,Maps,Directions to,"Work",,,,,,,,,,work
 2026-05-25 08:55:29,Maps,Directions to,"Home",,,,,,,,,,home
 2026-05-25 17:58:23,Steam,Played,Bongo Cat,,16000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-05-25 17:59:18,Steam,Played,Elden Ring,,25000.0,,,,,,,,"Action, RPG, singleplayer"
@@ -11484,7 +11484,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-04 20:11:42,Maps,Viewed,Weekday,,,,,,,,,,
 2026-06-04 20:12:02,Maps,Searched for,Weekday landshut,,,,,,,,,,
 2026-06-04 20:12:21,Maps,Viewed,Weekday,,,,,,,,,,
-2026-06-04 21:06:14,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-06-04 21:06:14,Maps,Directions to,"Work",,,,,,,,,,work
 2026-06-04 21:06:14,Maps,Directions to,"Home",,,,,,,,,,home
 2026-06-05 06:34:21,Spotify,Listened to,Boston Manor - Foxglove,ios,73060.0,Foxglove,Boston Manor,Datura,trackdone,unexpected-exit-while-paused,True,False,rock
 2026-06-05 12:39:33,Spotify,Listened to,Electric Callboy - Hypa Hypa,ios,2133.0,Hypa Hypa,Electric Callboy,MMXX - Hypa Hypa Edition,fwdbtn,unexpected-exit-while-paused,True,False,"metalcore, electronicore, trancecore, metal"
@@ -11822,7 +11822,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-11 10:30:04,Spotify,Listened to,Bring Me The Horizon - Drown,ios,70180.0,Drown,Bring Me The Horizon,That's The Spirit,fwdbtn,fwdbtn,True,True,"metalcore, alternative rock, alternative metal, metal"
 2026-06-11 10:33:44,Spotify,Listened to,Falling In Reverse - Popular Monster,ios,220537.0,Popular Monster,Falling In Reverse,Popular Monster,fwdbtn,trackdone,True,False,"hard rock, rock"
 2026-06-11 10:37:37,Spotify,Listened to,Asking Alexandria - Dark Void,ios,232258.0,Dark Void,Asking Alexandria,Where Do We Go From Here?,trackdone,trackdone,True,False,"hard rock, rock"
-2026-06-11 10:38:54,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-06-11 10:38:54,Maps,Directions to,"Work",,,,,,,,,,work
 2026-06-11 10:38:54,Maps,Directions to,"Home",,,,,,,,,,home
 2026-06-11 10:38:58,Maps,Searched for,"Sendlinger Tor, Sendlinger-Tor-Platz 11, 80336 München",,,,,,,,,,
 2026-06-11 10:38:59,Maps,Directions to,"Sendlinger Tor, Sendlinger-Tor-Platz 11, 80336 München",,,,,,,,,,
@@ -12230,11 +12230,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-18 19:51:12,Discord,Join VC,Channel: 1117914259876229253 | Server: 953624258003763280,,,,,,,,,,
 2026-06-18 20:52:32,Discord,Leave VC,Channel: 1117914259876229253 | Server: 953624258003763280 | Duration: 3678789,,,,,,,,,,
 2026-06-18 21:51:54,Steam,Played,Overwatch,,3614000.0,,,,,,,,"Action, Free To Play, multiplayer"
-2026-06-18 21:55:58,Maps,Directions to,"Work",,,,,,,,,,arbeit
-2026-06-18 21:56:04,Maps,Directions to,"Work, Germany",,,,,,,,,,arbeit
-2026-06-18 21:56:04,Maps,Directions to,"Work, Germany",,,,,,,,,,arbeit
-2026-06-18 21:56:09,Maps,Directions to,"Work",,,,,,,,,,arbeit
-2026-06-18 21:56:26,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-06-18 21:55:58,Maps,Directions to,"Work",,,,,,,,,,work
+2026-06-18 21:56:04,Maps,Directions to,"Work, Germany",,,,,,,,,,work
+2026-06-18 21:56:04,Maps,Directions to,"Work, Germany",,,,,,,,,,work
+2026-06-18 21:56:09,Maps,Directions to,"Work",,,,,,,,,,work
+2026-06-18 21:56:26,Maps,Directions to,"Work",,,,,,,,,,work
 2026-06-19 10:25:37,Spotify,Listened to,Foo Fighters - Everlong,ios,243804.0,Everlong,Foo Fighters,The Colour And The Shape,trackdone,unexpected-exit-while-paused,False,False,"alternative rock, rock, grunge"
 2026-06-19 10:29:45,Spotify,Listened to,PVRIS - My House,ios,240340.0,My House,PVRIS,White Noise,playbtn,fwdbtn,True,True,"rock, pop rock, alternative rock, electronic rock"
 2026-06-19 10:29:46,Spotify,Listened to,Halestorm - I Miss the Misery,ios,1270.0,I Miss the Misery,Halestorm,The Strange Case of...,fwdbtn,fwdbtn,True,True,"hard rock, female fronted, alternative rock, rock"
@@ -12346,7 +12346,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-06-20 23:44:47,Maps,Directions to,"Home",,,,,,,,,,home
 2026-06-20 23:44:47,Maps,Searched for,"Barber",,,,,,,,,,
 2026-06-20 23:44:47,Maps,Viewed,"Barber",,,,,,,,,,
-2026-06-20 23:44:47,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-06-20 23:44:47,Maps,Directions to,"Work",,,,,,,,,,work
 2026-06-20 23:44:47,Maps,Viewed,Barber,,,,,,,,,,
 2026-06-20 23:45:05,Maps,Viewed,Barber,,,,,,,,,,
 2026-06-21 18:30:57,Discord,Join VC,Channel: 753642330686488668 | Server: 753556257377353738,,,,,,,,,,
@@ -12979,7 +12979,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-02 14:49:05,Spotify,Listened to,Sum 41 - Screaming Bloody Murder,ios,204627.0,Screaming Bloody Murder,Sum 41,Screaming Bloody Murder,trackdone,trackdone,True,False,"rock, pop punk, punk rock, alternative rock, punk"
 2026-07-02 14:52:16,Spotify,Listened to,Falling In Reverse - Fuck You and All Your Friends,ios,191248.0,Fuck You and All Your Friends,Falling In Reverse,Coming Home,trackdone,trackdone,True,False,"hard rock, rock"
 2026-07-02 14:55:31,Spotify,Listened to,HIMALAYAS - Thank God I'm Not You,ios,194626.0,Thank God I'm Not You,HIMALAYAS,Thank God I'm Not You,trackdone,trackdone,True,False,rock
-2026-07-02 15:22:03,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-02 15:22:03,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-02 17:38:22,Spotify,Listened to,Nothing But Thieves - Amsterdam,ios,97860.0,Amsterdam,Nothing But Thieves,Broken Machine (Deluxe),trackdone,unexpected-exit-while-paused,True,False,"alternative rock, rock, pop rock"
 2026-07-02 17:38:28,Spotify,Listened to,Asking Alexandria - Alone In A Room,ios,560.0,Alone In A Room,Asking Alexandria,Asking Alexandria,fwdbtn,fwdbtn,True,True,"hard rock, rock"
 2026-07-02 17:38:29,Spotify,Listened to,Paramore - All I Wanted,ios,890.0,All I Wanted,Paramore,Brand New Eyes,fwdbtn,fwdbtn,True,True,"pop rock, rock, pop punk, punk"
@@ -13460,7 +13460,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-06 21:33:03,Steam,Played,Balatro,,2442000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-06 22:28:51,Steam,Played,Balatro,,3131000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-07 10:16:27,Maps,Directions to,"Home",,,,,,,,,,home
-2026-07-07 10:16:27,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-07 10:16:27,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-07 10:16:31,Maps,Searched for,"Barber",,,,,,,,,,
 2026-07-07 10:17:14,Maps,Viewed,Barber,,,,,,,,,,
 2026-07-07 10:44:53,Discord,Join VC,Channel: 1442593500783968333 | Server: 1442593498833621086,,,,,,,,,,
@@ -13488,7 +13488,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-07 13:11:10,Spotify,Listened to,Dead Poet Society - .loveyoulikethat.,ios,219333.0,.loveyoulikethat.,Dead Poet Society,-!-,trackdone,trackdone,False,False,rock
 2026-07-07 13:15:21,Spotify,Listened to,Dead Poet Society - Animation,ios,248745.0,Animation,Dead Poet Society,Dempsey,trackdone,trackdone,False,False,rock
 2026-07-07 13:18:49,Spotify,Listened to,Dead Poet Society - My Condition,ios,207670.0,My Condition,Dead Poet Society,FISSION,trackdone,trackdone,False,False,rock
-2026-07-07 13:52:13,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-07 13:52:13,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-07 13:52:13,Maps,Directions to,"Home",,,,,,,,,,home
 2026-07-07 13:52:20,Maps,Viewed,Friends,,,,,,,,,,
 2026-07-07 13:52:20,Maps,Directions to,"Friends",,,,,,,,,,
@@ -13655,8 +13655,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-11 14:39:01,Steam,Played,Bongo Cat,,15478000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-11 18:57:04,Steam,Played,Balatro,,1390000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-11 19:09:19,Maps,Viewed,Food Gluten Free,,,,,,,,,,
-2026-07-11 19:10:12,Maps,Viewed,Niu Asian Café München,,,,,,,,,,essen
-2026-07-11 19:10:58,Maps,Viewed,Niu Asian Café München,,,,,,,,,,essen
+2026-07-11 19:10:12,Maps,Viewed,Niu Asian Café München,,,,,,,,,,food
+2026-07-11 19:10:58,Maps,Viewed,Niu Asian Café München,,,,,,,,,,food
 2026-07-11 20:15:57,Steam,Played,Balatro,,5911000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
 2026-07-12 19:18:49,Steam,Played,Bongo Cat,,331000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-07-12 19:38:14,Steam,Played,Balatro,,2199000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -13742,7 +13742,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-13 14:33:49,Spotify,Listened to,Nothing But Thieves - Amsterdam,ios,2510.0,Amsterdam,Nothing But Thieves,Broken Machine (Deluxe),fwdbtn,fwdbtn,True,True,"alternative rock, rock, pop rock"
 2026-07-13 14:36:50,Spotify,Listened to,Dead Poet Society - American Blood,ios,181097.0,American Blood,Dead Poet Society,American Blood,fwdbtn,trackdone,True,False,rock
 2026-07-13 14:47:02,Steam,Played,Balatro,,1104000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
-2026-07-13 17:07:51,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-13 17:07:51,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-13 17:07:51,Maps,Directions to,"Home",,,,,,,,,,home
 2026-07-13 17:07:58,Maps,Searched for,man versus machine,,,,,,,,,,
 2026-07-13 21:41:52,Steam,Played,Balatro,,3017000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -13861,11 +13861,11 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-15 13:21:12,Spotify,Listened to,From Ashes to New - Barely Breathing (feat. Against The Current),ios,186521.0,Barely Breathing (feat. Against The Current),From Ashes to New,Blackout,trackdone,unexpected-exit-while-paused,True,False,"rock, hard rock, nu metal, metal"
 2026-07-15 13:23:50,Spotify,Listened to,Waterparks - REAL SUPER DARK,ios,149195.0,REAL SUPER DARK,Waterparks,INTELLECTUAL PROPERTY,fwdbtn,trackdone,True,False,"rock, alternative rock, pop punk, pop rock, punk"
 2026-07-15 13:23:55,Spotify,Listened to,I Prevail - Paranoid,ios,4340.0,Paranoid,I Prevail,TRAUMA,trackdone,fwdbtn,True,True,"hard rock, rock"
-2026-07-15 13:46:07,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-15 13:46:07,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-15 13:46:07,Maps,Directions to,"Home",,,,,,,,,,home
 2026-07-15 13:46:10,Maps,Viewed,Barber,,,,,,,,,,
 2026-07-15 13:46:10,Maps,Searched for,"Barber",,,,,,,,,,
-2026-07-15 14:28:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-15 14:28:50,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-15 14:28:50,Maps,Directions to,"Home",,,,,,,,,,home
 2026-07-15 14:28:53,Maps,Directions to,"Barber",,,,,,,,,,
 2026-07-15 14:28:53,Maps,Viewed,Barber,,,,,,,,,,
@@ -13885,10 +13885,10 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-15 17:39:26,Maps,Searched for,food,,,,,,,,,,
 2026-07-15 17:39:45,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-07-15 17:39:52,Maps,Viewed,Tikka N Talk Werksviertel,,,,,,,,,,
-2026-07-15 17:40:56,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,essen
+2026-07-15 17:40:56,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,food
 2026-07-15 17:41:09,Maps,Viewed,SIGGIS v/gan dine & co - Gärtnerplatzviertel,,,,,,,,,,
 2026-07-15 17:41:27,Maps,Viewed,Emmi's Kitchen,,,,,,,,,,
-2026-07-15 17:41:40,Maps,Viewed,Niu Asian Café München,,,,,,,,,,essen
+2026-07-15 17:41:40,Maps,Viewed,Niu Asian Café München,,,,,,,,,,food
 2026-07-15 17:41:57,Maps,Viewed,Made in Portugal & Brasil,,,,,,,,,,
 2026-07-15 17:42:05,Maps,Viewed,Aloha POKE in der Maxvorstadt - BEST BOWLS - fresh food and salads. Healthy and yummy,,,,,,,,,,
 2026-07-15 20:57:48,Steam,Played,Balatro,,1408000.0,,,,,,,,"Casual, Indie, Strategy, singleplayer"
@@ -14365,7 +14365,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-07-25 17:39:31,Spotify,Listened to,The Offspring - (Can't Get My) Head Around You,ios,1140.0,(Can't Get My) Head Around You,The Offspring,Splinter,fwdbtn,fwdbtn,True,True,"rock, punk rock, pop punk, punk"
 2026-07-25 17:43:00,Spotify,Listened to,Dead Poet Society - How could I love you?,ios,208510.0,How could I love you?,Dead Poet Society,FISSION,fwdbtn,trackdone,True,False,rock
 2026-07-25 17:48:26,Spotify,Listened to,Bring Me The Horizon - nihilist blues (feat. Grimes),ios,325502.0,nihilist blues (feat. Grimes),Bring Me The Horizon,amo,trackdone,trackdone,True,False,"metalcore, alternative rock, alternative metal, metal"
-2026-07-25 18:11:22,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-07-25 18:11:22,Maps,Directions to,"Work",,,,,,,,,,work
 2026-07-25 18:11:22,Maps,Directions to,"Home",,,,,,,,,,home
 2026-07-25 18:11:29,Maps,Searched for,Handy,,,,,,,,,,
 2026-07-25 18:12:24,Maps,Visited,https://business.google.com/v/telnet-handy-reparatur-uni-telnet-kiosk/06425273564422796051/9f6b/_?{ignore}caid=&agid=&gclid={gclid}&lsa=CBAQAhgBIhMIyPf0o6nulQMVinLxAx1KEQw0KAE&ei=Qe5kaojTF4rlxc8PyqKwoAM&gad_campaignid=23081913300&wbraid={wbraid},,,,,,,,,,
@@ -14843,7 +14843,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-05 17:00:00,Calendar,Event,Bep Bu,,,,,,,,,,Both
 2026-08-05 21:02:36,Steam,Played,Big Walk,,6132000.0,,,,,,,,"Adventure, multiplayer"
 2026-08-05 21:07:15,Maps,Directions to,"Home",,,,,,,,,,home
-2026-08-05 21:07:16,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-08-05 21:07:16,Maps,Directions to,"Work",,,,,,,,,,work
 2026-08-05 21:07:24,Maps,Searched for,"Friends",,,,,,,,,,
 2026-08-05 21:07:24,Maps,Viewed,Friends,,,,,,,,,,
 2026-08-06 00:00:00,Calendar,Event,[Luca] Brettspielnachmittag/abend,,,,,,,,,,Luca
@@ -15497,7 +15497,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-18 21:02:49,Steam,Played,Big Walk,,6909000.0,,,,,,,,"Adventure, multiplayer"
 2026-08-19 13:27:43,Steam,Played,Fields of Mistria,,3163000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-08-19 14:33:56,Maps,Directions to,"Home",,,,,,,,,,home
-2026-08-19 14:33:56,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-08-19 14:33:56,Maps,Directions to,"Work",,,,,,,,,,work
 2026-08-19 14:34:00,Maps,Searched for,kleidercontainer,,,,,,,,,,
 2026-08-19 14:34:47,Maps,Viewed,Wertstoffinsel / Recyclingcontainer,,,,,,,,,,
 2026-08-19 15:29:03,Spotify,Listened to,The Devil Wears Prada - Ritual,ios,212086.0,Ritual,The Devil Wears Prada,Flowers,trackdone,unexpected-exit-while-paused,False,False,"metalcore, post-hardcore, hardcore, metal, rock"
@@ -15531,7 +15531,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-20 15:30:05,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
 2026-08-20 15:45:14,Maps,Directions to,"Bouldering",,,,,,,,,,bouldering
 2026-08-20 18:47:27,Maps,Directions to,"Home",,,,,,,,,,home
-2026-08-20 18:47:43,Maps,Directions to,"Bep Bu - Vietnamese Street Food ( Glutenfrei-Glutenfree), Barer Straße, Munich",,,,,,,,,,essen
+2026-08-20 18:47:43,Maps,Directions to,"Bep Bu - Vietnamese Street Food ( Glutenfrei-Glutenfree), Barer Straße, Munich",,,,,,,,,,food
 2026-08-20 22:39:48,Steam,Played,Fields of Mistria,,2971000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-08-21 12:57:58,Steam,Played,Fields of Mistria,,5483000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-08-21 15:14:00,Spotify,Listened to,HIMALAYAS - Sigh on a Hurricane,ios,67410.0,Sigh on a Hurricane,HIMALAYAS,Sigh on a Hurricane,trackdone,unexpected-exit-while-paused,False,False,rock
@@ -15561,14 +15561,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 06:38:01,Maps,Searched for,"MAJER Via Garibaldi, Via Giuseppe Garibaldi, 1591, 30122 Venezia VE, Italy",,,,,,,,,,
 2026-08-24 06:38:01,Maps,Viewed,MAJER Via Garibaldi,,,,,,,,,,
 2026-08-24 06:38:41,Maps,Viewed,MAJER Via Garibaldi,,,,,,,,,,
-2026-08-24 06:44:27,Maps,Searched for,"Ristorante Al Giardinetto da Severino, Salizada Zorzi, 4928, 30122 Venezia VE, Italy",,,,,,,,,,essen
-2026-08-24 06:44:27,Maps,Viewed,Ristorante Al Giardinetto da Severino,,,,,,,,,,essen
+2026-08-24 06:44:27,Maps,Searched for,"Ristorante Al Giardinetto da Severino, Salizada Zorzi, 4928, 30122 Venezia VE, Italy",,,,,,,,,,food
+2026-08-24 06:44:27,Maps,Viewed,Ristorante Al Giardinetto da Severino,,,,,,,,,,food
 2026-08-24 06:45:25,Maps,Searched for,"Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-24 06:45:26,Maps,Viewed,Chioggia,,,,,,,,,,
 2026-08-24 06:45:30,Maps,Directions to,"Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-24 06:48:54,Maps,Searched for,Gluten free,,,,,,,,,,
 2026-08-24 07:01:49,Maps,Viewed,Brunch Cafe,,,,,,,,,,
-2026-08-24 07:01:49,Maps,Viewed,Ristorante Flora,,,,,,,,,,essen
+2026-08-24 07:01:49,Maps,Viewed,Ristorante Flora,,,,,,,,,,food
 2026-08-24 07:01:49,Maps,Viewed,La Lista Venezia,,,,,,,,,,
 2026-08-24 07:04:39,Spotify,Listened to,P.T. Adamczyk - Never Fade Away (SAMURAI Cover),ios,5675.0,Never Fade Away (SAMURAI Cover),P.T. Adamczyk,Cyberpunk 2077 - Original Score,clickrow,unexpected-exit-while-paused,False,False,Unbekannt
 2026-08-24 07:08:42,Spotify,Listened to,Tigercub - Stop Beating on My Heart (Like a Bass Drum),ios,225068.0,Stop Beating on My Heart (Like a Bass Drum),Tigercub,As Blue as Indigo,clickrow,trackdone,False,False,"rock, rock indie grunge psychedelic brighton raygun music records"
@@ -15599,9 +15599,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 09:15:46,Spotify,Listened to,Twenty One Pilots - Level of Concern,ios,220051.0,Level of Concern,Twenty One Pilots,Level of Concern,trackdone,trackdone,False,False,"alternative, alternative rock, indie pop, alternative rap"
 2026-08-24 09:19:02,Spotify,Listened to,XYLØ - Don't Panic,ios,191520.0,Don't Panic,XYLØ,Don't Panic,trackdone,trackdone,False,False,"pop, electronic, alternative"
 2026-08-24 09:22:55,Spotify,Listened to,Incubus - Drive,ios,232453.0,Drive,Incubus,Make Yourself,trackdone,trackdone,False,False,"rock, electronic, techno, hardcore"
-2026-08-24 10:46:32,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-24 10:46:33,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
-2026-08-24 10:47:13,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-24 10:46:32,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-24 10:46:33,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
+2026-08-24 10:47:13,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-24 10:47:54,Maps,Searched for,"Point Break, Lungomare Adriatico, 50/B, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-24 10:47:54,Maps,Viewed,Point Break,,,,,,,,,,
 2026-08-24 10:48:30,Maps,Viewed,Point Break,,,,,,,,,,
@@ -15617,9 +15617,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 10:58:09,Maps,Viewed,il Gabbiano 2 srl,,,,,,,,,,
 2026-08-24 10:58:09,Maps,Searched for,"il Gabbiano 2 srl, Viale Trieste, 31, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-24 10:58:38,Maps,Viewed,il Gabbiano 2 srl,,,,,,,,,,
-2026-08-24 10:59:20,Maps,Searched for,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,essen
-2026-08-24 10:59:22,Maps,Viewed,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,essen
-2026-08-24 11:00:17,Maps,Viewed,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,essen
+2026-08-24 10:59:20,Maps,Searched for,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,food
+2026-08-24 10:59:22,Maps,Viewed,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,food
+2026-08-24 11:00:17,Maps,Viewed,Pizzeria Ristorante SCUFIOT M&C Sottomarina,,,,,,,,,,food
 2026-08-24 11:00:26,Maps,Searched for,"588H+7V Dancer, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-24 11:00:27,Maps,Viewed,Dancer,,,,,,,,,,
 2026-08-24 11:02:19,Maps,Viewed,Dancer,,,,,,,,,,
@@ -15642,13 +15642,13 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 11:16:57,Maps,Searched for,"Maxì, Via S. Marco, 1622, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-24 11:16:58,Maps,Viewed,Maxì,,,,,,,,,,
 2026-08-24 11:17:35,Maps,Viewed,Maxì,,,,,,,,,,
-2026-08-24 11:20:06,Maps,Searched for,"Pizzeria Ristorante Park, Lungomare Adriatico, 74, 30019 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-24 11:27:56,Maps,Viewed,Pizzeria Ristorante Park,,,,,,,,,,essen
-2026-08-24 11:28:06,Maps,Viewed,Pizzeria Ristorante Park,,,,,,,,,,essen
-2026-08-24 11:28:07,Maps,Shared,"Pizzeria Ristorante Park, Lungomare Adriatico, 74, 30019 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-24 11:28:24,Maps,Searched for,"Ristorante Ai Dogi, Calle Ponte Zitelle Vecchie, 708, 30015 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-24 11:28:25,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
-2026-08-24 11:28:37,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-24 11:20:06,Maps,Searched for,"Pizzeria Ristorante Park, Lungomare Adriatico, 74, 30019 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-24 11:27:56,Maps,Viewed,Pizzeria Ristorante Park,,,,,,,,,,food
+2026-08-24 11:28:06,Maps,Viewed,Pizzeria Ristorante Park,,,,,,,,,,food
+2026-08-24 11:28:07,Maps,Shared,"Pizzeria Ristorante Park, Lungomare Adriatico, 74, 30019 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-24 11:28:24,Maps,Searched for,"Ristorante Ai Dogi, Calle Ponte Zitelle Vecchie, 708, 30015 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-24 11:28:25,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
+2026-08-24 11:28:37,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-24 11:29:49,Maps,Searched for,Bacareto da morgan,,,,,,,,,,
 2026-08-24 11:29:51,Maps,Viewed,Bacareto da morgan,,,,,,,,,,
 2026-08-24 11:31:03,Maps,Viewed,Bacareto da morgan,,,,,,,,,,
@@ -15681,7 +15681,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 12:38:48,Maps,Directions to,"Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-24 12:38:52,Maps,Directions to,"Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-24 12:38:53,Maps,Directions to,"Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,
-2026-08-24 12:39:11,Maps,Directions to,"Via Stazione, 10B, 37060 Lugagnano VR",,,,,,,,,,essen
+2026-08-24 12:39:11,Maps,Directions to,"Via Stazione, 10B, 37060 Lugagnano VR",,,,,,,,,,food
 2026-08-24 12:39:12,Maps,Viewed,Gluten Free Sans Souci,,,,,,,,,,
 2026-08-24 12:41:02,Spotify,Listened to,Cavetown - NPC,ios,245840.0,NPC,Cavetown,Running With Scissors,trackdone,trackdone,False,False,"pop, indie pop, bedroom pop"
 2026-08-24 12:45:13,Spotify,Listened to,Cavetown - a kind thing to do (feat. Vic Fuentes),ios,247013.0,a kind thing to do (feat. Vic Fuentes),Cavetown,worm food,trackdone,trackdone,False,False,"pop, indie pop, bedroom pop"
@@ -15720,21 +15720,21 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-24 18:23:46,Maps,Viewed,Poké Fresh,,,,,,,,,,
 2026-08-24 18:27:35,Maps,Viewed,Osteria Penzo,,,,,,,,,,
 2026-08-24 18:27:47,Maps,Viewed,Il Baruffino Lounge Bar,,,,,,,,,,
-2026-08-24 18:28:32,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-24 18:28:32,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-24 18:29:37,Maps,Viewed,Gelatiamo Chioggia,,,,,,,,,,
 2026-08-24 18:29:42,Maps,Viewed,Bacaro la lanterna,,,,,,,,,,
-2026-08-24 18:29:47,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,essen
-2026-08-24 18:29:51,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-24 18:29:47,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,food
+2026-08-24 18:29:51,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-25 09:18:13,Maps,Searched for,Attrazioni,,,,,,,,,,
 2026-08-25 09:18:43,Maps,Viewed,Osteria Penzo,,,,,,,,,,
 2026-08-25 09:18:43,Maps,Viewed,Il Baruffino Lounge Bar,,,,,,,,,,
 2026-08-25 09:18:44,Maps,Viewed,Bacaro la lanterna,,,,,,,,,,
-2026-08-25 09:18:44,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
-2026-08-25 09:18:44,Maps,Viewed,Ristorante La Ciosà,,,,,,,,,,essen
+2026-08-25 09:18:44,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
+2026-08-25 09:18:44,Maps,Viewed,Ristorante La Ciosà,,,,,,,,,,food
 2026-08-25 09:18:44,Maps,Viewed,Gelatiamo Chioggia,,,,,,,,,,
-2026-08-25 09:18:44,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-25 09:18:44,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-25 09:18:44,Maps,Viewed,Gluten Free Sans Souci,,,,,,,,,,
-2026-08-25 09:18:44,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,essen
+2026-08-25 09:18:44,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,food
 2026-08-25 09:19:46,Maps,Viewed,CHIOGGIA NAVIGATION SRL (Motonave Anna),,,,,,,,,,
 2026-08-25 09:19:46,Maps,Viewed,Chioggia - centro storico,,,,,,,,,,
 2026-08-25 09:19:55,Maps,Directions to,Mercato del Pesce,,,,,,,,,,
@@ -15750,7 +15750,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-25 11:26:52,Maps,Viewed,Dancer,,,,,,,,,,
 2026-08-25 11:27:39,Maps,Viewed,Adria,,,,,,,,,,
 2026-08-25 11:28:02,Maps,Directions to,"lucazza Camillo Benso Conte di Cavour, 22, 35121 Padova PD",,,,,,,,,,
-2026-08-25 11:28:03,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
+2026-08-25 11:28:03,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
 2026-08-25 11:28:24,Maps,Viewed,da Celeste,,,,,,,,,,
 2026-08-25 11:29:38,Maps,Searched for,Gluten,,,,,,,,,,
 2026-08-25 11:38:19,Maps,Directions to,"Garage Europa Mestre, Corso del Popolo, 55, 30172 Venezia VE, Italy",,,,,,,,,,
@@ -15776,14 +15776,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-25 11:47:20,Maps,Directions to,"Venice, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-25 11:47:48,Maps,Searched for,"Chioggia v. Naccari R, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-25 12:22:17,Maps,Viewed,Bacaro la lanterna,,,,,,,,,,
-2026-08-25 12:24:42,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,essen
-2026-08-25 12:24:53,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-25 12:24:42,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,food
+2026-08-25 12:24:53,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-25 12:25:17,Maps,Viewed,Bacaro da Felice,,,,,,,,,,
 2026-08-25 12:25:19,Maps,Viewed,Salso Bacaro,,,,,,,,,,
 2026-08-25 12:25:31,Maps,Viewed,Bacaro da Felice,,,,,,,,,,
 2026-08-25 13:13:32,Maps,Viewed,BACAROFRYTO,,,,,,,,,,
 2026-08-25 14:24:17,Maps,Viewed,Mercato Ittico all'ingrosso di Chioggia,,,,,,,,,,
-2026-08-25 14:24:29,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-25 14:24:29,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-25 14:24:33,Maps,Visited,https://invest.orocash.it/page/Servizio-di-custodia/622,,,,,,,,,,
 2026-08-25 14:24:34,Maps,Viewed,OROCASH,,,,,,,,,,
 2026-08-25 14:24:45,Maps,Viewed,"STADIO ""ALDO E DINO BALLARIN""",,,,,,,,,,
@@ -15791,7 +15791,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-25 14:24:59,Maps,Viewed,Parkplatz,,,,,,,,,,
 2026-08-25 14:25:03,Maps,Viewed,Mercato Ittico all'ingrosso di Chioggia,,,,,,,,,,
 2026-08-25 14:25:03,Maps,Viewed,OROCASH,,,,,,,,,,
-2026-08-25 14:25:03,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-25 14:25:03,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-25 14:25:03,Maps,Viewed,"STADIO ""ALDO E DINO BALLARIN""",,,,,,,,,,
 2026-08-25 14:25:03,Maps,Viewed,"Parchetto ""Magici""",,,,,,,,,,
 2026-08-25 14:25:03,Maps,Viewed,BACAROFRYTO,,,,,,,,,,
@@ -15802,53 +15802,53 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-25 14:26:06,Maps,Viewed,Parkplatz,,,,,,,,,,
 2026-08-25 14:27:30,Maps,Viewed,Park Unione,,,,,,,,,,
 2026-08-25 14:27:37,Maps,Viewed,Powy Energy,,,,,,,,,,
-2026-08-25 14:27:47,Maps,Searched for,octopus energy,,,,,,,,,,arbeit
+2026-08-25 14:27:47,Maps,Searched for,octopus energy,,,,,,,,,,work
 2026-08-25 14:27:54,Maps,Viewed,Park Unione,,,,,,,,,,
 2026-08-25 14:27:54,Maps,Viewed,Powy Energy,,,,,,,,,,
-2026-08-25 14:28:20,Maps,Shared,"Work",,,,,,,,,,arbeit
-2026-08-25 14:29:11,Maps,Searched for,octopus energy,,,,,,,,,,arbeit
-2026-08-25 14:29:24,Maps,Viewed,Octopus Energy Italia S.r.l.,,,,,,,,,,arbeit
-2026-08-25 14:29:24,Maps,Searched for,"Octopus Energy Italia S.r.l., Via dei Gorghi, 9, 63100 Ascoli Piceno AP, Italy",,,,,,,,,,arbeit
-2026-08-25 14:29:50,Maps,Viewed,Octopus Energy Italia S.r.l.,,,,,,,,,,arbeit
+2026-08-25 14:28:20,Maps,Shared,"Work",,,,,,,,,,work
+2026-08-25 14:29:11,Maps,Searched for,octopus energy,,,,,,,,,,work
+2026-08-25 14:29:24,Maps,Viewed,Octopus Energy Italia S.r.l.,,,,,,,,,,work
+2026-08-25 14:29:24,Maps,Searched for,"Octopus Energy Italia S.r.l., Via dei Gorghi, 9, 63100 Ascoli Piceno AP, Italy",,,,,,,,,,work
+2026-08-25 14:29:50,Maps,Viewed,Octopus Energy Italia S.r.l.,,,,,,,,,,work
 2026-08-25 17:12:02,Maps,Viewed,ALDI Sottomarina di Chioggia,,,,,,,,,,
-2026-08-25 18:27:14,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,essen
-2026-08-25 18:33:25,Maps,Directions to,"Ristorante Pizzeria Riva Vena, Calle Manzoni, 556, 30015 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-25 18:33:42,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,essen
-2026-08-25 18:40:40,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
+2026-08-25 18:27:14,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,food
+2026-08-25 18:33:25,Maps,Directions to,"Ristorante Pizzeria Riva Vena, Calle Manzoni, 556, 30015 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-25 18:33:42,Maps,Viewed,Ristorante Pizzeria Riva Vena,,,,,,,,,,food
+2026-08-25 18:40:40,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
 2026-08-25 18:41:18,Maps,Directions to,"Stradale Ponte Caneva, 627, 30015 Chioggia VE",,,,,,,,,,
-2026-08-25 18:41:23,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,essen
-2026-08-25 18:43:53,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
-2026-08-25 18:44:39,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-25 18:41:23,Maps,Viewed,Ristorante Ai Dogi,,,,,,,,,,food
+2026-08-25 18:43:53,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
+2026-08-25 18:44:39,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-25 19:16:09,Maps,Searched for,Vetrata,,,,,,,,,,
 2026-08-25 19:16:51,Maps,Viewed,Stefano Bullo_Vetrate Artistiche Murano,,,,,,,,,,
 2026-08-25 19:16:51,Maps,Viewed,Vetrata,,,,,,,,,,
 2026-08-25 19:17:10,Maps,Viewed,Vetrata,,,,,,,,,,
 2026-08-25 19:17:11,Maps,Shared,"Vetrata, Fondamenta dei Vetrai, 113, 30141 Venezia VE, Italy",,,,,,,,,,
-2026-08-25 19:17:27,Maps,Searched for,Gluten free bakery,,,,,,,,,,essen
+2026-08-25 19:17:27,Maps,Searched for,Gluten free bakery,,,,,,,,,,food
 2026-08-26 07:31:43,Maps,Searched for,"Venice, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-26 07:32:10,Maps,Searched for,"Chioggia v. Naccari R, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-26 07:32:22,Maps,Directions to,"Venice, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-26 07:34:35,Maps,Viewed,Venice,,,,,,,,,,
-2026-08-26 08:03:49,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-26 08:03:53,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
-2026-08-26 08:04:28,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-26 08:03:49,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-26 08:03:53,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
+2026-08-26 08:04:28,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-26 09:33:37,Maps,Viewed,Murano,,,,,,,,,,
 2026-08-26 09:33:37,Maps,Directions to,"Murano, Venice, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-26 09:33:37,Maps,Searched for,"Murano, Venice, Metropolitan City of Venice, Italy",,,,,,,,,,
 2026-08-26 10:44:41,Maps,Viewed,Trattoria Al Gazzettino,,,,,,,,,,
 2026-08-26 10:44:43,Maps,Viewed,MEA Libera Tutti,,,,,,,,,,
-2026-08-26 10:44:50,Maps,Viewed,Pasticceria Ponte delle Paste - Venezia,,,,,,,,,,essen
+2026-08-26 10:44:50,Maps,Viewed,Pasticceria Ponte delle Paste - Venezia,,,,,,,,,,food
 2026-08-26 10:45:01,Maps,Viewed,Ostaria Antico Dolo,,,,,,,,,,
-2026-08-26 10:45:07,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,essen
+2026-08-26 10:45:07,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,food
 2026-08-26 10:45:22,Maps,Viewed,Ostaria Antico Dolo,,,,,,,,,,
-2026-08-26 10:45:22,Maps,Viewed,Pasticceria Ponte delle Paste - Venezia,,,,,,,,,,essen
+2026-08-26 10:45:22,Maps,Viewed,Pasticceria Ponte delle Paste - Venezia,,,,,,,,,,food
 2026-08-26 10:47:13,Maps,Viewed,FLUFFY BRUNCH,,,,,,,,,,
 2026-08-26 10:47:23,Maps,Searched for,Restroom,,,,,,,,,,
 2026-08-26 10:47:37,Maps,Directions to,WC,,,,,,,,,,
 2026-08-26 10:48:05,Maps,Viewed,City Toilet,,,,,,,,,,
 2026-08-26 10:48:05,Maps,Viewed,WC,,,,,,,,,,
 2026-08-26 10:48:05,Maps,Viewed,Public toilet,,,,,,,,,,
-2026-08-26 10:58:51,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,essen
+2026-08-26 10:58:51,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,food
 2026-08-26 11:00:11,Maps,Viewed,Ponte di Rialto,,,,,,,,,,
 2026-08-26 11:00:12,Maps,Directions to,"Fon. del Vin, 30125 Venezia VE",,,,,,,,,,
 2026-08-26 11:00:13,Maps,Viewed,Rialto Mercato,,,,,,,,,,
@@ -15860,9 +15860,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-26 11:03:19,Maps,Searched for,"San Marco (Giardinetti), 30100 Venezia VE, Italy",,,,,,,,,,
 2026-08-26 11:07:16,Maps,Viewed,Osteria Penzo,,,,,,,,,,
 2026-08-26 11:08:04,Maps,Called,Osteria Penzo,,,,,,,,,,
-2026-08-26 11:16:12,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,essen
-2026-08-26 11:23:14,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,essen
-2026-08-26 11:27:21,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,essen
+2026-08-26 11:16:12,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,food
+2026-08-26 11:23:14,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,food
+2026-08-26 11:27:21,Maps,Directions to,"C. del Cappeller, 1586, 30125 Venezia VE",,,,,,,,,,food
 2026-08-26 11:27:21,Maps,Viewed,FLUFFY BRUNCH,,,,,,,,,,
 2026-08-26 12:04:28,Maps,Viewed,Ostaria Antico Dolo,,,,,,,,,,
 2026-08-26 12:04:44,Maps,Viewed,Vetrata,,,,,,,,,,
@@ -15912,12 +15912,12 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 09:08:49,Maps,Viewed,Gustoteca,,,,,,,,,,
 2026-08-27 09:09:10,Maps,Searched for,"AGUAQUEMADA Tapas y Paella, Via Egidio Forcellini, 172/2, 35128 Padova PD, Italy",,,,,,,,,,
 2026-08-27 09:09:11,Maps,Viewed,AGUAQUEMADA Tapas y Paella,,,,,,,,,,
-2026-08-27 09:09:35,Maps,Searched for,"Ristorante Pizzeria Al Carmine, lucazza Petrarca, 8, 35137 Padova PD, Italy",,,,,,,,,,essen
-2026-08-27 09:09:36,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,essen
+2026-08-27 09:09:35,Maps,Searched for,"Ristorante Pizzeria Al Carmine, lucazza Petrarca, 8, 35137 Padova PD, Italy",,,,,,,,,,food
+2026-08-27 09:09:36,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,food
 2026-08-27 09:09:58,Maps,Viewed,Green Pizza Padova,,,,,,,,,,
 2026-08-27 09:09:58,Maps,Searched for,"Green Pizza Padova, Via S. Gregorio Barbarigo, 87, 35122 Padova PD, Italy",,,,,,,,,,
-2026-08-27 09:10:14,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-27 09:10:14,Maps,Searched for,"Mama Eat - Padova, lucazza Camillo Benso Conte di Cavour, 22, 35121 Padova PD, Italy",,,,,,,,,,essen
+2026-08-27 09:10:14,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
+2026-08-27 09:10:14,Maps,Searched for,"Mama Eat - Padova, lucazza Camillo Benso Conte di Cavour, 22, 35121 Padova PD, Italy",,,,,,,,,,food
 2026-08-27 09:10:56,Maps,Viewed,Cocò KM0 Restaurant & Pizza,,,,,,,,,,
 2026-08-27 09:10:56,Maps,Searched for,"Cocò KM0 Restaurant & Pizza, Via Vigonovese, 79/A, 35127 Padova PD, Italy",,,,,,,,,,
 2026-08-27 09:11:17,Maps,Searched for,"Pizzeria Perdinci, Via Cardinale Callegari, 43, 35133 Padova PD, Italy",,,,,,,,,,
@@ -15926,8 +15926,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 09:12:38,Maps,Viewed,Via Silvio Pellico,,,,,,,,,,
 2026-08-27 09:12:55,Maps,Viewed,Pizzeria Trattoria Silvio,,,,,,,,,,
 2026-08-27 09:12:55,Maps,Searched for,"Pizzeria Trattoria Silvio, Via I. Bordin, 39, 35010 Cadoneghe PD, Italy",,,,,,,,,,
-2026-08-27 09:13:15,Maps,Searched for,"L'abbuffata Ristorante Pizzeria, Via Altichiero, 32, 35135 Padova PD, Italy",,,,,,,,,,essen
-2026-08-27 09:13:16,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,essen
+2026-08-27 09:13:15,Maps,Searched for,"L'abbuffata Ristorante Pizzeria, Via Altichiero, 32, 35135 Padova PD, Italy",,,,,,,,,,food
+2026-08-27 09:13:16,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,food
 2026-08-27 09:13:51,Maps,Searched for,"Montenapoleone Ponte, Via G. Marconi, 130/A, 35020 Ponte San PD, Italy",,,,,,,,,,
 2026-08-27 09:13:52,Maps,Viewed,Montenapoleone Ponte,,,,,,,,,,
 2026-08-27 09:14:18,Maps,Viewed,Al Ponte,,,,,,,,,,
@@ -15936,17 +15936,17 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 09:15:42,Maps,Viewed,Al Canton S.N.C. Di Rosso Massimo E C.,,,,,,,,,,
 2026-08-27 09:17:19,Maps,Viewed,Montenapoleone Caselle,,,,,,,,,,
 2026-08-27 09:17:19,Maps,Searched for,"Montenapoleone Caselle, lucazza Carlo Leoni, 12, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,
-2026-08-27 09:17:33,Maps,Searched for,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,essen
-2026-08-27 09:17:34,Maps,Viewed,Senza Spiga,,,,,,,,,,essen
+2026-08-27 09:17:33,Maps,Searched for,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,food
+2026-08-27 09:17:34,Maps,Viewed,Senza Spiga,,,,,,,,,,food
 2026-08-27 09:18:28,Maps,Viewed,Green Pizza Padova,,,,,,,,,,
-2026-08-27 09:18:28,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,essen
+2026-08-27 09:18:28,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,food
 2026-08-27 09:18:29,Maps,Viewed,Al Canton S.N.C. Di Rosso Massimo E C.,,,,,,,,,,
 2026-08-27 09:18:29,Maps,Viewed,Pizzeria Trattoria Silvio,,,,,,,,,,
 2026-08-27 09:18:29,Maps,Viewed,Al Ponte,,,,,,,,,,
-2026-08-27 09:18:29,Maps,Viewed,Senza Spiga,,,,,,,,,,essen
+2026-08-27 09:18:29,Maps,Viewed,Senza Spiga,,,,,,,,,,food
 2026-08-27 09:18:29,Maps,Viewed,Pizzeria Perdinci,,,,,,,,,,
 2026-08-27 09:18:29,Maps,Viewed,Montenapoleone Caselle,,,,,,,,,,
-2026-08-27 09:18:29,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,essen
+2026-08-27 09:18:29,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,food
 2026-08-27 09:18:29,Maps,Viewed,Montenapoleone Ponte,,,,,,,,,,
 2026-08-27 09:18:29,Maps,Viewed,Cocò KM0 Restaurant & Pizza,,,,,,,,,,
 2026-08-27 09:18:59,Maps,Viewed,Pizzeria MC Experience,,,,,,,,,,
@@ -15957,26 +15957,26 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 09:19:52,Maps,Viewed,I Molini del Dolo,,,,,,,,,,
 2026-08-27 09:20:57,Maps,Searched for,"Il Torchio, Via G. Mameli, 58, 35020 Salata PD, Italy",,,,,,,,,,
 2026-08-27 09:20:58,Maps,Viewed,Il Torchio,,,,,,,,,,
-2026-08-27 09:21:38,Maps,Searched for,"Ristorante Cencio, Via Enrico Fermi, 11, 35036 Montegrotto Terme PD, Italy",,,,,,,,,,essen
-2026-08-27 09:21:39,Maps,Viewed,Ristorante Cencio,,,,,,,,,,essen
+2026-08-27 09:21:38,Maps,Searched for,"Ristorante Cencio, Via Enrico Fermi, 11, 35036 Montegrotto Terme PD, Italy",,,,,,,,,,food
+2026-08-27 09:21:39,Maps,Viewed,Ristorante Cencio,,,,,,,,,,food
 2026-08-27 09:22:33,Maps,Viewed,Il Torchio,,,,,,,,,,
 2026-08-27 09:22:33,Maps,Viewed,I Molini del Dolo,,,,,,,,,,
 2026-08-27 09:22:33,Maps,Viewed,Trattoria Pizzeria Al Cristo,,,,,,,,,,
-2026-08-27 09:22:33,Maps,Viewed,Ristorante Cencio,,,,,,,,,,essen
+2026-08-27 09:22:33,Maps,Viewed,Ristorante Cencio,,,,,,,,,,food
 2026-08-27 09:22:33,Maps,Viewed,Pizzeria MC Experience,,,,,,,,,,
-2026-08-27 09:22:42,Maps,Searched for,"Ristorante pizzeria Il Console dei f.lli Allegra, Via Roma, 4, 35030 Saccolongo PD, Italy",,,,,,,,,,essen
-2026-08-27 09:22:43,Maps,Viewed,Ristorante pizzeria Il Console dei f.lli Allegra,,,,,,,,,,essen
-2026-08-27 09:23:20,Maps,Viewed,Ristorante pizzeria Il Console dei f.lli Allegra,,,,,,,,,,essen
-2026-08-27 09:23:20,Maps,Viewed,Pomum - Pasticceria Gluten Free,,,,,,,,,,essen
-2026-08-27 09:23:20,Maps,Directions to,"Pomum - Pasticceria Gluten Free, Via Caltana, Campodarsego, Province of Padua, Italy",,,,,,,,,,essen
-2026-08-27 09:23:20,Maps,Searched for,"Pomum - Pasticceria Gluten Free, Via Caltana, 48, 35011 Campodarsego PD, Italy",,,,,,,,,,essen
-2026-08-27 09:24:19,Maps,Directions to,"Pomum - Pasticceria Gluten Free, Via Caltana, 48, 35011 Campodarsego PD, Italy",,,,,,,,,,essen
+2026-08-27 09:22:42,Maps,Searched for,"Ristorante pizzeria Il Console dei f.lli Allegra, Via Roma, 4, 35030 Saccolongo PD, Italy",,,,,,,,,,food
+2026-08-27 09:22:43,Maps,Viewed,Ristorante pizzeria Il Console dei f.lli Allegra,,,,,,,,,,food
+2026-08-27 09:23:20,Maps,Viewed,Ristorante pizzeria Il Console dei f.lli Allegra,,,,,,,,,,food
+2026-08-27 09:23:20,Maps,Viewed,Pomum - Pasticceria Gluten Free,,,,,,,,,,food
+2026-08-27 09:23:20,Maps,Directions to,"Pomum - Pasticceria Gluten Free, Via Caltana, Campodarsego, Province of Padua, Italy",,,,,,,,,,food
+2026-08-27 09:23:20,Maps,Searched for,"Pomum - Pasticceria Gluten Free, Via Caltana, 48, 35011 Campodarsego PD, Italy",,,,,,,,,,food
+2026-08-27 09:24:19,Maps,Directions to,"Pomum - Pasticceria Gluten Free, Via Caltana, 48, 35011 Campodarsego PD, Italy",,,,,,,,,,food
 2026-08-27 09:25:20,Maps,Searched for,"Old Wild West - Mirano, V. Cavin di Sala, 76, 30035 Mirano VE, Italy",,,,,,,,,,
 2026-08-27 09:25:21,Maps,Viewed,Old Wild West - Mirano,,,,,,,,,,
-2026-08-27 09:25:39,Maps,Searched for,"Pizzeria ristorante Ostaria Nova, V. Cavin di Sala, 12, 30035 Mirano VE, Italy",,,,,,,,,,essen
-2026-08-27 09:25:40,Maps,Viewed,Pizzeria ristorante Ostaria Nova,,,,,,,,,,essen
-2026-08-27 09:27:43,Maps,Viewed,Pizzeria ristorante Ostaria Nova,,,,,,,,,,essen
-2026-08-27 09:27:43,Maps,Viewed,Pomum - Pasticceria Gluten Free,,,,,,,,,,essen
+2026-08-27 09:25:39,Maps,Searched for,"Pizzeria ristorante Ostaria Nova, V. Cavin di Sala, 12, 30035 Mirano VE, Italy",,,,,,,,,,food
+2026-08-27 09:25:40,Maps,Viewed,Pizzeria ristorante Ostaria Nova,,,,,,,,,,food
+2026-08-27 09:27:43,Maps,Viewed,Pizzeria ristorante Ostaria Nova,,,,,,,,,,food
+2026-08-27 09:27:43,Maps,Viewed,Pomum - Pasticceria Gluten Free,,,,,,,,,,food
 2026-08-27 11:31:26,Maps,Searched for,Beach,,,,,,,,,,
 2026-08-27 11:31:42,Maps,Directions to,the Boschettona Beach,,,,,,,,,,
 2026-08-27 11:37:57,Maps,Searched for,slucaggia veneto,,,,,,,,,,
@@ -15992,22 +15992,22 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 12:31:44,Maps,Viewed,Enercoop,,,,,,,,,,
 2026-08-27 12:31:46,Maps,Directions to,"Enercoop, SS 309 Romea, Km 86/300 - C.C. Clodì, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-27 13:01:50,Maps,Directions to,"Enercoop, SS 309 Romea, Km 86/300 - C.C. Clodì, 30015 Chioggia VE, Italy",,,,,,,,,,
-2026-08-27 13:26:03,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,essen
+2026-08-27 13:26:03,Maps,Viewed,L'abbuffata Ristorante Pizzeria,,,,,,,,,,food
 2026-08-27 13:26:05,Maps,Viewed,Pizzeria Trattoria Silvio,,,,,,,,,,
 2026-08-27 13:26:08,Maps,Viewed,Pizzeria Perdinci,,,,,,,,,,
 2026-08-27 13:26:15,Maps,Viewed,AGUAQUEMADA Tapas y Paella,,,,,,,,,,
 2026-08-27 13:26:18,Maps,Viewed,GingerGi VeggiePop restaurant,,,,,,,,,,
-2026-08-27 13:26:20,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,essen
-2026-08-27 13:26:45,Maps,Viewed,Senza Spiga,,,,,,,,,,essen
-2026-08-27 13:26:59,Maps,Directions to,Senza Spiga,,,,,,,,,,essen
-2026-08-27 13:27:27,Maps,Directions to,Senza Spiga,,,,,,,,,,essen
+2026-08-27 13:26:20,Maps,Viewed,Ristorante Pizzeria Al Carmine,,,,,,,,,,food
+2026-08-27 13:26:45,Maps,Viewed,Senza Spiga,,,,,,,,,,food
+2026-08-27 13:26:59,Maps,Directions to,Senza Spiga,,,,,,,,,,food
+2026-08-27 13:27:27,Maps,Directions to,Senza Spiga,,,,,,,,,,food
 2026-08-27 13:28:11,Maps,Searched for,Parking,,,,,,,,,,
 2026-08-27 17:15:34,Maps,Searched for,"Parcheggio Giove, Via Isola Saloni, 100, 30015 Chioggia VE, Italy",,,,,,,,,,
 2026-08-27 17:15:35,Maps,Viewed,Parcheggio Giove,,,,,,,,,,
 2026-08-27 17:16:04,Maps,Viewed,Car Park Padua city centre,,,,,,,,,,
-2026-08-27 18:19:45,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,essen
-2026-08-27 18:19:45,Maps,Directions to,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,essen
-2026-08-27 18:19:46,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,essen
+2026-08-27 18:19:45,Maps,Searched for,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, 627, 30015 Chioggia VE, Italy",,,,,,,,,,food
+2026-08-27 18:19:45,Maps,Directions to,"Ristorante Pizzeria Cichetteria Aloha, Stradale Ponte Caneva, Chioggia, Metropolitan City of Venice, Italy",,,,,,,,,,food
+2026-08-27 18:19:46,Maps,Viewed,Ristorante Pizzeria Cichetteria Aloha,,,,,,,,,,food
 2026-08-27 20:11:24,Maps,Searched for,Padova parking,,,,,,,,,,
 2026-08-27 20:13:47,Maps,Viewed,Car Park Padua city centre,,,,,,,,,,
 2026-08-27 20:15:05,Maps,Directions to,"Padua, Province of Padua",,,,,,,,,,
@@ -16028,14 +16028,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-27 20:33:28,Maps,Directions to,"Car Park Padua city centre, Via Trieste, 50, 35131 Padova PD, Italy",,,,,,,,,,
 2026-08-27 20:46:02,Maps,Searched for,"06181 Assisi, Province of Perugia, Italy",,,,,,,,,,
 2026-08-27 20:46:02,Maps,Viewed,Assisi,,,,,,,,,,
-2026-08-27 20:59:14,Maps,Viewed,Senza Spiga,,,,,,,,,,essen
-2026-08-27 20:59:14,Maps,Searched for,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,essen
-2026-08-27 20:59:39,Maps,Shared,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,essen
-2026-08-27 21:01:06,Maps,Viewed,Senza Spiga,,,,,,,,,,essen
+2026-08-27 20:59:14,Maps,Viewed,Senza Spiga,,,,,,,,,,food
+2026-08-27 20:59:14,Maps,Searched for,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,food
+2026-08-27 20:59:39,Maps,Shared,"Senza Spiga, Via Brentella, 25, 35030 Selvazzano Dentro PD, Italy",,,,,,,,,,food
+2026-08-27 21:01:06,Maps,Viewed,Senza Spiga,,,,,,,,,,food
 2026-08-28 08:55:23,Maps,Searched for,Attrazioni,,,,,,,,,,
 2026-08-28 08:58:11,Maps,Searched for,"Chiesa degli Eremitani, lucazza Eremitani, 9, 35129 Padova PD, Italy",,,,,,,,,,
 2026-08-28 08:58:12,Maps,Viewed,Chiesa degli Eremitani,,,,,,,,,,
-2026-08-28 08:59:50,Maps,Searched for,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
+2026-08-28 08:59:50,Maps,Searched for,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
 2026-08-28 09:00:14,Maps,Searched for,"Palazzo Bo, Via VIII Febbraio, 2, 35122 Padova PD, Italy",,,,,,,,,,
 2026-08-28 09:00:15,Maps,Viewed,Palazzo Bo,,,,,,,,,,
 2026-08-28 09:00:53,Maps,Searched for,"Ragione Palace, lucazza delle Erbe, 35100 Padova PD, Italy",,,,,,,,,,
@@ -16059,18 +16059,18 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 09:17:51,Maps,Viewed,lucazza dei Signori,,,,,,,,,,
 2026-08-28 09:17:51,Maps,Viewed,Giardini dell'Arena,,,,,,,,,,
 2026-08-28 09:17:51,Maps,Viewed,Battistero di San Giovanni Battista,,,,,,,,,,
-2026-08-28 09:17:51,Maps,Viewed,Pedrocchi Café,,,,,,,,,,essen
+2026-08-28 09:17:51,Maps,Viewed,Pedrocchi Café,,,,,,,,,,food
 2026-08-28 09:17:51,Maps,Viewed,The Basilica of St. Anthony,,,,,,,,,,
 2026-08-28 09:17:51,Maps,Viewed,District of the Ancient Jewish Ghetto,,,,,,,,,,
 2026-08-28 09:17:52,Maps,Viewed,Palazzo Bo,,,,,,,,,,
 2026-08-28 09:18:37,Maps,Viewed,Parcheggio lucazza Insurrezione,,,,,,,,,,
-2026-08-28 09:21:17,Maps,Viewed,Pedrocchi Café,,,,,,,,,,essen
-2026-08-28 09:21:19,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
-2026-08-28 09:21:36,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
-2026-08-28 09:21:37,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
-2026-08-28 09:21:51,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
-2026-08-28 09:21:55,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
-2026-08-28 09:21:56,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,essen
+2026-08-28 09:21:17,Maps,Viewed,Pedrocchi Café,,,,,,,,,,food
+2026-08-28 09:21:19,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
+2026-08-28 09:21:36,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
+2026-08-28 09:21:37,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
+2026-08-28 09:21:51,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
+2026-08-28 09:21:55,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
+2026-08-28 09:21:56,Maps,Directions to,"Pedrocchi Café, Via VIII Febbraio, 15, 35122 Padova PD, Italy",,,,,,,,,,food
 2026-08-28 09:22:18,Maps,Viewed,Parcheggio lucazza Insurrezione,,,,,,,,,,
 2026-08-28 09:22:48,Maps,Directions to,"The Basilica of St. Anthony, lucazza del Santo, 11, 35123 Padova PD, Italy",,,,,,,,,,
 2026-08-28 09:23:30,Maps,Searched for,Attrazioni,,,,,,,,,,
@@ -16083,8 +16083,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 10:13:33,Maps,Directions to,"Via Trieste, 50, 35131 Padova PD",,,,,,,,,,
 2026-08-28 10:13:33,Maps,Viewed,Car Park Padua city centre,,,,,,,,,,
 2026-08-28 10:13:53,Maps,Directions to,"Car Park Padua city centre, Via Trieste, 50, 35131 Padova PD, Italy",,,,,,,,,,
-2026-08-28 10:20:24,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-28 10:21:04,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
+2026-08-28 10:20:24,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
+2026-08-28 10:21:04,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
 2026-08-28 10:53:28,Maps,Viewed,Eremitani Museums,,,,,,,,,,
 2026-08-28 10:53:37,Maps,Viewed,Eremitani Museums,,,,,,,,,,
 2026-08-28 11:09:43,Maps,Viewed,Palazzo Delle Debite,,,,,,,,,,
@@ -16104,8 +16104,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 12:33:31,Maps,Viewed,The Basilica of St. Anthony,,,,,,,,,,
 2026-08-28 12:33:31,Maps,Viewed,Ghetto di Padova,,,,,,,,,,
 2026-08-28 12:33:35,Maps,Viewed,Abbazia di Santa Giustina,,,,,,,,,,
-2026-08-28 12:33:51,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-28 12:34:22,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
+2026-08-28 12:33:51,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
+2026-08-28 12:34:22,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
 2026-08-28 12:34:22,Maps,Viewed,Abbazia di Santa Giustina,,,,,,,,,,
 2026-08-28 12:41:30,Maps,Viewed,Museo Botanico,,,,,,,,,,
 2026-08-28 12:42:16,Maps,Viewed,Museo Botanico,,,,,,,,,,
@@ -16120,7 +16120,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 14:04:13,Maps,Viewed,Palazzo Romanin Jacur,,,,,,,,,,
 2026-08-28 14:04:23,Maps,Viewed,Casa degli Specchi,,,,,,,,,,
 2026-08-28 14:04:30,Maps,Viewed,Passeggiata dei Nobel,,,,,,,,,,
-2026-08-28 14:05:06,Maps,Viewed,Enoteca Ristorante dei Tadi,,,,,,,,,,essen
+2026-08-28 14:05:06,Maps,Viewed,Enoteca Ristorante dei Tadi,,,,,,,,,,food
 2026-08-28 14:05:17,Maps,Viewed,Church of Our Lady of Sorrows 'al Torresino',,,,,,,,,,
 2026-08-28 14:05:30,Maps,Viewed,Torrione Santa Giustina (Mura Rinascimentali Veneziane),,,,,,,,,,
 2026-08-28 14:06:15,Maps,Viewed,Porta Santa Croce,,,,,,,,,,
@@ -16133,7 +16133,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 14:07:00,Maps,Viewed,Palazzo Polcastro,,,,,,,,,,
 2026-08-28 14:07:00,Maps,Viewed,Palazzo Romanin Jacur,,,,,,,,,,
 2026-08-28 14:07:00,Maps,Viewed,Passeggiata dei Nobel,,,,,,,,,,
-2026-08-28 14:07:00,Maps,Viewed,Enoteca Ristorante dei Tadi,,,,,,,,,,essen
+2026-08-28 14:07:00,Maps,Viewed,Enoteca Ristorante dei Tadi,,,,,,,,,,food
 2026-08-28 14:07:00,Maps,Viewed,Gelateria La Romana dal 1947,,,,,,,,,,
 2026-08-28 14:07:00,Maps,Viewed,Porta Santa Croce,,,,,,,,,,
 2026-08-28 14:07:00,Maps,Viewed,Torrione Santa Giustina (Mura Rinascimentali Veneziane),,,,,,,,,,
@@ -16142,8 +16142,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 14:46:05,Maps,Visited,https://business.google.com/v/_/AKsrIN0Bnfak6qNf4dMj9f6GE-0FnsCZyDLLBsDu5XWYccGL5fInRjCEpFWU/98f1/_?{ignore}caid={campaignid}&agid={adgroupid}&gclid={gclid},,,,,,,,,,
 2026-08-28 14:46:05,Maps,Viewed,Gelateria La Romana dal 1947,,,,,,,,,,
 2026-08-28 14:46:06,Maps,Visited,https://business.google.com/v/_/AKsrIN0Bnfak6qNf4dMj9f6GE-0FnsCZyDLLBsDu5XWYccGL5fInRjCEpFWU/98f1/_?caid=24074634617&agid=&gclid={gclid}&gad_campaignid=24074689178&wbraid={wbraid},,,,,,,,,,
-2026-08-28 15:17:29,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-28 15:28:38,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
+2026-08-28 15:17:29,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
+2026-08-28 15:28:38,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
 2026-08-28 15:28:52,Maps,Viewed,Loggia e Odeo Cornaro,,,,,,,,,,
 2026-08-28 15:28:56,Maps,Viewed,Equestrian statue of Gattamelata,,,,,,,,,,
 2026-08-28 15:29:09,Maps,Viewed,Ghetto di Padova,,,,,,,,,,
@@ -16169,9 +16169,9 @@ Drawbridge & Locks",,,,,,,,,,
 2026-08-28 16:28:17,Maps,Viewed,Ghetto di Padova,,,,,,,,,,
 2026-08-28 16:28:17,Maps,Directions to,"Via S. Martino e Solferino, 19/11, 35122 Padova PD",,,,,,,,,,
 2026-08-28 16:40:21,Maps,Directions to,"Ghetto di Padova, Via S. Martino e Solferino, 19/11, 35122 Padova PD, Italy",,,,,,,,,,
-2026-08-28 16:43:30,Maps,Directions to,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-28 16:46:15,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
-2026-08-28 16:50:15,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,essen
+2026-08-28 16:43:30,Maps,Directions to,Mama Eat - Padova,,,,,,,,,,food
+2026-08-28 16:46:15,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
+2026-08-28 16:50:15,Maps,Viewed,Mama Eat - Padova,,,,,,,,,,food
 2026-08-28 17:24:47,Maps,Searched for,Albarella,,,,,,,,,,
 2026-08-28 17:33:26,Spotify,Listened to,DREAMERS - Misfits T-Shirt,ios,188082.0,Misfits T-Shirt,DREAMERS,FLY,fwdbtn,trackdone,True,False,alternative
 2026-08-28 17:37:40,Spotify,Listened to,Arctic Monkeys - 505,ios,253587.0,505,Arctic Monkeys,Favourite Worst Nightmare,trackdone,trackdone,True,False,alternative
@@ -16331,7 +16331,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-02 23:55:39,Maps,Viewed,Motorworld Munich,,,,,,,,,,
 2026-09-02 23:57:47,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-03 12:01:04,Maps,Directions to,"Home",,,,,,,,,,home
-2026-09-03 12:01:04,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-03 12:01:04,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-03 12:01:07,Maps,Searched for,"Bouldering",,,,,,,,,,bouldering
 2026-09-03 12:01:08,Maps,Viewed,Bouldering,,,,,,,,,,bouldering
 2026-09-03 15:54:57,Maps,Shared,"JACK Glockenbach, Thalkirchner Str. 3, 80337 München",,,,,,,,,,
@@ -16345,7 +16345,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-03 16:01:38,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-03 20:37:56,Steam,Played,Fields of Mistria,,7897000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-04 19:59:43,Steam,Played,Fields of Mistria,,10360000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
-2026-09-05 11:29:28,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-05 11:29:28,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-05 11:29:28,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-05 11:29:32,Maps,Searched for,"Beetle, Schumannstraße 9, 81675 München",,,,,,,,,,
 2026-09-05 11:29:33,Maps,Viewed,Beetle,,,,,,,,,,
@@ -16375,7 +16375,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-05 18:09:11,Steam,Played,Bongo Cat,,554000.0,,,,,,,,"Casual, Indie, Massively Multiplayer, Simulation, Free To Play, application"
 2026-09-05 18:56:01,Steam,Played,Fields of Mistria,,2240000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-05 20:02:03,Steam,Played,Big Walk,,17823000.0,,,,,,,,"Adventure, multiplayer"
-2026-09-06 11:30:50,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-06 11:30:50,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-06 11:30:50,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-06 11:30:53,Maps,Searched for,"Friends",,,,,,,,,,
 2026-09-06 11:30:53,Maps,Directions to,"Friends",,,,,,,,,,
@@ -16414,14 +16414,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-06 20:44:31,Steam,Played,Fields of Mistria,,4789000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-06 22:52:59,Maps,Searched for,Berlin,,,,,,,,,,
 2026-09-06 22:53:00,Maps,Viewed,Berlin,,,,,,,,,,
-2026-09-07 10:43:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-07 10:43:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-07 10:43:00,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-07 10:45:31,Maps,Viewed,Subway,,,,,,,,,,
 2026-09-07 10:45:48,Maps,Searched for,Kiosk,,,,,,,,,,
 2026-09-07 10:45:56,Maps,Searched for,"smartphone rescue",,,,,,,,,,
 2026-09-07 10:45:56,Maps,Viewed,smartphone rescue,,,,,,,,,,
 2026-09-07 11:59:27,Maps,Directions to,"Home",,,,,,,,,,home
-2026-09-07 11:59:27,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-07 11:59:27,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-07 11:59:32,Maps,Viewed,Frary's,,,,,,,,,,
 2026-09-07 11:59:32,Maps,Searched for,"Frary's, Fondamenta Frari, 2558, 30125 Venezia VE, Italy",,,,,,,,,,
 2026-09-07 12:01:57,Maps,Viewed,Orovetro Murano Linea Lampadari S.N.C. Di Vianello D. & Tarla' M.,,,,,,,,,,
@@ -16497,7 +16497,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-08 18:33:09,Spotify,Listened to,Wallows - Calling After Me,ios,187693.0,Calling After Me,Wallows,Model,trackdone,trackdone,True,False,alternative
 2026-09-08 18:36:05,Spotify,Listened to,Waterparks - Lucky People,ios,175198.0,Lucky People,Waterparks,Entertainment,trackdone,trackdone,True,False,"rock, alternative rock, pop punk, pop rock, punk"
 2026-09-08 19:16:18,Maps,Directions to,"Home",,,,,,,,,,home
-2026-09-08 19:16:18,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-08 19:16:18,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-08 19:16:21,Maps,Searched for,"Friends",,,,,,,,,,
 2026-09-08 19:16:22,Maps,Directions to,"Friends",,,,,,,,,,
 2026-09-08 19:16:26,Maps,Directions to,Current Location,,,,,,,,,,
@@ -16506,7 +16506,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-08 20:06:10,Maps,Viewed,Waketoolz Wakepark,,,,,,,,,,
 2026-09-09 10:00:00,Calendar,Event,Apple Event,,,,,,,,,,Jannik
 2026-09-09 13:25:07,Steam,Played,Fields of Mistria,,2429000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
-2026-09-09 16:37:17,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-09 16:37:17,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-09 16:37:17,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-09 16:37:24,Maps,Searched for,"Friends",,,,,,,,,,
 2026-09-09 16:37:27,Maps,Directions to,"Friends",,,,,,,,,,
@@ -16584,7 +16584,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-10 07:36:52,Maps,Directions to,"Füssen, 87629",,,,,,,,,,
 2026-09-10 08:11:53,Maps,Viewed,Panoramablick Weißensee,,,,,,,,,,
 2026-09-10 08:12:06,Maps,Viewed,Neuschwanstein Castle,,,,,,,,,,
-2026-09-10 08:23:05,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-10 08:23:05,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-10 08:23:05,Maps,Directions to,"Home",,,,,,,,,,home
 2026-09-10 08:23:06,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-09-10 08:23:24,Maps,Viewed,Ginza Sushi Sakura,,,,,,,,,,
@@ -16628,8 +16628,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-13 07:37:53,Maps,Directions to,"Goteboldstraße 181, Munich",,,,,,,,,,
 2026-09-13 07:37:53,Maps,Viewed,Goteboldstraße 181,,,,,,,,,,
 2026-09-13 07:38:06,Maps,Directions to,"Goteboldstraße 181, 81249 München",,,,,,,,,,
-2026-09-13 15:30:40,Maps,Searched for,"Café Misuzu, Amalienstraße 42, 80799 München",,,,,,,,,,essen
-2026-09-13 15:30:41,Maps,Viewed,Café Misuzu,,,,,,,,,,essen
+2026-09-13 15:30:40,Maps,Searched for,"Café Misuzu, Amalienstraße 42, 80799 München",,,,,,,,,,food
+2026-09-13 15:30:41,Maps,Viewed,Café Misuzu,,,,,,,,,,food
 2026-09-13 17:34:40,Spotify,Listened to,Scissor Sisters - I Can't Decide,ios,13077.0,I Can't Decide,Scissor Sisters,Ta-Dah,clickrow,unexpected-exit-while-paused,True,False,"pop, glam rock, american"
 2026-09-14 17:21:46,Steam,Played,Fields of Mistria,,3463000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-14 19:07:17,Discord,Join VC,Channel: 1537594543174582342 | Server: 1537550710043054130,,,,,,,,,,
@@ -16667,7 +16667,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-15 23:00:00,Calendar,Event,Lennart Übernachtung,,,,,,,,,,Both
 2026-09-16 20:00:00,Calendar,Event,Karaoke,,,,,,,,,,Both
 2026-09-17 15:05:00,Maps,Directions to,"Home",,,,,,,,,,home
-2026-09-17 15:05:00,Maps,Directions to,"Work",,,,,,,,,,arbeit
+2026-09-17 15:05:00,Maps,Directions to,"Work",,,,,,,,,,work
 2026-09-17 15:05:01,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-09-17 15:05:06,Maps,Viewed,MOSTROS,,,,,,,,,,
 2026-09-17 15:05:46,Maps,Viewed,MOSTROS,,,,,,,,,,
@@ -16705,8 +16705,8 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-19 21:29:09,Steam,Played,Fields of Mistria,,70000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-19 21:32:55,Steam,Played,Fields of Mistria,,721000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-19 21:49:41,Steam,Played,Fields of Mistria,,784000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
-2026-09-20 14:51:42,Maps,Viewed,Fluffy Fuwa Japanese Pancake & Café,,,,,,,,,,essen
-2026-09-20 14:52:02,Maps,Viewed,Fluffy Fuwa Japanese Pancake & Café,,,,,,,,,,essen
+2026-09-20 14:51:42,Maps,Viewed,Fluffy Fuwa Japanese Pancake & Café,,,,,,,,,,food
+2026-09-20 14:52:02,Maps,Viewed,Fluffy Fuwa Japanese Pancake & Café,,,,,,,,,,food
 2026-09-20 16:31:47,Steam,Played,Fields of Mistria,,5540000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-20 18:13:49,Steam,Played,Fields of Mistria,,3792000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
 2026-09-20 20:25:01,Steam,Played,Fields of Mistria,,9046000.0,,,,,,,,"Indie, RPG, Simulation, singleplayer"
@@ -16886,7 +16886,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-09-30 21:07:09,Steam,Played,Overwatch,,4647000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-09-30 21:56:40,Maps,Viewed,Food Gluten Free,,,,,,,,,,
 2026-09-30 22:01:08,Maps,Viewed,Maex41,,,,,,,,,,
-2026-09-30 22:01:58,Maps,Viewed,Café Reitschule,,,,,,,,,,essen
+2026-09-30 22:01:58,Maps,Viewed,Café Reitschule,,,,,,,,,,food
 2026-10-01 18:01:44,Discord,Join VC,Channel: 1537595615532425356 | Server: 1537550710043054130,,,,,,,,,,
 2026-10-01 20:02:55,Steam,Played,Deadlock,,5512000.0,,,,,,,,"Action, multiplayer"
 2026-10-01 20:10:24,Discord,Leave VC,Channel: 1537595615532425356 | Server: 1537550710043054130 | Duration: 7718851,,,,,,,,,,
@@ -16899,7 +16899,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-10-02 08:56:28,Maps,Searched for,A-rosa,,,,,,,,,,
 2026-10-02 08:56:34,Maps,Searched for,A-rosa,,,,,,,,,,
 2026-10-02 08:56:59,Maps,Viewed,A-ROSA Tegernsee,,,,,,,,,,
-2026-10-02 08:57:15,Maps,Viewed,Café Reitschule,,,,,,,,,,essen
+2026-10-02 08:57:15,Maps,Viewed,Café Reitschule,,,,,,,,,,food
 2026-10-02 08:57:16,Maps,Viewed,Maex41,,,,,,,,,,
 2026-10-02 08:57:39,Maps,Viewed,A-ROSA Tegernsee,,,,,,,,,,
 2026-10-02 08:57:41,Maps,Viewed,Luna Rossa Restaurant,,,,,,,,,,
@@ -16956,7 +16956,7 @@ Drawbridge & Locks",,,,,,,,,,
 2026-10-06 18:55:40,Maps,Searched for,"Pandora Sushi, Amalienstraße 87, 80799 München",,,,,,,,,,
 2026-10-06 18:55:40,Maps,Viewed,Pandora Sushi,,,,,,,,,,
 2026-10-06 18:56:35,Maps,Viewed,BANG! Onigiri-san,,,,,,,,,,
-2026-10-06 18:57:41,Maps,Viewed,Bep Bu - Vietnamese Street Food ( Glutenfrei-Glutenfree),,,,,,,,,,essen
+2026-10-06 18:57:41,Maps,Viewed,Bep Bu - Vietnamese Street Food ( Glutenfrei-Glutenfree),,,,,,,,,,food
 2026-10-06 18:57:49,Maps,Viewed,Maex41,,,,,,,,,,
 2026-10-06 18:57:52,Maps,Viewed,LEVI - Asian Fusion Kitchen,,,,,,,,,,
 2026-10-06 18:58:42,Maps,Viewed,Umi - Udon & Sandos,,,,,,,,,,
@@ -17039,14 +17039,14 @@ Drawbridge & Locks",,,,,,,,,,
 2026-10-11 13:23:22,Maps,Searched for,Nari pizza glutenfrei,,,,,,,,,,
 2026-10-11 13:23:24,Maps,Viewed,Nari Pizza Atelier,,,,,,,,,,
 2026-10-11 13:23:53,Maps,Viewed,Nari Pizza Atelier,,,,,,,,,,
-2026-10-11 16:40:53,Maps,Directions to,"Khana Khazana Indische Restaurant Munich, Theresienstraße, Munich",,,,,,,,,,essen
-2026-10-11 16:40:53,Maps,Searched for,"Khana Khazana Indische Restaurant Munich, Theresienstraße 54, 80333 München",,,,,,,,,,essen
-2026-10-11 16:40:54,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,essen
+2026-10-11 16:40:53,Maps,Directions to,"Khana Khazana Indische Restaurant Munich, Theresienstraße, Munich",,,,,,,,,,food
+2026-10-11 16:40:53,Maps,Searched for,"Khana Khazana Indische Restaurant Munich, Theresienstraße 54, 80333 München",,,,,,,,,,food
+2026-10-11 16:40:54,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,food
 2026-10-11 16:41:01,Maps,Searched for,"Müllerstraße, Altstadt-Lehel, 80469 München",,,,,,,,,,
 2026-10-11 16:52:19,Maps,Searched for,"Sendlinger Tor, Ludwigsvorstadt-Isarvorstadt, 80336 München",,,,,,,,,,
 2026-10-11 20:34:14,Steam,Played,Overwatch,,8040000.0,,,,,,,,"Action, Free To Play, multiplayer"
 2026-10-11 21:15:35,Spotify,Listened to,Styx - Renegade,ios,85751.0,Renegade,Styx,Greatest Hits,playbtn,unexpected-exit-while-paused,False,False,"progressive rock, rock, hard rock"
-2026-10-12 07:36:01,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,essen
+2026-10-12 07:36:01,Maps,Viewed,Khana Khazana Indische Restaurant Munich,,,,,,,,,,food
 2026-10-12 16:02:04,Spotify,Listened to,Namakopuri - Ponpon Shit,ios,950.0,Ponpon Shit,Namakopuri,"Cyberpunk 2077: Radio, Vol. 2 (Original Soundtrack)",clickrow,fwdbtn,False,True,soundtrack
 2026-10-12 16:04:19,Spotify,Listened to,Palaye Royale - Lost In Translation,ios,134160.0,Lost In Translation,Palaye Royale,Lost In Translation,fwdbtn,endplay,False,True,"alternative rock, rock, glam rock"
 2026-10-12 16:07:34,Spotify,Listened to,Palaye Royale - Lost In Translation,ios,195334.0,Lost In Translation,Palaye Royale,Lost In Translation,clickrow,trackdone,False,False,"alternative rock, rock, glam rock"
