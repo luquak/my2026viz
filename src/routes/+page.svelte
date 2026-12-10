@@ -151,7 +151,7 @@
             <h2>Happy together</h2>
             <p>
                 I share my calendar with my partner. To avoid confusion, we've introduced Tags to make sure we know 
-                which events belong to who. This is how the entries were distributed: 
+                which events belong to whom. This is how the entries were distributed: 
             </p>
             <div class="chart-with-margin">
                 <CalendarDonut {events} />

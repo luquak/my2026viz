@@ -83,7 +83,7 @@
         }, 
         { avatar: standRight, text: `Generally speaking, I usually game while talking to other people online, even if it's single player games`},
         { avatar: think, text: `About 20% of the time, I just talk to people. This is probably all of the time I work on uni projects.`},
-        { avatar: yay, text: `I guess that makes me quite the social gamer`}
+        { avatar: yay, text: `It's quite interesting to see that I still spent time in voice chat, even when playing single player games.`}
     ];
 
     const maps = 
@@ -100,7 +100,7 @@
                 bus comes every four minutes and I also take the bike the uni.` 
         }, 
         { avatar: think, text: 
-            `I only navigatedmy parents 
+            `I only navigated to my parents 
                 a few times. This is because my mother recently moved to spain, so I don't see her that often anymore.` 
         }, 
         { avatar: standRight, text: 
