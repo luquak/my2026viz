@@ -3,6 +3,8 @@
   import { asset } from '$app/paths';
   import { csvParse } from 'd3-dsv';
   import { forceSimulation, forceX, forceY, forceCollide } from 'd3-force';
+  import { select } from 'd3-selection';
+  import { zoom, zoomIdentity } from 'd3-zoom';
   import { 
     buildFrameMainGenres, 
     buildFrameSubGenres,
@@ -12,6 +14,8 @@
 
   const width = 1000;
   const height = 900;
+  const minZoom = 1;
+  const maxZoom = 8;
   const screens = ['total', 'main', 'sub', 'names'];
 
   let categoryContainers = $state({
@@ -27,6 +31,11 @@
 
   let clusterCenters = new Map();
   let hoveredNode = $state(null);
+  let svgElement;
+  let zoomLayer;
+  let zoomBehavior;
+  let atMinZoom = $state(true);
+  let atMaxZoom = $state(false);
 
   const nodeColors = {
     Gaming: '#FF007F',
@@ -235,10 +244,40 @@
     return centers;
   }
 
-  onMount(renderBubblesMain);
+  function zoomBy(factor) {
+    if (svgElement && zoomBehavior) {
+      select(svgElement).call(zoomBehavior.scaleBy, factor);
+    }
+  }
+
+  function resetZoom() {
+    if (svgElement && zoomBehavior) {
+      select(svgElement).call(zoomBehavior.transform, zoomIdentity);
+    }
+  }
+
+  onMount(() => {
+    renderBubblesMain();
+
+    zoomBehavior = zoom()
+      .scaleExtent([minZoom, maxZoom])
+      .extent([[0, 0], [width, height]])
+      .translateExtent([[0, 0], [width, height]])
+      .on('zoom', ({ transform }) => {
+        atMinZoom = transform.k <= minZoom + 1e-3;
+        atMaxZoom = transform.k >= maxZoom - 1e-3;
+        select(zoomLayer).attr('transform', transform.toString());
+      });
+
+    select(svgElement).call(zoomBehavior);
+
+    return () => select(svgElement).on('.zoom', null);
+  });
 </script>
 
-<svg viewBox="0 0 {width} {height}" class="bubble-chart">
+<div class="chart-window">
+  <svg bind:this={svgElement} viewBox="0 0 {width} {height}" class="bubble-chart">
+    <g bind:this={zoomLayer}>
   <!-- Outline Bubbles um Music & Gaming -->
   {#if activeFrame !== 'total'}
     {#each Object.entries(categoryContainers) as [category, box] (category)}
@@ -297,16 +336,31 @@
       (activeFrame === 'sub' || activeFrame === 'names') && hoveredNode.group
         ? `${hoveredNode.id} (${hoveredNode.group})`
         : hoveredNode.id}
-    {@const tagWidth = labelText.length * 8.5 + 24}
+    {@const tagHeight = 24}
+    {@const tagWidth = Math.min(labelText.length * 8.5 + 24, width - 32)}
+    {@const maxLabelLength = Math.max(1, Math.floor((tagWidth - 24) / 8.5))}
+    {@const visibleLabel =
+      labelText.length > maxLabelLength
+        ? `${labelText.slice(0, maxLabelLength - 1)}…`
+        : labelText}
+    {@const tagX = Math.max(
+      tagWidth / 2 + 16,
+      Math.min(hoveredNode.x, width - tagWidth / 2 - 16)
+    )}
+    {@const tagBelowY = hoveredNode.y + hoveredNode.r + 6}
+    {@const tagY =
+      tagBelowY + tagHeight <= height - 8
+        ? tagBelowY
+        : Math.max(8, hoveredNode.y - hoveredNode.r - tagHeight - 6)}
 
     <g 
-      transform="translate({hoveredNode.x}, {hoveredNode.y + hoveredNode.r + 6})"
+      transform="translate({tagX}, {tagY})"
       style="pointer-events: none;"
     >
       <rect
         x={-tagWidth / 2}
         width={tagWidth}
-        height="24"
+        height={tagHeight}
         fill="#1A0033"
         rx="8"
         ry="8"
@@ -317,23 +371,33 @@
         dominant-baseline="central"
         fill="white"
         font-size="13"
-      >{labelText}</text>
+      >{visibleLabel}</text>
     </g>
   {/if}
-</svg>
+    </g>
+  </svg>
+  <div class="zoom-controls" role="group" aria-label="Bubble chart zoom controls">
+    <button type="button" aria-label="Zoom in" disabled={atMaxZoom} onclick={() => zoomBy(1.5)}>+</button>
+    <button type="button" aria-label="Zoom out" disabled={atMinZoom} onclick={() => zoomBy(1 / 1.5)}>−</button>
+    <button type="button" class="reset-zoom" onclick={resetZoom}>Reset</button>
+  </div>
+</div>
 
 <div>
   <div class="controls">
-    <button 
-      disabled={activeStateIndex === 0}
-      class:active={activeFrame === 'total'} onclick={() => (activeStateIndex = Math.max(0, activeStateIndex - 1))}>
-      Back
-    </button>
-    <button
-      disabled={activeStateIndex === screens.length - 1}
-      onclick={() => (activeStateIndex = Math.min(screens.length - 1, activeStateIndex + 1))}>
-      Next
-    </button>
+    <div class="frame-controls">
+      <button 
+        disabled={activeStateIndex === 0}
+        class:active={activeFrame === 'total'} onclick={() => (activeStateIndex = Math.max(0, activeStateIndex - 1))}>
+        Less Details
+      </button>
+      <button
+        disabled={activeStateIndex === screens.length - 1}
+        onclick={() => (activeStateIndex = Math.min(screens.length - 1, activeStateIndex + 1))}>
+        More Details
+      </button>
+    </div>
+    <span class="zoom-hint">Scroll to zoom · drag to pan</span>
   </div>
 </div>
 
@@ -345,6 +409,72 @@
     height: auto;
     background-color: var(--bg-light);
     border-radius: 10px;
+    cursor: grab;
+    touch-action: none;
+  }
+
+  .chart-window {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+  }
+
+  .bubble-chart:active {
+    cursor: grabbing;
+  }
+
+  .controls,
+  .frame-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .controls {
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+
+  .zoom-controls {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--bg-light);
+    box-shadow: 0 2px 8px rgb(0 0 0 / 30%);
+  }
+
+  .zoom-controls button {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0 8px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 1.2rem;
+  }
+
+  .zoom-controls button + button {
+    border-top: 1px solid var(--line);
+  }
+
+  .zoom-controls button:hover:not(:disabled) {
+    background: var(--surface);
+  }
+
+  .zoom-controls .reset-zoom {
+    font-size: 0.7rem;
+  }
+
+  .zoom-hint {
+    color: var(--muted);
+    font-size: 0.8rem;
   }
 
 </style>

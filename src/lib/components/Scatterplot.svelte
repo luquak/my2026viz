@@ -44,6 +44,27 @@
     let sources = $derived(
         [...new Set(events.map((d) => d.record.Standard_Source ?? "Missing"))].sort()
     );
+    let selectedSource = $state(null);
+    let visibleEvents = $derived(
+        selectedSource === null
+            ? events
+            : events.filter((event) => (event.record.Standard_Source ?? "Missing") === selectedSource)
+    );
+    let hoveredEvent = $state(null);
+    let tooltipPosition = $state({ x: 0, y: 0 });
+    let tooltipDetails = $derived(
+        hoveredEvent
+            ? Object.entries(hoveredEvent.record ?? {})
+                  .filter(
+                      ([key, value]) =>
+                          key !== "Standard_Source" &&
+                          key !== "Standard_Timestamp" &&
+                          value !== "" &&
+                          value != null
+                  )
+                  .slice(0, 4)
+            : []
+    );
     let colorScale = (source) => sourceColors[source] ?? '#94a3b8';
 
     $effect(() => {
@@ -59,7 +80,7 @@
         context.setTransform(dpr, 0, 0, dpr, 0, 0);
         context.clearRect(0, 0, width, height);
 
-        for (const event of events) {
+        for (const event of visibleEvents) {
             context.beginPath();
             context.arc(
                 xScale(event.date),
@@ -74,6 +95,44 @@
         }
         context.globalAlpha = 1;
     });
+
+    function toggleSource(source) {
+        selectedSource = selectedSource === source ? null : source;
+        hoveredEvent = null;
+    }
+
+    function handlePointerMove(event) {
+        const bounds = event.currentTarget.getBoundingClientRect();
+        const pointerX = event.clientX - bounds.left;
+        const pointerY = event.clientY - bounds.top;
+        let closestEvent = null;
+        let closestDistance = 64;
+
+        for (const item of visibleEvents) {
+            const dx = xScale(item.date) - pointerX;
+            const dy = yScale(timeOfDay(item.date)) - pointerY;
+            const distance = dx * dx + dy * dy;
+            if (distance < closestDistance) {
+                closestEvent = item;
+                closestDistance = distance;
+            }
+        }
+
+        hoveredEvent = closestEvent;
+        if (closestEvent) {
+            tooltipPosition = {
+                x: Math.max(0, Math.min(pointerX + 12, width - 252)),
+                y: Math.max(0, Math.min(pointerY + 12, height - 150))
+            };
+        }
+    }
+
+    function formatDate(date) {
+        return new Intl.DateTimeFormat(undefined, {
+            dateStyle: "medium",
+            timeStyle: "short"
+        }).format(date);
+    }
 </script>
 
 <div class="chart" bind:clientWidth={width}>
@@ -90,14 +149,40 @@
         {/each}
 
     </svg>
-    <canvas bind:this={canvas} aria-hidden="true"></canvas>
+    <canvas
+        bind:this={canvas}
+        aria-hidden="true"
+        onpointermove={handlePointerMove}
+        onpointerleave={() => (hoveredEvent = null)}
+    ></canvas>
+    {#if hoveredEvent}
+        <div
+            class="tooltip"
+            style:left="{tooltipPosition.x}px"
+            style:top="{tooltipPosition.y}px"
+            role="tooltip"
+        >
+            <strong>{hoveredEvent.record.Standard_Source ?? "Missing"}</strong>
+            <div>{formatDate(hoveredEvent.date)}</div>
+            {#each tooltipDetails as [key, value]}
+                <div><span class="tooltip-key">{key}:</span> {value}</div>
+            {/each}
+        </div>
+    {/if}
     <div class="legend">
-        <span>One dot per event. Times are in your computer’s time zone.</span><br>
+        <span>Click to pick source:</span><br>
         {#each sources as source}
-            <span class="legend-item">
+            <button
+                type="button"
+                class="legend-item"
+                class:selected={selectedSource === source}
+                class:dimmed={selectedSource !== null && selectedSource !== source}
+                aria-pressed={selectedSource === source}
+                onclick={() => toggleSource(source)}
+            >
                 <span class="swatch" style:background-color={colorScale(source)}></span>
                 {source}
-            </span>
+            </button>
         {/each}
     </div>
 </div>
@@ -114,7 +199,26 @@
     canvas {
         position: absolute;
         inset: 0;
+        pointer-events: auto;
+        touch-action: pan-y;
+        cursor: crosshair;
+    }
+    .tooltip {
+        position: absolute;
+        z-index: 1;
+        width: min(240px, calc(100% - 1rem));
+        padding: 8px 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--bg-light);
+        color: var(--ink);
+        font-size: 0.75rem;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
         pointer-events: none;
+    }
+    .tooltip-key {
+        color: var(--muted);
     }
     .grid {
         stroke: var(--grid);
@@ -136,6 +240,19 @@
         display: inline-flex;
         align-items: center;
         gap: 5px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+    }
+    .legend-item.selected {
+        color: var(--ink);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+    .legend-item.dimmed {
+        opacity: 0.45;
     }
     .swatch {
         width: 10px;
