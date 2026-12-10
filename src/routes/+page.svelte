@@ -257,7 +257,7 @@
         display: none;
     }
 
-    @media (min-width: 701px) {
+    @media (min-width: 1100px) {
         main {
             margin-left: max(20px, calc((100vw - 68.5rem) / 2));
             margin-right: 0;
